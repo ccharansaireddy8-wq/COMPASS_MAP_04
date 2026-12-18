@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chemical Engineering Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured guide to the work, study routes and industries behind chemical engineering — with India-first pathways and selected international benchmarks." />
+  <style>
+    :root {
+      --bg: #fbf9f5;
+      --surface: #ffffff;
+      --surface-alt: #f2efe9;
+      --ink: #1c1917;
+      --muted: #57534e;
+      --border: #e5e0d5;
+      --accent: #0f5e6e;
+      --accent-dark: #0b414d;
+      --ochre: #b45309;
+      --navy: #0e2439;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(251, 249, 245, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--navy);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--accent); text-decoration: underline; }
+    .search-box {
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13px;
+      background: var(--surface);
+      color: var(--ink);
+      min-width: 210px;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 24px 80px;
+    }
+    .cover {
+      background: var(--navy);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 44px 36px;
+      margin-bottom: 40px;
+    }
+    .cover .kicker {
+      color: #5eead4;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .cover h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      line-height: 1.12;
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+    .cover-topics {
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-bottom: 18px;
+    }
+    .cover-sub {
+      font-size: 17px;
+      color: #e2e8f0;
+      max-width: 68ch;
+      margin: 0 0 28px;
+    }
+    .cover-schematic {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 22px;
+    }
+    .cover-meta {
+      font-size: 13px;
+      color: #94a3b8;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 16px;
+    }
+    .part-banner {
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 28px 30px;
+      margin: 56px 0 28px;
+    }
+    .part-banner.part-03 { background: #4c3f91; }
+    .part-banner.part-04 { background: #c26142; }
+    .part-banner.part-05 { background: #3f6d58; }
+    .part-banner.part-06 { background: #d19b32; color: #1c1917; }
+    .part-banner.part-07 { background: #3b5369; }
+    .part-banner.part-navy { background: var(--navy); }
+    .part-banner .part-num {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 6px;
+    }
+    .part-banner h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .part-banner p { margin: 0; opacity: 0.94; max-width: 68ch; }
+    h2.section-heading, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--navy);
+      margin: 34px 0 12px;
+      line-height: 1.25;
+    }
+    h3 { font-size: 1.35rem; }
+    h4 { font-size: 1rem; color: var(--accent); margin: 22px 0 10px; }
+    p { margin: 0 0 14px; max-width: 74ch; }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .meta-line {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .note {
+      font-size: 14px;
+      font-style: italic;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 14px 0 24px;
+      max-width: 78ch;
+    }
+    .muted { color: var(--muted); font-size: 13px; }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      text-align: left;
+    }
+    th {
+      background: var(--navy);
+      color: #ffffff;
+      font-weight: 600;
+      padding: 11px 14px;
+      font-size: 13.5px;
+    }
+    td {
+      padding: 11px 14px;
+      border-top: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) { background: #faf8f4; }
+    a.ref-link, a.ext-link, a.internal-link {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: rgba(15, 94, 110, 0.45);
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+    a.ref-link:hover, a.ext-link:hover, a.internal-link:hover {
+      color: var(--accent-dark);
+      text-decoration-color: var(--accent-dark);
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; }
+    .break-url { word-break: break-all; font-size: 12.5px; }
+    .toc-list {
+      list-style: none;
+      padding: 0;
+      margin: 16px 0 28px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+    .toc-list li { border-top: 1px solid var(--border); }
+    .toc-list li:first-child { border-top: none; }
+    .toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      padding: 11px 16px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .toc-link:hover { background: var(--surface-alt); }
+    .toc-num {
+      font-family: ui-monospace, monospace;
+      font-weight: 700;
+      color: var(--accent);
+      min-width: 28px;
+    }
+    .toc-title { flex: 1; font-weight: 500; }
+    .toc-page { font-family: ui-monospace, monospace; font-size: 13px; color: var(--muted); }
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin: 16px 0 28px;
+    }
+    .flow-box {
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      flex: 1 1 140px;
+      text-align: center;
+    }
+    .flow-box.alt { background: var(--navy); }
+    .flow-box.green { background: #3f6d58; }
+    .flow-arrow { color: var(--ochre); font-weight: 700; font-size: 18px; }
+    .family-card {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      margin-top: 28px;
+    }
+    .rule-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-top: 28px;
+    }
+    .hidden-by-search { display: none !important; }
+    @media print {
+      .topbar { position: static; }
+      .search-box { display: none; }
+      body { background: #ffffff; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">Chemical Engineering Careers</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#part-01">Big Picture</a>
+        <a href="#part-02">Jobs &amp; Pay</a>
+        <a href="#part-03">Career Families</a>
+        <a href="#part-04">Courses</a>
+        <a href="#part-06">Syllabus</a>
+        <a href="#appendix-a">References [E1–E12]</a>
+      </nav>
+      <input id="guide-search" class="search-box" type="search" placeholder="Filter sections or [E1–E12]..." aria-label="Filter guide content" />
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="cover">
+      <div class="kicker">CAREER GUIDANCE PLATFORM / ENGINEERING &amp; INDUSTRY</div>
+      <h1>Chemical Engineering Careers</h1>
+      <div class="cover-topics">Jobs · Pay · Demand · Courses · Business · Syllabus</div>
+      <p class="cover-sub">A structured guide to the work, study routes and industries behind chemical engineering — with India-first pathways and selected international benchmarks.</p>
+      <div class="cover-schematic">
+        <svg viewBox="0 0 640 160" width="100%" height="140" role="img" aria-label="Process units schematic">
+          <rect x="30" y="34" width="110" height="100" rx="12" fill="none" stroke="#5eead4" stroke-width="2.5" />
+          <line x1="85" y1="10" x2="85" y2="34" stroke="#5eead4" stroke-width="2.5" />
+          <line x1="30" y1="84" x2="140" y2="84" stroke="#5eead4" stroke-width="2" />
+          <line x1="30" y1="106" x2="140" y2="106" stroke="#5eead4" stroke-width="2" />
+          <line x1="140" y1="54" x2="250" y2="54" stroke="#5eead4" stroke-width="2.5" />
+          <line x1="140" y1="112" x2="250" y2="112" stroke="#5eead4" stroke-width="2.5" />
+          <rect x="250" y="22" width="84" height="120" rx="10" fill="none" stroke="#f59e0b" stroke-width="2.5" />
+          <line x1="250" y1="62" x2="334" y2="62" stroke="#f59e0b" stroke-width="2" />
+          <line x1="250" y1="102" x2="334" y2="102" stroke="#f59e0b" stroke-width="2" />
+          <line x1="334" y1="42" x2="450" y2="42" stroke="#5eead4" stroke-width="2.5" />
+          <rect x="450" y="28" width="100" height="96" rx="10" fill="none" stroke="#93c5fd" stroke-width="2.5" />
+          <line x1="450" y1="76" x2="550" y2="76" stroke="#93c5fd" stroke-width="2" />
+          <polygon points="500,6 565,24 500,44 435,24" fill="none" stroke="#f59e0b" stroke-width="2" />
+          <circle cx="500" cy="6" r="4" fill="#f59e0b" />
+          <circle cx="565" cy="24" r="4" fill="#f59e0b" />
+          <circle cx="500" cy="44" r="4" fill="#f59e0b" />
+          <circle cx="435" cy="24" r="4" fill="#f59e0b" />
+        </svg>
+        <div class="cover-topics" style="margin-bottom:0;font-size:11.5px;">Process • Materials • Energy • Safety • Sustainability</div>
+      </div>
+      <div class="cover-meta">
+        <strong>Research Edition · 14 December 2026</strong><br />
+        Built in the seven-part order of the Career Data Research Playbook (Edition Dec 2026), using the Stock Market Careers Guide as the layout and depth reference.
+      </div>
+    </section>
+
+    <section id="about" class="section-block">
+      <div class="kicker">ABOUT THIS GUIDE</div>
+      <h2 class="section-heading">How to read the data</h2>
+      <p><strong>What it covers.</strong> Seven parts: the industry map; jobs and pay; role realities; degrees and courses; independent routes; syllabus; and quality, legal and publishing checks. Role profiles use the playbook&#39;s six screens and four work lenses.</p>
+<p><strong>How figures are marked.</strong> References <a class="ref-link" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Occupational Outlook Handbook: Chemical Engineers. US employment, May 2025 median pay, 2025–35 outlook and annual openings.">[E1]</a>–<a class="ref-link" href="https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Ministry of Chemicals and Fertilizers answer to Rajya Sabha, 10 March 2026. Official sector output table and context.">[E12]</a> identify external sources listed in <a class="internal-link" href="#appendix-a">Appendix A</a>. Every market figure includes its geography, date and source type. Official sources are Tier 1; professional bodies and university material Tier 2; salary portals and job sites Tier 3; community content Tier 4.</p>
+<p><strong>How the work was done.</strong> Scope the field; collect from official sources first; cross-check numbers; record source URL, tier and access date; write in plain language; and leave explicit gaps where a fact could not be verified. This guide is a research draft, not a signed-off professional profile.</p>
+<p><strong>Important limits.</strong> India does not publish a single comprehensive public hiring-rate or role-by-role salary dataset for chemical engineers. The India pay indicator below is a small job-site sample, not a guaranteed salary. US BLS data is not an India pay benchmark. Employer lists show examples, not endorsements or confirmed vacancies.</p>
+      <h3>Source ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Tier</th><th>Examples</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>1 · Official</strong></td><td><a class="ref-link" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Occupational Outlook Handbook: Chemical Engineers. US employment, May 2025 median pay, 2025–35 outlook and annual openings.">BLS</a>; <a class="ref-link" href="https://www.niti.gov.in/node/2394" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): NITI Aayog, Chemical Industry: Powering India&#39;s Participation in Global Value Chains. Sector size, structure and outlook.">NITI Aayog</a>; <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Press Information Bureau / Department of Chemicals &amp; Petrochemicals, Economic Survey 2025–26 highlights. Manufacturing GVA contribution and selected production trend.">PIB</a>; <a class="ext-link" href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer">AICTE</a>; <a class="ext-link" href="https://gate2027.iitm.ac.in/" target="_blank" rel="noopener noreferrer">GATE</a>; <a class="ext-link" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer">NTA</a>; <a class="ext-link" href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer">CPCB</a> / SPCBs; government recruitment notices</td><td>Rules, eligibility, syllabus, official statistics and notifications. Wins when sources conflict.</td></tr>
+<tr><td><strong>2 · Professional / academic</strong></td><td>IIChE; university departments; <a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">NPTEL</a>; professional societies</td><td>Role definitions, technical learning, professional development.</td></tr>
+<tr><td><strong>3 · Market</strong></td><td><a class="ref-link" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Chemical Engineer salary page. Small salary sample and job-posting employer estimates.">Indeed</a>; job portals; company career pages; salary aggregators</td><td>Pay signals, live hiring, skills appearing in ads. Always dated and caveated.</td></tr>
+<tr><td><strong>4 · Community</strong></td><td>Practitioner videos, forums, alumni accounts</td><td>Ground-level context only; never proof of salary, legal requirements or exam dates.</td></tr></tbody></table></div>
+      <p class="note">This is educational career information, not admissions, legal, financial or professional engineering advice. Confirm current rules with the relevant institution, recruiter and regulator before acting.</p>
+    </section>
+
+    <section id="contents" class="section-block">
+      <div class="kicker">CONTENTS</div>
+      <h2 class="section-heading">Inside this guide</h2>
+      <ul class="toc-list">
+      <li>
+        <a href="#part-01" class="toc-link">
+          <span class="toc-num">01</span>
+          <span class="toc-title">The big picture: branches, industry map and demand</span>
+          <span class="toc-page">p. 4</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-02" class="toc-link">
+          <span class="toc-num">02</span>
+          <span class="toc-title">Jobs in India and abroad: roles, pay and hiring routes</span>
+          <span class="toc-page">p. 8</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-03" class="toc-link">
+          <span class="toc-num">03</span>
+          <span class="toc-title">What people actually do: eight career families</span>
+          <span class="toc-page">p. 13</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-04" class="toc-link">
+          <span class="toc-num">04</span>
+          <span class="toc-title">Degrees, courses and certifications</span>
+          <span class="toc-page">p. 26</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-05" class="toc-link">
+          <span class="toc-num">05</span>
+          <span class="toc-title">Self-employment, startups and business</span>
+          <span class="toc-page">p. 30</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-06" class="toc-link">
+          <span class="toc-num">06</span>
+          <span class="toc-title">Syllabus: what to learn, and from where</span>
+          <span class="toc-page">p. 34</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#part-07" class="toc-link">
+          <span class="toc-num">07</span>
+          <span class="toc-title">Quality, legal considerations and the four-week plan</span>
+          <span class="toc-page">p. 38</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-a" class="toc-link">
+          <span class="toc-num">A</span>
+          <span class="toc-title">References and source log</span>
+          <span class="toc-page">p. 42</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#appendix-b" class="toc-link">
+          <span class="toc-num">B</span>
+          <span class="toc-title">Glossary and quick questions</span>
+          <span class="toc-page">p. 45</span>
+        </a>
+      </li></ul>
+      <h3>Part 03 · Career families</h3>
+      <div class="table-wrap"><table><thead><tr><th>No.</th><th>Job family</th><th>Typical entry point</th></tr></thead><tbody><tr><td><a class="internal-link mono" href="#family-3-1">3.1</a></td><td><a class="internal-link" href="#family-3-1">Process and production engineering</a></td><td>Graduate engineer trainee; production engineer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-2">3.2</a></td><td><a class="internal-link" href="#family-3-2">Process design and EPC engineering</a></td><td>Process engineer; design engineer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-3">3.3</a></td><td><a class="internal-link" href="#family-3-3">Research, development and product engineering</a></td><td>R&amp;D; associate; development engineer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-4">3.4</a></td><td><a class="internal-link" href="#family-3-4">Quality, testing and validation</a></td><td>Quality engineer; QC analyst</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-5">3.5</a></td><td><a class="internal-link" href="#family-3-5">Environment, health, safety and process safety</a></td><td>EHS engineer; process safety analyst</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-6">3.6</a></td><td><a class="internal-link" href="#family-3-6">Plant projects, commissioning and maintenance</a></td><td>Project engineer; commissioning engineer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-7">3.7</a></td><td><a class="internal-link" href="#family-3-7">Bioprocess, pharmaceutical and food engineering</a></td><td>Bioprocess / manufacturing engineer</td></tr>
+<tr><td><a class="internal-link mono" href="#family-3-8">3.8</a></td><td><a class="internal-link" href="#family-3-8">Energy, sustainability and technical services</a></td><td>Energy engineer; technical sales / application engineer</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-01" class="section-block">
+      <div class="part-banner">
+        <div class="part-num">PART 01</div>
+        <h2>The big picture</h2>
+        <p>Where chemical engineers work, how demand is measured, and what a student should know before choosing the field.</p>
+      </div>
+      <h3>1.1 What chemical engineering connects</h3>
+      <p>Chemical engineering applies chemistry, physics, mathematics and engineering design to turn raw materials into useful products at industrial scale. The work is not simply laboratory chemistry: it includes equipment, process flows, heat and mass transfer, production economics, quality, environmental performance and safe operation.</p>
+      <p><strong>From raw material to product</strong></p>
+      <div class="flow-row">
+        <div class="flow-box ">Feedstocks and utilities</div><span class="flow-arrow">→</span><div class="flow-box alt">Process design</div><span class="flow-arrow">→</span><div class="flow-box ">Plant / pilot operation</div><span class="flow-arrow">→</span><div class="flow-box alt">Product and quality</div><span class="flow-arrow">→</span><div class="flow-box ">Recovery, reuse &amp; control</div>
+      </div>
+
+      <h3>1.2 Main branches and sub-fields</h3>
+      <div class="table-wrap"><table><thead><tr><th>Sub-field</th><th>What it focuses on</th><th>Common entry preparation</th></tr></thead><tbody><tr><td><strong>Petrochemicals and refining</strong></td><td>Hydrocarbons, fuels, gas processing, polymers and refinery operations.</td><td>Thermodynamics, transport, reaction engineering, process control.</td></tr>
+<tr><td><strong>Specialty and fine chemicals</strong></td><td>Higher-value formulations, intermediates, additives, coatings and performance materials.</td><td>Reaction engineering, separations, quality, scale-up.</td></tr>
+<tr><td><strong>Pharmaceuticals and biotechnology</strong></td><td>Manufacturing processes, bioreactors, purification, validation and process support.</td><td>Bioprocess, mass transfer, GMP awareness, statistics.</td></tr>
+<tr><td><strong>Polymers and materials</strong></td><td>Plastics, elastomers, fibres, composites and material processing.</td><td>Polymer science, rheology, materials and process design.</td></tr>
+<tr><td><strong>Food, consumer and agrochemicals</strong></td><td>Food processing, detergents, personal care, fertilisers and crop-protection products.</td><td>Heat / mass transfer, formulation, hygienic design, quality.</td></tr>
+<tr><td><strong>Water, environment and waste</strong></td><td>Water / wastewater treatment, emissions, waste minimisation and resource recovery.</td><td>Environmental engineering, balances, treatment processes.</td></tr>
+<tr><td><strong>Energy and low-carbon processes</strong></td><td>Hydrogen, biofuels, carbon management, batteries and process efficiency.</td><td>Thermodynamics, electrochemistry, energy systems, modelling.</td></tr></tbody></table></div>
+
+      <h3>1.3 Industry segments and business models</h3>
+      <div class="table-wrap"><table><thead><tr><th>Segment</th><th>What companies sell / operate</th><th>Illustrative employers or ecosystem examples</th></tr></thead><tbody><tr><td><strong>Oil, gas and refining</strong></td><td>Refining, gas processing, fuels and petrochemical feedstocks.</td><td>IndianOil, BPCL, HPCL, ONGC, GAIL, Reliance <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a></td></tr>
+<tr><td><strong>Basic and specialty chemicals</strong></td><td>Bulk chemicals, intermediates, additives, pigments and polymers.</td><td>Tata Chemicals, Aarti Industries, Deepak Nitrite, SRF <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a></td></tr>
+<tr><td><strong>Pharma and life sciences</strong></td><td>Active ingredients, formulations, biologics and contract manufacturing.</td><td>Dr. Reddy&#39;s, Cipla, Biocon, Divi&#39;s Laboratories <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a></td></tr>
+<tr><td><strong>Fertilisers and agrochemicals</strong></td><td>Fertilisers, crop protection, industrial gases and nutrients.</td><td>IFFCO, NFL, Coromandel, UPL <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a></td></tr>
+<tr><td><strong>EPC, engineering and automation</strong></td><td>Process design, plant projects, control systems and engineering services.</td><td>L&amp;T, Engineers India, Worley, Technip Energies, Honeywell <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a></td></tr>
+<tr><td><strong>Food, consumer and materials</strong></td><td>Food, beverages, detergents, paints, coatings, paper and polymers.</td><td>HUL, ITC, Nestlé, Asian Paints and other manufacturers.</td></tr></tbody></table></div>
+
+      <h3>1.4 India market snapshot</h3>
+      <p>NITI Aayog&#39;s 2025 sector report describes India&#39;s chemicals industry as a large, strategically important manufacturing ecosystem, valued at about US$200–220 billion in FY2025 and projected in that report to grow at 6–8% CAGR over the following five fiscal years. It identifies petrochemicals / organic chemicals, inorganic chemicals and specialty chemicals as major segments. These are sector forecasts, not a promise of job growth for every role. <a class="ref-link" href="https://www.niti.gov.in/node/2394" target="_blank" rel="noopener noreferrer" title="E2 (Tier 1): NITI Aayog, Chemical Industry: Powering India&#39;s Participation in Global Value Chains. Sector size, structure and outlook.">[E2]</a></p><p>The Department of Chemicals and Petrochemicals reported that the sector contributed 8.1% of manufacturing gross value added in FY2024 and that selected major chemical and petrochemical production rose from 45.638 million tonnes in FY2016 to 58.617 million tonnes in FY2025. The selected-product coverage is not the entire industry. <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Press Information Bureau / Department of Chemicals &amp; Petrochemicals, Economic Survey 2025–26 highlights. Manufacturing GVA contribution and selected production trend.">[E3]</a> (See also the Ministry of Chemicals and Fertilizers Rajya Sabha reply <a class="ref-link" href="https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Ministry of Chemicals and Fertilizers answer to Rajya Sabha, 10 March 2026. Official sector output table and context.">[E12]</a>.)</p>
+
+      <h3>1.5 How demand is measured</h3>
+      <div class="table-wrap"><table><thead><tr><th>Signal</th><th>What it tells you</th><th>Limit</th></tr></thead><tbody><tr><td><strong>Employment growth / openings</strong></td><td>Whether an occupation is projected to expand and how often vacancies arise.</td><td>US projections do not equal Indian vacancies.</td></tr>
+<tr><td><strong>Industry output / investment</strong></td><td>Production scale and expansion across chemical segments.</td><td>Output growth does not translate one-for-one into engineering jobs.</td></tr>
+<tr><td><strong>Live job advertisements</strong></td><td>Current titles, employers, locations, experience and skills.</td><td>Postings can be duplicated, stale or recruiter-listed.</td></tr>
+<tr><td><strong>Recruitment notices</strong></td><td>Specific public-sector openings and eligibility.</td><td>A notification is a snapshot; dates and criteria change.</td></tr>
+<tr><td><strong>Salary reports</strong></td><td>Indicative pay levels and variation.</td><td>Samples, experience mix and CTC definitions differ.</td></tr></tbody></table></div>
+
+      <h3>1.6 International benchmark: United States</h3>
+      <p>The US Bureau of Labor Statistics reports 21,900 chemical engineer jobs in 2025, median annual pay of US$125,040 in May 2025, projected employment growth of 5% from 2025 to 2035, and about 1,100 average annual openings over that decade. The median is not an entry salary and must not be converted into an Indian expectation. <a class="ref-link" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Occupational Outlook Handbook: Chemical Engineers. US employment, May 2025 median pay, 2025–35 outlook and annual openings.">[E1]</a></p>
+
+      <h3>1.7 Where the work is located</h3>
+      <p>In India, relevant employers and plants are spread across industrial clusters rather than only large technology metros. Common search regions include Gujarat&#39;s chemical and petrochemical belt; Mumbai–Pune and the wider Maharashtra industrial corridor; Dahej / Bharuch / Ankleshwar / Vapi; Chennai and Tamil Nadu manufacturing locations; Hyderabad; Bengaluru for engineering services and life-science process work; and refinery / gas locations across the country. Treat this as an orientation list, not a verified vacancy ranking.</p>
+
+      <h3>1.8 Government and regulatory map</h3>
+      <div class="table-wrap"><table><thead><tr><th>Body / authority</th><th>Career relevance</th><th>What to verify</th></tr></thead><tbody><tr><td><strong>Department of Chemicals &amp; Petrochemicals</strong></td><td>Industry policy, production data, chemical-sector programmes.</td><td>Current policy and official statistical releases. <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980" target="_blank" rel="noopener noreferrer" title="E3 (Tier 1): Press Information Bureau / Department of Chemicals &amp; Petrochemicals, Economic Survey 2025–26 highlights. Manufacturing GVA contribution and selected production trend.">[E3]</a> <a class="ref-link" href="https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars" target="_blank" rel="noopener noreferrer" title="E12 (Tier 1): Ministry of Chemicals and Fertilizers answer to Rajya Sabha, 10 March 2026. Official sector output table and context.">[E12]</a></td></tr>
+<tr><td><strong>AICTE / UGC</strong></td><td>Engineering programme approval and higher-education frameworks.</td><td>Approval status and current programme details (<a class="ext-link" href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer">aicte.gov.in</a>, <a class="ext-link" href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer">ugc.gov.in</a>).</td></tr>
+<tr><td><strong>CPCB and State Pollution Control Boards</strong></td><td>Environmental standards, consent and waste authorisations.</td><td>State-specific CTE / CTO, waste and emissions requirements (<a class="ext-link" href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer">cpcb.nic.in</a>).</td></tr>
+<tr><td><strong>MoEFCC / PARIVESH</strong></td><td>Environmental clearance process for projects that fall within applicable rules.</td><td>Current category, threshold and clearance conditions (<a class="ext-link" href="https://parivesh.nic.in/" target="_blank" rel="noopener noreferrer">parivesh.nic.in</a>, <a class="ext-link" href="https://moef.gov.in/" target="_blank" rel="noopener noreferrer">moef.gov.in</a>).</td></tr>
+<tr><td><strong>UPSC / SSC / PSU recruiters</strong></td><td>Public-sector engineering and scientific recruitment.</td><td>Only the current official recruitment notification.</td></tr></tbody></table></div>
+      <p>Chemical engineering is not a single universally licensed occupation in India. However, a company, plant, project or regulated activity may require approvals, competent personnel, and statutory safety / environmental compliance. The exact requirements depend on process, site, state and activity. <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Press Information Bureau, MoEFCC. 2026 update on uniform consent guidelines under Air and Water Acts and CTE / CTO process.">[E9]</a></p>
+    </section>
+
+    <section id="part-02" class="section-block">
+      <div class="part-banner part-navy">
+        <div class="part-num">PART 02</div>
+        <h2>Jobs in India and abroad</h2>
+        <p>Roles, employers, locations, hiring routes, salary evidence and what job advertisements can — and cannot — tell you.</p>
+      </div>
+      <h3>2.1 The role landscape</h3>
+      <div class="table-wrap"><table><thead><tr><th>Career level</th><th>Typical titles</th><th>What changes with experience</th></tr></thead><tbody><tr><td><strong>Entry</strong></td><td>Graduate engineer trainee, junior process engineer, production / QC engineer, research associate.</td><td>Learn plant systems, calculations, SOPs, data recording and safe work practices.</td></tr>
+<tr><td><strong>Mid-level</strong></td><td>Process engineer, shift / production engineer, project engineer, validation / quality specialist.</td><td>Own equipment or process areas, troubleshoot, lead small projects and coordinate teams.</td></tr>
+<tr><td><strong>Senior</strong></td><td>Lead process engineer, plant manager, technical manager, engineering manager, principal consultant.</td><td>Set technical standards, manage budgets and risk, approve designs and lead teams.</td></tr></tbody></table></div>
+      <h3>2.2 Six questions for every role</h3>
+      <p>For each role, record: who hires; where the work is; how hiring happens; pay as a range with city, currency and year; demand evidence; and the skills appearing most often in current job advertisements. The role profiles in <a class="internal-link" href="#part-03">Part 03</a> use this same template.</p>
+
+      <h3>2.3 India pay: what the available data says</h3>
+      <p>Indeed&#39;s India chemical engineer salary page reported an average base salary of ₹24,114 per month from 20 reported salaries, updated 2 February 2026. Its company-level estimates are based on job postings over the previous 36 months. This is a small, mixed-experience job-site sample, not an official wage statistic or a reliable entry / mid / senior salary ladder. <a class="ref-link" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Chemical Engineer salary page. Small salary sample and job-posting employer estimates.">[E4]</a></p>
+      <div class="table-wrap"><table><thead><tr><th>Indicator</th><th>Figure</th><th>How to interpret it</th></tr></thead><tbody><tr><td><strong>Indeed India average base pay</strong></td><td>₹24,114 / month</td><td>20 salaries reported; updated 2 Feb 2026; self-reported / job-site data. <a class="ref-link" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Chemical Engineer salary page. Small salary sample and job-posting employer estimates.">[E4]</a></td></tr>
+<tr><td><strong>Indeed named employer examples</strong></td><td>Honeywell: about ₹12.07 lakh / year; Reliance Industries: about ₹10.17 lakh / year</td><td>Company estimates from postings over 36 months; do not assume every role or level earns this. <a class="ref-link" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer" title="E4 (Tier 3): Indeed India, Chemical Engineer salary page. Small salary sample and job-posting employer estimates.">[E4]</a></td></tr>
+<tr><td><strong>Reliable entry / mid / senior bands</strong></td><td>Not established in this guide</td><td>Need a fresh, role-specific sample of 30–50 postings and a consistent experience split.</td></tr></tbody></table></div>
+      <p class="note">Do not compare annual CTC with monthly base pay without adjusting for bonus, benefits, tax and deductions. Salary can vary materially by location, plant / office role, shift pattern, employer, degree, experience and specialist skills.</p>
+
+      <h3>2.4 Abroad: pay and outlook</h3>
+      <div class="table-wrap"><table><thead><tr><th>Country / source</th><th>Evidence available</th><th>How to use it</th></tr></thead><tbody><tr><td><strong>United States · BLS</strong></td><td>Median US$125,040 / year (May 2025); 5% projected growth 2025–35; about 1,100 annual openings. <a class="ref-link" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer" title="E1 (Tier 1): US Bureau of Labor Statistics, Occupational Outlook Handbook: Chemical Engineers. US employment, May 2025 median pay, 2025–35 outlook and annual openings.">[E1]</a></td><td>Strong official occupational benchmark; not an offer estimate and not comparable directly with India.</td></tr>
+<tr><td><strong>Canada · NOC 2026</strong></td><td>Official occupation group 21320 includes chemical, process, biochemical, environmental, refinery and polymer engineering titles. <a class="ref-link" href="https://noc.esdc.gc.ca/Structure/NOCProfile?Code=21320&amp;GocTemplateCulture=en-CA&amp;Version=2026.0" target="_blank" rel="noopener noreferrer" title="E10 (Tier 1): Canada, National Occupational Classification 2026, unit group 21320 Chemical Engineers. Occupational titles and scope.">[E10]</a></td><td>Use for occupation scope and classification; check <a class="ext-link" href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener noreferrer">Job Bank</a> for current regional wages and outlook.</td></tr>
+<tr><td><strong>Australia · Jobs and Skills Australia</strong></td><td>Occupation profile reports 2,700 employed persons; manufacturing is the main employing industry. <a class="ref-link" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/243131-chemical-engineer" target="_blank" rel="noopener noreferrer" title="E11 (Tier 1): Jobs and Skills Australia, Chemical Engineer occupation profile. Employment count and main employing industry.">[E11]</a></td><td>Use the official occupation profile; check current wage and visa data separately.</td></tr>
+<tr><td><strong>United Kingdom / Germany / EU</strong></td><td>No comparable current wage figure verified for this guide.</td><td>Use the <a class="ext-link" href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener noreferrer">UK National Careers Service</a>, <a class="ext-link" href="https://www.make-it-in-germany.com/" target="_blank" rel="noopener noreferrer">Make it in Germany</a> and <a class="ext-link" href="https://eures.europa.eu/" target="_blank" rel="noopener noreferrer">EURES</a>; check recognition and work permission directly.</td></tr></tbody></table></div>
+
+      <h3>2.5 Where to look for work</h3>
+      <div class="table-wrap"><table><thead><tr><th>India hiring channels</th><th>What to use them for</th></tr></thead><tbody><tr><td><strong>Company career pages</strong></td><td>Graduate trainee, plant operations, process design, R&amp;D, quality and project vacancies.</td></tr>
+<tr><td><strong>NCS / Employment News / PSU sites</strong></td><td>Public-sector and government-linked vacancies (<a class="ext-link" href="https://www.ncs.gov.in/" target="_blank" rel="noopener noreferrer">ncs.gov.in</a>, <a class="ext-link" href="https://employmentnews.gov.in/" target="_blank" rel="noopener noreferrer">employmentnews.gov.in</a>); read the original notification PDF.</td></tr>
+<tr><td><strong>Naukri / LinkedIn Jobs / Indeed / foundit</strong></td><td>Live role titles, location, experience and skills; deduplicate before counting.</td></tr>
+<tr><td><strong>University placement brochures</strong></td><td>Employer examples and role titles (e.g. <a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a>); historic recruiters do not imply current openings.</td></tr>
+<tr><td><strong>Professional networks / alumni</strong></td><td>Informational interviews and role context, not proof of salary or guaranteed placement.</td></tr></tbody></table></div>
+
+      <h3>2.6 Public-sector and government routes</h3>
+      <p>Potential routes include graduate engineer / technical recruitment at public-sector energy and industrial organisations, research and technical posts in government laboratories, and engineering roles in public infrastructure / utilities. GATE Chemical Engineering (CH) <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a> is one route used by some recruiters, but each organisation decides whether it accepts GATE, conducts its own exam, or uses a separate process. Never assume one exam qualifies a candidate for every PSU.</p><p>Recruitment examples to monitor include IndianOil, ONGC, GAIL, BPCL, HPCL, Engineers India Limited and relevant government research organisations. The exact post, discipline code, degree criteria, age limit, pay level and dates must be taken from the current official notification. No current vacancy is asserted here.</p>
+
+      <h3>2.7 Job-ad mining: a two-hour first pass</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Action</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Collect 30–50 live postings for one role from 2–3 portals and employer pages.</td><td>A dated sample, with duplicates removed.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Record title, employer, city, experience, qualification, skills, tools and salary if shown.</td><td>Structured row per posting.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Count skill mentions and separate must-have from preferred skills.</td><td>Top ten skills, with counts / denominator.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Calculate salary ranges only from postings that disclose pay; keep city and experience visible.</td><td>A transparent pay sample, not a market-wide average.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Repeat quarterly and compare like-for-like roles.</td><td>Trend in employer demand and skill requirements.</td></tr></tbody></table></div>
+      <p class="note">This guide has not run a live 30–50-posting sample for each role. The skills in Part 03 are role-relevant examples, not a measured ranking of current Indian job-ad frequency.</p>
+    </section>
+
+    <section id="part-03" class="section-block">
+      <div class="part-banner part-03">
+        <div class="part-num">PART 03</div>
+        <h2>What people actually do</h2>
+        <p>Eight career families. Each is described through the six playbook screens and four work lenses: tasks, tools, skills and context.</p>
+      </div>
+      
+    <article id="family-3-1" class="section-block family-card">
+      <div class="kicker">SECTION 3.1</div>
+      <h3>Process and production engineering</h3>
+      <p class="lead-p">Keeps an industrial process stable, efficient, within specification and safe. Often the closest route to day-to-day plant operations.</p>
+      <p class="meta-line">Typical entry point: Graduate engineer trainee; production engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Batch and continuous production; process optimisation; shift operations; utilities; yield and throughput improvement.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Graduate trainee / junior process engineer → process or production engineer → shift / area manager → plant manager / operations head.</td></tr>
+<tr><td><strong>Market today</strong></td><td>Used in refineries, chemicals, fertilisers, pharma, food, polymers and materials. Hiring follows plant capacity, product demand and project cycles.</td></tr>
+<tr><td><strong>Where to work</strong></td><td>Industrial plants and manufacturing clusters; examples include Gujarat, Maharashtra, Tamil Nadu, Telangana and refinery / gas locations.</td></tr>
+<tr><td><strong>Government route</strong></td><td>PSU engineering recruitment and GATE CH <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a> where specified. Eligibility and exam route vary by employer and notification.</td></tr>
+<tr><td><strong>Learn it</strong></td><td>Material and energy balances, fluid mechanics, heat / mass transfer, reaction engineering, process control, HSE and production data.</td></tr></tbody></table></div>
+
+      <h4>Four lenses: what the work is like</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks</strong></td><td>Monitor process variables, review production data, investigate deviations, coordinate with operations and maintenance, and support safe process improvements.</td></tr>
+<tr><td><strong>Tools</strong></td><td>Spreadsheets, process diagrams, historian / control-system interfaces, statistical tools and plant-specific software. Specific platforms vary by employer.</td></tr>
+<tr><td><strong>Skills</strong></td><td>Numerical reasoning, clear shift handovers, troubleshooting, teamwork, documentation and safety awareness.</td></tr>
+<tr><td><strong>Context</strong></td><td>Plant / control-room / field mix; some jobs involve shifts, PPE, noise, heat, site access and time-sensitive production issues.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-2" class="section-block family-card">
+      <div class="kicker">SECTION 3.2</div>
+      <h3>Process design and EPC engineering</h3>
+      <p class="lead-p">Turns a process concept into design documents and equipment specifications for a plant or modification project.</p>
+      <p class="meta-line">Typical entry point: Process engineer; design engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Process design, simulation, equipment sizing, piping interfaces, process safety reviews, project engineering and commissioning support.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Graduate / junior process engineer → process design engineer → lead engineer → discipline manager / engineering manager.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>EPC contractors, engineering consultancies, owner-operators, technology licensors and automation firms.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>Design offices and project sites; major engineering-services hubs include Bengaluru, Mumbai, Chennai, Hyderabad, Pune and NCR, alongside project locations.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Public engineering consultancies and PSU project roles; recruitment route is notification-specific.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Thermodynamics, transport phenomena, process simulation concepts, PFDs, P&amp;IDs, equipment fundamentals, design codes and project economics.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-3" class="section-block family-card">
+      <div class="kicker">SECTION 3.3</div>
+      <h3>Research, development and product engineering</h3>
+      <p class="lead-p">Develops or improves products and processes, then tests whether the result can be made consistently at scale.</p>
+      <p class="meta-line">Typical entry point: R&amp;D; associate; development engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>New product development, reaction / catalyst research, formulation, pilot plants, scale-up, materials and process intensification.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Research assistant / development engineer → R&amp;D engineer / scientist → project lead → R&amp;D manager or technical specialist. Advanced research may require postgraduate study.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Chemical manufacturers, specialty-chemical firms, materials companies, pharma, universities and contract research organisations.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>R&amp;D laboratories, pilot plants, corporate technology centres and universities; work may combine lab, simulation and production scale-up.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Research posts in CSIR laboratories and other public R&amp;D organisations; qualifications and selection vary by advertisement.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Chemical reaction engineering, analytical methods, design of experiments, statistics, materials science, scale-up and technical writing.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-4" class="section-block family-card">
+      <div class="kicker">SECTION 3.4</div>
+      <h3>Quality, testing and validation</h3>
+      <p class="lead-p">Checks that raw materials, in-process materials and finished products meet defined specifications and that manufacturing is repeatable.</p>
+      <p class="meta-line">Typical entry point: Quality engineer; QC analyst</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Quality assurance, quality control, analytical testing, supplier quality, validation, documentation and continuous improvement.</td></tr>
+<tr><td><strong>Career path</strong></td><td>QC / QA trainee → quality engineer / validation specialist → quality manager → site quality head.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Pharmaceuticals, food, specialty chemicals, polymers, paints, consumer goods and contract manufacturing.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>Laboratories, manufacturing sites and supplier / customer facilities.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Quality / technical posts in public laboratories and manufacturing bodies; check the specific recruitment notice.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Statistics, measurement systems, sampling, process capability, root-cause analysis, quality systems and sector-specific standards.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-5" class="section-block family-card">
+      <div class="kicker">SECTION 3.5</div>
+      <h3>Environment, health, safety and process safety</h3>
+      <p class="lead-p">Works to prevent harm to people and the environment and to ensure a process is designed and operated within acceptable risk limits.</p>
+      <p class="meta-line">Typical entry point: EHS engineer; process safety analyst</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Environmental compliance, industrial hygiene, occupational safety, process hazard analysis, emergency planning, waste and emissions management.</td></tr>
+<tr><td><strong>Career path</strong></td><td>EHS trainee / engineer → EHS or process-safety specialist → site EHS manager → corporate HSE / sustainability leadership.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Manufacturing plants, EPC, energy, pharma, consulting, environmental services and regulators.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>Plant sites, project sites, environmental consultancies and corporate compliance teams.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Environmental and safety posts in government departments, boards and public-sector companies; statutory qualifications are role- and state-specific.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Environmental engineering, risk assessment concepts, safety management systems, environmental regulations, audit and incident investigation.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-6" class="section-block family-card">
+      <div class="kicker">SECTION 3.6</div>
+      <h3>Plant projects, commissioning and maintenance</h3>
+      <p class="lead-p">Delivers new equipment, plant upgrades and reliability improvements from planning through start-up and handover.</p>
+      <p class="meta-line">Typical entry point: Project engineer; commissioning engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Project engineering, equipment installation, commissioning, reliability, maintenance planning, shutdowns and capital-project controls.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Project / maintenance trainee → project engineer → project manager / reliability lead → engineering or asset manager.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Owner-operators, EPC firms, equipment suppliers, utilities, refineries and manufacturing sites.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>A mix of office, plant and project locations; travel and site rotations can be part of the role.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>PSU and public infrastructure project recruitment; check discipline and experience criteria in the notice.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Engineering fundamentals, project scheduling, equipment basics, technical procurement, quality inspection and commissioning documentation.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-7" class="section-block family-card">
+      <div class="kicker">SECTION 3.7</div>
+      <h3>Bioprocess, pharmaceutical and food engineering</h3>
+      <p class="lead-p">Applies process engineering to biological, pharmaceutical and food production, with particular attention to product quality and process control.</p>
+      <p class="meta-line">Typical entry point: Bioprocess / manufacturing engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Bioreactors, fermentation, downstream processing, sterile / hygienic manufacturing, food processing, scale-up and validation.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Production / process trainee → bioprocess or manufacturing engineer → technology-transfer / validation lead → operations or technical manager.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Biopharma, vaccines, enzymes, food ingredients, fermentation, nutraceuticals and contract manufacturing.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>Biopharma and food manufacturing clusters, research centres, pilot facilities and engineering consultancies.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Public research institutes and technical posts; relevant degree and experience are specified by each institution.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Biochemistry basics, mass transfer, bioreaction engineering, separation processes, process control, quality systems and statistics.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+    <article id="family-3-8" class="section-block family-card">
+      <div class="kicker">SECTION 3.8</div>
+      <h3>Energy, sustainability and technical services</h3>
+      <p class="lead-p">Improves energy and resource efficiency or supports customers in selecting and using industrial process technologies.</p>
+      <p class="meta-line">Typical entry point: Energy engineer; technical sales / application engineer</p>
+
+      <h4>Six screens: the sector at a glance</h4>
+      <div class="table-wrap"><table><thead><tr><th>Screen</th><th>What the evidence-led profile covers</th></tr></thead><tbody><tr><td><strong>Sub-fields</strong></td><td>Energy efficiency, decarbonisation, water reuse, waste valorisation, process analytics, technical sales and application engineering.</td></tr>
+<tr><td><strong>Career path</strong></td><td>Graduate / application engineer → energy or technical specialist → project / product manager → sustainability or technical-services lead.</td></tr></tbody></table></div>
+
+      <h4>Additional profile screens (Market, Location, Government route &amp; Learning)</h4>
+      <div class="table-wrap"><table><thead><tr><th>Lens</th><th>Profile detail</th></tr></thead><tbody><tr><td><strong>Tasks / Market today</strong></td><td>Manufacturers, utilities, equipment vendors, engineering consultancies, water companies and emerging low-carbon technology firms.</td></tr>
+<tr><td><strong>Tools / Where to work</strong></td><td>Office, customer sites and industrial facilities; some roles involve travel and client-facing work.</td></tr>
+<tr><td><strong>Skills / Government route</strong></td><td>Energy, environment and public-sector technical roles where discipline eligibility is stated in the notice.</td></tr>
+<tr><td><strong>Context / Learn it</strong></td><td>Thermodynamics, process integration, energy systems, environmental engineering, data analysis, life-cycle thinking and communication.</td></tr></tbody></table></div>
+
+      <p class="note">Pay and demand note: No role-specific India salary range or measured hiring-growth figure is asserted here. Use the market indicators in Part 02, then run the job-ad mining method for this exact title and experience band. Employer examples are illustrative, not current vacancy claims.</p>
+    </article>
+
+      <div class="section-block">
+        <h3>3.9 Interviewing working professionals</h3>
+        <p>Aim for at least three interviews per sector: one plant / operations professional, one design / R&amp;D professional, and one public-sector, consulting or independent professional. Seek consent before recording or publishing. Keep the raw recording and consent together; let the interviewee review edited material before publication.</p>
+        <div class="table-wrap"><table><thead><tr><th>No.</th><th>Question</th><th>What it helps reveal</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>What is your current role, and what does a normal working day look like?</td><td>Tasks and actual role scope.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Which technical concepts do you use most often?</td><td>Degree-to-work connection.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Which software, instruments or plant systems do you use?</td><td>Tools and practical skills.</td></tr>
+<tr><td><span class="mono">4</span></td><td>What skills helped you most in your first two years?</td><td>Entry-level preparation.</td></tr>
+<tr><td><span class="mono">5</span></td><td>Where is the work usually done: office, lab, control room, plant or customer site?</td><td>Work setting.</td></tr>
+<tr><td><span class="mono">6</span></td><td>Does the role require relocation, site travel or shift work?</td><td>Geographic lock and mobility.</td></tr>
+<tr><td><span class="mono">7</span></td><td>How predictable are hours, shutdown periods and urgent call-outs?</td><td>Schedule predictability.</td></tr>
+<tr><td><span class="mono">8</span></td><td>What safety training, PPE and site controls are part of the role?</td><td>Physical safety and work context.</td></tr></tbody></table></div>
+        <h4>YouTube and recorded learning</h4>
+        <p>Search for role-specific day-in-the-life videos and technical talks from universities, employers and professional bodies. Prefer working professionals or official channels; check credentials and upload date. Embed using the platform&#39;s official player and link to the creator. Do not download and re-upload copyrighted videos.</p><p>Useful starting channels / platforms: <a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">NPTEL</a>, <a class="ext-link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">SWAYAM</a>, <a class="ext-link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare</a> and university chemical-engineering departments. Confirm that the channel is active and the lecture matches the current syllabus before adding it to a platform.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.10 Matching roles to strengths</h3>
+        <div class="table-wrap"><table><thead><tr><th>Family</th><th>Numbers</th><th>Coding / data</th><th>Writing</th><th>People contact</th><th>Site / process routine</th></tr></thead><tbody><tr><td><a class="internal-link" href="#family-3-1">3.1 Process / production</a></td><td>High</td><td>Medium</td><td>Medium</td><td>High</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-2">3.2 Process design / EPC</a></td><td>High</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-3">3.3 R&amp;D / product</a></td><td>High</td><td>Medium</td><td>High</td><td>Medium</td><td>Medium</td></tr>
+<tr><td><a class="internal-link" href="#family-3-4">3.4 Quality / validation</a></td><td>Medium</td><td>Low–Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-5">3.5 EHS / process safety</a></td><td>Medium</td><td>Low–Medium</td><td>High</td><td>High</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-6">3.6 Projects / commissioning</a></td><td>High</td><td>Low–Medium</td><td>High</td><td>High</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-7">3.7 Bioprocess / pharma / food</a></td><td>High</td><td>Medium</td><td>High</td><td>Medium</td><td>High</td></tr>
+<tr><td><a class="internal-link" href="#family-3-8">3.8 Energy / technical services</a></td><td>High</td><td>Medium–High</td><td>High</td><td>High</td><td>Medium</td></tr></tbody></table></div>
+        <p class="note">This is an editorial orientation aid based on the work descriptions, not a psychometric test or survey. A role can vary significantly by employer and seniority.</p>
+      </div>
+
+      <div class="section-block">
+        <h3>3.11 Six questions students ask</h3>
+        <div class="table-wrap"><table><thead><tr><th>Question</th><th>Short answer</th></tr></thead><tbody><tr><td><strong>Is chemical engineering only about chemistry?</strong></td><td>No. It combines chemistry with maths, physics, transport, process design, equipment, control, economics and safety.</td></tr>
+<tr><td><strong>Do I need Physics, Chemistry and Mathematics in Class 12?</strong></td><td>For the standard B.Tech engineering route, PCM is normally central; exact subject and marks rules must be checked in the current admission brochure.</td></tr>
+<tr><td><strong>Is every job inside a factory?</strong></td><td>No. Work can be in design offices, labs, R&amp;D, consulting, quality, project sites, technical sales or plants.</td></tr>
+<tr><td><strong>Are all chemical-engineering jobs shift jobs?</strong></td><td>No. Plant operations may involve shifts; design, research and office roles may follow different schedules.</td></tr>
+<tr><td><strong>Is there one licence for every chemical engineer in India?</strong></td><td>No single universal licence is identified here. Specific plants, processes and statutory roles may require approvals or qualified personnel. <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Press Information Bureau, MoEFCC. 2026 update on uniform consent guidelines under Air and Water Acts and CTE / CTO process.">[E9]</a></td></tr>
+<tr><td><strong>Can a chemical engineer start a business?</strong></td><td>Potentially, through skills-first services, a technology startup or a manufacturing / trade business. Compliance, technical competence and capital requirements must be checked first.</td></tr></tbody></table></div>
+      </div>
+    </section>
+
+    <section id="part-04" class="section-block">
+      <div class="part-banner part-04">
+        <div class="part-num">PART 04</div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>Study routes, admission pathways, course-card fields and the difference between a degree and a role-specific certificate.</p>
+      </div>
+      <h3>4.1 Main education routes</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>Typical level / duration</th><th>What it can lead to</th><th>Important checks</th></tr></thead><tbody><tr><td><strong>Diploma in Chemical Engineering</strong></td><td>Post-Class 10 or 12; duration depends on state and institution.</td><td>Technician / junior technical roles; possible lateral-entry routes where permitted.</td><td>Check state technical board, AICTE status where applicable, eligibility and lateral-entry rules.</td></tr>
+<tr><td><strong>B.E. / B.Tech Chemical Engineering</strong></td><td>UG; commonly a four-year programme. AICTE model curriculum is structured as a four-year, 160-credit programme. <a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a></td><td>Graduate engineer trainee, process, production, design, quality and related roles.</td><td>Current admission brochure, PCM requirements, entrance route, institution approval and curriculum.</td></tr>
+<tr><td><strong>M.E. / M.Tech / M.S.</strong></td><td>PG; duration and structure vary by country and institution.</td><td>Specialist process, materials, energy, bioprocess, research and teaching pathways.</td><td>Check programme prerequisites, GATE / other admission route, research fit and fees.</td></tr>
+<tr><td><strong>Ph.D.</strong></td><td>Research degree; duration varies.</td><td>Advanced R&amp;D, academia, technology development and specialist research.</td><td>Supervisor, research topic, funding, lab safety and institutional rules.</td></tr></tbody></table></div>
+
+      <h3>4.2 Course card: B.Tech / B.E. Chemical Engineering</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level and duration</strong></td><td>Undergraduate engineering degree; four years in the AICTE model curriculum. <a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a></td></tr>
+<tr><td><strong>Subjects required</strong></td><td>Physics, Chemistry and Mathematics are the usual school foundation for engineering admission. The current institute / exam brochure is authoritative.</td></tr>
+<tr><td><strong>Entrance routes</strong></td><td>JEE Main and JEE Advanced / JoSAA for relevant central institutes (<a class="ext-link" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer">nta.ac.in</a>, <a class="ext-link" href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer">josaa.nic.in</a>); state CETs and institute-specific routes may apply elsewhere. Check the current cycle. (Historical department note: <a class="ref-link" href="https://www.che.iitb.ac.in/old/ug-admission" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): IIT Bombay Chemical Engineering department, undergraduate admission information. Historical admission pathway context; current JEE / JoSAA brochure must govern.">[E7]</a>.)</td></tr>
+<tr><td><strong>Regulator / framework</strong></td><td>AICTE model curriculum <a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a> provides a reference curriculum; UGC and institutional rules also matter. Verify the programme&#39;s current approval / recognition.</td></tr>
+<tr><td><strong>Fees range</strong></td><td>Not quoted: varies widely by public / private institution, category, hostel and year. Use each institute&#39;s official fee notice.</td></tr>
+<tr><td><strong>Institutes</strong></td><td>Compare current <a class="ext-link" href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer">NIRF</a> engineering rankings and department pages. Examples of institutes with chemical-engineering departments include IIT Bombay (<a class="ref-link" href="https://www.che.iitb.ac.in/old/ug-admission" target="_blank" rel="noopener noreferrer" title="E7 (Tier 1): IIT Bombay Chemical Engineering department, undergraduate admission information. Historical admission pathway context; current JEE / JoSAA brochure must govern.">[E7]</a>), IIT Madras, IIT Kanpur, IIT Kharagpur, IIT Hyderabad (<a class="ref-link" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer" title="E8 (Tier 2): IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.">[E8]</a>) and selected NITs; confirm current programme intake.</td></tr>
+<tr><td><strong>Next steps</strong></td><td>Plant / process roles; M.Tech / MS; GATE-based opportunities <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a> where accepted; R&amp;D; technical services; startup / business route.</td></tr></tbody></table></div>
+
+      <h3>4.3 Course card: M.Tech / M.S. specialisation</h3>
+      <div class="table-wrap"><table><thead><tr><th>Field</th><th>What to record</th></tr></thead><tbody><tr><td><strong>Level</strong></td><td>Postgraduate engineering / science programme.</td></tr>
+<tr><td><strong>Specialisation examples</strong></td><td>Process systems; energy; polymers; materials; biochemical / bioprocess; environmental; process design; catalysis.</td></tr>
+<tr><td><strong>Entry route</strong></td><td>Usually a relevant undergraduate degree; GATE <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a> or institute selection may be used. Exact criteria are programme-specific.</td></tr>
+<tr><td><strong>Duration and fees</strong></td><td>Not generalised in this guide; check the current institute prospectus.</td></tr>
+<tr><td><strong>Next steps</strong></td><td>Specialist engineering, R&amp;D, advanced process design, doctoral research or technical leadership.</td></tr></tbody></table></div>
+
+      <h3>4.4 Certifications and short courses</h3>
+      <div class="table-wrap"><table><thead><tr><th>Learning area</th><th>Why it can help</th><th>Caution</th></tr></thead><tbody><tr><td><strong>Process simulation / modelling</strong></td><td>Understand mass and energy balances, flowsheets and equipment interactions.</td><td>Vendor software is not a substitute for fundamentals; licences and course access vary.</td></tr>
+<tr><td><strong>CAD / process diagrams</strong></td><td>Read and prepare engineering drawings and process diagrams.</td><td>Employer tools differ; learn diagram logic, not only a button sequence.</td></tr>
+<tr><td><strong>Quality and statistics</strong></td><td>Support measurement, process capability, root-cause analysis and validation.</td><td>Sector standards and regulated requirements differ.</td></tr>
+<tr><td><strong>Process safety / environment</strong></td><td>Build awareness of hazard review, risk management and compliance.</td><td>Formal competency requirements may apply to specific roles; training alone does not authorise practice.</td></tr>
+<tr><td><strong>Project management / data</strong></td><td>Support planning, reporting, analysis and cross-functional work.</td><td>Choose courses with practical exercises and credible assessment.</td></tr></tbody></table></div>
+      <p class="note">No universal certificate is required for every chemical engineer. Treat certificates as role-specific learning or employer requirements, and verify any statutory credential with the relevant regulator or employer.</p>
+
+      <h3>4.5 International study routes</h3>
+      <p>For the US, UK, Germany, Canada, Australia and other destinations, compare degree recognition, language requirements, tuition, living costs, scholarship options, work-after-study rules and professional recognition. Use university pages and official government study / immigration sources. A degree does not automatically confer a work visa or professional registration.</p>
+
+      <h3>4.6 Admission source list</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>AICTE</strong></td><td><a class="ext-link" href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer">aicte.gov.in</a></td><td>Model curriculum and programme approval context.</td></tr>
+<tr><td><strong>NTA</strong></td><td><a class="ext-link" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer">nta.ac.in</a></td><td>JEE Main and other national entrance exam notices.</td></tr>
+<tr><td><strong>JoSAA</strong></td><td><a class="ext-link" href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer">josaa.nic.in</a></td><td>Seat allocation and counselling for participating institutes.</td></tr>
+<tr><td><strong>GATE 2027</strong></td><td><a class="ext-link" href="https://gate2027.iitm.ac.in/" target="_blank" rel="noopener noreferrer">gate2027.iitm.ac.in</a></td><td>Current CH paper code, syllabus and examination information.</td></tr>
+<tr><td><strong>NIRF</strong></td><td><a class="ext-link" href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer">nirfindia.org</a></td><td>Institution rankings by category; use the correct year and category.</td></tr>
+<tr><td><strong>UGC</strong></td><td><a class="ext-link" href="https://www.ugc.gov.in/" target="_blank" rel="noopener noreferrer">ugc.gov.in</a></td><td>Higher-education frameworks and university information.</td></tr>
+<tr><td><strong>NPTEL / SWAYAM</strong></td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">nptel.ac.in</a> · <a class="ext-link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">swayam.gov.in</a></td><td>Free or low-cost university-level learning and course outlines.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-05" class="section-block">
+      <div class="part-banner part-05">
+        <div class="part-num">PART 05</div>
+        <h2>Self-employment and business</h2>
+        <p>Three independent routes: skills-first services, startups and a business or trade. The guide shows opportunities without promising income.</p>
+      </div>
+      <h3>5.1 Three routes, one structure</h3>
+      <div class="table-wrap"><table><thead><tr><th>Route</th><th>What it looks like</th><th>What to research before starting</th></tr></thead><tbody><tr><td><strong>A. Skills-first / freelance</strong></td><td>Technical writing, process documentation, data analysis, simulation support, tutoring in fundamentals, technical drawing support (within competence).</td><td>Three-level skills roadmap, portfolio, software access, client scope, quality checks and liability boundaries.</td></tr>
+<tr><td><strong>B. Startup</strong></td><td>A product or service solving an industrial problem: process monitoring, water / resource efficiency, materials, waste tracking or industrial software.</td><td>Customer need, pilot partner, IP, technical validation, funding, regulatory approvals and founder capability.</td></tr>
+<tr><td><strong>C. Business / trade</strong></td><td>Industrial equipment / consumables distribution, engineering services, testing services or a properly authorised manufacturing operation.</td><td>Capital, site, licences, suppliers, environmental / safety approvals, insurance, quality system and cash-flow plan.</td></tr></tbody></table></div>
+
+      <h3>5.2 Skills-first portfolio ladder</h3>
+      <div class="table-wrap"><table><thead><tr><th>Level</th><th>Build evidence of capability</th><th>Portfolio idea</th></tr></thead><tbody><tr><td><strong>Foundation</strong></td><td>Engineering maths, material / energy balances, spreadsheets, technical communication and safety literacy.</td><td>A clearly labelled, classroom-level mass-balance case study using a harmless, non-operational example.</td></tr>
+<tr><td><strong>Applied</strong></td><td>Process-flow diagrams, data visualisation, equipment fundamentals, quality tools and simulation concepts.</td><td>A documented process-improvement analysis using public or synthetic data.</td></tr>
+<tr><td><strong>Professional readiness</strong></td><td>Project documentation, client communication, scope control, peer review and quality assurance.</td><td>A portfolio with assumptions, source references, limitations and reviewer feedback.</td></tr></tbody></table></div>
+
+      <h3>5.3 Startup themes to investigate</h3>
+      <div class="table-wrap"><table><thead><tr><th>Theme</th><th>Possible customer problem</th><th>What must be proven</th></tr></thead><tbody><tr><td><strong>Water and resource efficiency</strong></td><td>Manufacturers want better monitoring, reuse planning and reduced resource losses.</td><td>Performance under real site conditions, permits, water quality, operating cost and maintenance.</td></tr>
+<tr><td><strong>Process analytics</strong></td><td>Plants need better visibility into downtime, energy use, quality drift and yield.</td><td>Data access, cybersecurity, integration, measurable value and user adoption.</td></tr>
+<tr><td><strong>Specialty materials</strong></td><td>Customers need materials with particular performance or supply characteristics.</td><td>Technical validation, reproducibility, IP, scale-up and customer qualification.</td></tr>
+<tr><td><strong>Waste and circularity</strong></td><td>Businesses need compliant ways to reduce, segregate or recover waste.</td><td>Applicable waste rules, safe handling, licensed partners and verified environmental outcomes.</td></tr>
+<tr><td><strong>Bioprocess / food technologies</strong></td><td>Manufacturers seek more efficient production, purification or quality control.</td><td>Product safety, quality systems, validation, regulatory requirements and scale-up.</td></tr></tbody></table></div>
+
+      <h3>5.4 Indian registrations and support sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Use it for</th></tr></thead><tbody><tr><td><strong>Startup India</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a></td><td>DPIIT recognition, startup learning and schemes.</td></tr>
+<tr><td><strong>Udyam Registration</strong></td><td><a class="ext-link" href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a></td><td>MSME registration information.</td></tr>
+<tr><td><strong>Ministry of MSME</strong></td><td><a class="ext-link" href="https://msme.gov.in/" target="_blank" rel="noopener noreferrer">msme.gov.in</a></td><td>MSME schemes and support.</td></tr>
+<tr><td><strong>Invest India</strong></td><td><a class="ext-link" href="https://www.investindia.gov.in/" target="_blank" rel="noopener noreferrer">investindia.gov.in</a></td><td>Sector and investment context.</td></tr>
+<tr><td><strong>DGFT</strong></td><td><a class="ext-link" href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer">dgft.gov.in</a></td><td>Import / export rules and IEC information.</td></tr>
+<tr><td><strong>CPCB / State PCB</strong></td><td><a class="ext-link" href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer">cpcb.nic.in</a></td><td>Environmental consents, standards and waste authorisations (plus state PCB websites).</td></tr>
+<tr><td><strong>PARIVESH / MoEFCC</strong></td><td><a class="ext-link" href="https://parivesh.nic.in/" target="_blank" rel="noopener noreferrer">parivesh.nic.in</a> · <a class="ext-link" href="https://moef.gov.in/" target="_blank" rel="noopener noreferrer">moef.gov.in</a></td><td>Environmental clearance process and applicable notifications.</td></tr></tbody></table></div>
+
+      <h3>5.5 Legal, safety and financial reality</h3>
+      <p>Chemical manufacturing is not a casual home or student project. A real facility may need land-use checks, factory permissions, environmental clearance where applicable, Consent to Establish / Operate <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Press Information Bureau, MoEFCC. 2026 update on uniform consent guidelines under Air and Water Acts and CTE / CTO process.">[E9]</a>, waste authorisations, fire and building approvals, worker-safety systems, qualified staff and product-specific permissions. Requirements vary by process, scale, state and product. This guide intentionally does not provide chemical production recipes or operational handling instructions.</p><p>No capital range, profit margin or typical time-to-income is quoted: these depend heavily on product, process, scale, location, compliance and customers. Before investing, obtain qualified engineering, environmental, legal and accounting advice. Early revenue is uncertain; many startups do not survive.</p>
+
+      <h3>5.6 A decision tree</h3>
+      <p><strong>From idea to a responsible business</strong></p>
+      <div class="flow-row">
+        <div class="flow-box green">Have a defined customer problem?</div><span class="flow-arrow">→</span><div class="flow-box alt">Validate with users / experts</div><span class="flow-arrow">→</span><div class="flow-box green">Choose service, product or trade</div><span class="flow-arrow">→</span><div class="flow-box alt">Check compliance, cost and risk</div><span class="flow-arrow">→</span><div class="flow-box green">Pilot, review and iterate</div>
+      </div>
+    </section>
+
+    <section id="part-06" class="section-block">
+      <div class="part-banner part-06">
+        <div class="part-num">PART 06</div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Five layers from school foundations to a job-ready learning path. Exam syllabus must come from the official current-year notification.</p>
+      </div>
+      <h3>6.1 Five layers of the syllabus</h3>
+      <div class="table-wrap"><table><thead><tr><th>Layer</th><th>What it covers</th><th>Where it should come from</th></tr></thead><tbody><tr><td><strong>1. Foundation</strong></td><td>Class 11–12 mathematics, physics and chemistry; basic computing and communication.</td><td>Board syllabus and current entrance-exam notification.</td></tr>
+<tr><td><strong>2. Degree core</strong></td><td>Engineering mathematics, material / energy balances, thermodynamics, fluid mechanics, heat and mass transfer, reaction engineering, control and design.</td><td>AICTE model curriculum <a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a> plus three current institute syllabi.</td></tr>
+<tr><td><strong>3. Specialisation</strong></td><td>Polymers, process systems, bioprocess, energy, materials, environment, catalysis, advanced separations and sustainability.</td><td>University department electives, <a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">NPTEL</a> and <a class="ext-link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">MIT OpenCourseWare</a>.</td></tr>
+<tr><td><strong>4. Exam syllabus</strong></td><td>GATE CH <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a> or a recruiter-specific technical exam syllabus and pattern.</td><td>Official exam / recruiter notification PDF only.</td></tr>
+<tr><td><strong>5. Self-learning roadmap</strong></td><td>A beginner-to-job-ready sequence with small, safe, well-documented projects.</td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">NPTEL</a>, <a class="ext-link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">SWAYAM</a>, <a class="ext-link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">MIT OCW</a>, textbooks and employer / professional resources.</td></tr></tbody></table></div>
+
+      <h3>6.2 Degree-core map: common topics</h3>
+      <div class="table-wrap"><table><thead><tr><th>Stage</th><th>Representative topics</th></tr></thead><tbody><tr><td><strong>Year 1 foundation</strong></td><td>Engineering mathematics; physics; chemistry; basic electrical / electronics; programming; engineering graphics; communication.</td></tr>
+<tr><td><strong>Year 2 core</strong></td><td>Material and energy balances; thermodynamics; fluid mechanics; heat transfer; mass transfer; numerical methods.</td></tr>
+<tr><td><strong>Year 3 core</strong></td><td>Chemical reaction engineering; particle / fluid-particle processing; process control; process technology and economics; chemical engineering laboratories.</td></tr>
+<tr><td><strong>Year 4 integration</strong></td><td>Process design and simulation; instrumentation; electives; project / internship; plant design and economics; technical communication.</td></tr></tbody></table></div>
+      <p class="note">This is an orientation map, not a substitute for a university&#39;s semester-wise syllabus. The AICTE model curriculum lists core topics including material and energy balance computations, transport phenomena, thermodynamics, heat transfer, mass transfer, fluid mechanics, numerical methods, reaction engineering, particle processing, process technology and economics, process control, laboratories and design / simulation. <a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a></p>
+
+      <h3>6.3 Specialisation menu</h3>
+      <div class="table-wrap"><table><thead><tr><th>Specialisation</th><th>Topics to explore</th><th>Related career families</th></tr></thead><tbody><tr><td><strong>Process systems / design</strong></td><td>Simulation, optimisation, process integration, equipment design and control.</td><td><a class="internal-link mono" href="#family-3-1">3.1</a>, <a class="internal-link mono" href="#family-3-2">3.2</a>, <a class="internal-link mono" href="#family-3-6">3.6</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr>
+<tr><td><strong>Energy / sustainability</strong></td><td>Energy efficiency, heat integration, renewables, water and resource management.</td><td><a class="internal-link mono" href="#family-3-1">3.1</a>, <a class="internal-link mono" href="#family-3-5">3.5</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr>
+<tr><td><strong>Polymers / materials</strong></td><td>Polymer science, rheology, composites, materials processing and testing.</td><td><a class="internal-link mono" href="#family-3-3">3.3</a>, <a class="internal-link mono" href="#family-3-4">3.4</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr>
+<tr><td><strong>Bioprocess / pharma</strong></td><td>Bioreaction engineering, fermentation, downstream processing, validation.</td><td><a class="internal-link mono" href="#family-3-3">3.3</a>, <a class="internal-link mono" href="#family-3-4">3.4</a>, <a class="internal-link mono" href="#family-3-7">3.7</a></td></tr>
+<tr><td><strong>Environment</strong></td><td>Water / wastewater, air pollution, waste management and environmental systems.</td><td><a class="internal-link mono" href="#family-3-5">3.5</a>, <a class="internal-link mono" href="#family-3-8">3.8</a></td></tr></tbody></table></div>
+
+      <h3>6.4 GATE Chemical Engineering (CH)</h3>
+      <p>The GATE 2027 organising institute lists Chemical Engineering as paper code CH and warns candidates that syllabi have been revised. The official page provides the current syllabus link and paper information. The exam page should be checked directly before preparing or publishing a topic list. <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a></p>
+
+      <h3>6.5 Three syllabi, one common core: method</h3>
+      <ul><li>Download the current B.Tech Chemical Engineering syllabus from three institutions: one IIT / NIT, one state university and one private university.</li><li>Compare topic names and semester placement; mark topics appearing in at least two syllabi as the common core.</li><li>Mark institute-specific electives as extras, not universal requirements.</li><li>Attach one free lecture and one reading to each major topic.</li><li>Save the three syllabus PDFs, publication year and source URL in the source log.</li></ul>
+      <p class="note">Status in this guide: the method is specified, but a full three-institute topic-by-topic comparison has not been completed. Do not label the semester map above as a verified national common core.</p>
+
+      <h3>6.6 Self-learning roadmap</h3>
+      <div class="table-wrap"><table><thead><tr><th>Step</th><th>Focus</th><th>Evidence of learning</th></tr></thead><tbody><tr><td><strong>1. Refresh foundations</strong></td><td>Algebra, calculus, basic physics / chemistry, units, dimensions and spreadsheets.</td><td>Correctly explain units, assumptions and a simple balance.</td></tr>
+<tr><td><strong>2. Learn the core</strong></td><td>Thermodynamics, fluid mechanics, heat / mass transfer and reaction engineering.</td><td>Solve textbook problems and explain the physical meaning of results.</td></tr>
+<tr><td><strong>3. Connect the process</strong></td><td>Process diagrams, control concepts, quality, safety and economics.</td><td>Prepare a source-labelled process description and identify assumptions.</td></tr>
+<tr><td><strong>4. Explore one specialisation</strong></td><td>Choose energy, polymers, bioprocess, environment or process design.</td><td>Complete a supervised academic project or literature review.</td></tr>
+<tr><td><strong>5. Prepare for work</strong></td><td>Communication, teamwork, documentation, internships and interview practice.</td><td>Portfolio, CV, project log and professional feedback.</td></tr></tbody></table></div>
+
+      <h3>6.7 Free / open learning sources</h3>
+      <div class="table-wrap"><table><thead><tr><th>Source</th><th>Website</th><th>Useful for</th></tr></thead><tbody><tr><td><strong>NPTEL</strong></td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">nptel.ac.in</a></td><td>IIT / IISc lectures and course pages across engineering.</td></tr>
+<tr><td><strong>SWAYAM</strong></td><td><a class="ext-link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">swayam.gov.in</a></td><td>Indian online courses and course outlines.</td></tr>
+<tr><td><strong>MIT OpenCourseWare</strong></td><td><a class="ext-link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">ocw.mit.edu</a></td><td>Open university lecture notes and course materials.</td></tr>
+<tr><td><strong>AICTE</strong></td><td><a class="ext-link" href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer">aicte.gov.in</a></td><td>Model curriculum and engineering education frameworks (<a class="ref-link" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer" title="E5 (Tier 1): AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.">[E5]</a>).</td></tr>
+<tr><td><strong>GATE 2027</strong></td><td><a class="ext-link" href="https://gate2027.iitm.ac.in/" target="_blank" rel="noopener noreferrer">gate2027.iitm.ac.in</a></td><td>Current CH paper syllabus and exam details (<a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a>).</td></tr></tbody></table></div>
+    </section>
+
+    <section id="part-07" class="section-block">
+      <div class="part-banner part-07">
+        <div class="part-num">PART 07</div>
+        <h2>Quality, legal and the four-week plan</h2>
+        <p>Protect students and interviewees, make every number traceable, and turn the profile into a maintained research asset.</p>
+      </div>
+      <h3>7.1 Content rules that protect the guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Rule</th></tr></thead><tbody><tr><td><strong>Copyright</strong></td><td>Summarise in original words and link to the source. Do not copy full tables, diagrams, photos or videos from third parties.</td></tr>
+<tr><td><strong>Documents</strong></td><td>Link to official PDFs. If hosting a copy, confirm the publisher permits it.</td></tr>
+<tr><td><strong>Interviews</strong></td><td>Obtain written consent for recording, editing and publishing. Offer review and respect removal requests.</td></tr>
+<tr><td><strong>Minors&#39; data</strong></td><td>Collect the minimum necessary information. India&#39;s DPDP Act has special requirements relating to children&#39;s personal data; obtain legal advice before collecting any such data.</td></tr>
+<tr><td><strong>Disclaimers</strong></td><td>Show &#39;as of&#39; dates. Salaries, admissions, eligibility and rules are indicative; readers must confirm current official requirements.</td></tr>
+<tr><td><strong>AI assistance</strong></td><td>Use AI to organise or summarise, never as a source of facts. Every factual claim must trace to a source and date.</td></tr>
+<tr><td><strong>Safety</strong></td><td>Do not publish unsafe operating instructions. Plant work and chemical processes require trained, authorised people and site-specific controls.</td></tr></tbody></table></div>
+
+      <h3>7.2 Estimated effort for one sector profile</h3>
+      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Playbook estimate</th><th>What it includes</th></tr></thead><tbody><tr><td><strong>Scope and sub-fields</strong></td><td>2 hours</td><td>Branch map and source skeleton.</td></tr>
+<tr><td><strong>Jobs and market data</strong></td><td>4 hours</td><td>Roles, employers, salaries, hiring routes and demand signals.</td></tr>
+<tr><td><strong>Role reality / interviews</strong></td><td>4 hours (+ interview time)</td><td>Work lenses, interview scheduling and review.</td></tr>
+<tr><td><strong>Degrees and courses</strong></td><td>3 hours</td><td>Eligibility, exams, fees, institutes and next steps.</td></tr>
+<tr><td><strong>Self-employment / startups</strong></td><td>3 hours</td><td>Routes, examples, registrations and risks.</td></tr>
+<tr><td><strong>Syllabus map</strong></td><td>3 hours</td><td>Five layers, official exams and learning sources.</td></tr>
+<tr><td><strong>Review and publish</strong></td><td>2 hours</td><td>Domain review, copy-edit, source checks and next review date.</td></tr>
+<tr><td><strong>Total</strong></td><td>About 21 hours</td><td>Planning estimate from the playbook; not measured time.</td></tr></tbody></table></div>
+
+      <h3>7.3 Four-week plan</h3>
+      <div class="table-wrap"><table><thead><tr><th>Week</th><th>Focus</th><th>Output</th></tr></thead><tbody><tr><td><span class="mono">1</span></td><td>Set up source log and template; pilot one complete chemical-engineering profile.</td><td>One reviewed pilot and a refined checklist.</td></tr>
+<tr><td><span class="mono">2</span></td><td>Research three role clusters in parallel; collect job ads; book professional interviews.</td><td>Three role / family drafts and interview schedule.</td></tr>
+<tr><td><span class="mono">3</span></td><td>Complete three more role clusters; record interviews; ask faculty / industry reviewers to check the drafts.</td><td>Six role / family drafts and first interviews.</td></tr>
+<tr><td><span class="mono">4</span></td><td>Complete remaining roles; full review; test links; update the source log and next-review dates.</td><td>Complete sector profile ready for a controlled beta.</td></tr></tbody></table></div>
+
+      <h3>7.4 Team roles</h3>
+      <div class="table-wrap"><table><thead><tr><th>Role</th><th>Responsibility</th></tr></thead><tbody><tr><td><strong>Researchers (2–3)</strong></td><td>Collect official and market sources, job ads, employer lists and course data; log every fact.</td></tr>
+<tr><td><strong>Domain reviewer</strong></td><td>Chemical-engineering faculty member or experienced professional checks technical accuracy and role realism.</td></tr>
+<tr><td><strong>Editor</strong></td><td>Makes language student-friendly; checks ranges, dates, consistency and caveats.</td></tr>
+<tr><td><strong>Data-entry owner</strong></td><td>Loads approved content into the platform and sets refresh dates.</td></tr></tbody></table></div>
+
+      <h3>7.5 Source-log columns</h3>
+      <p class="mono" style="font-size:13.5px;background:var(--surface);border:1px solid var(--border);padding:14px 16px;border-radius:8px;">
+        sector · sub_field · field_name · value · source_url · source_tier · date_accessed · verified_by · next_review · subjects_required · notes
+      </p>
+
+      <h3>7.6 Done checklist for this guide</h3>
+      <div class="table-wrap"><table><thead><tr><th>Checklist item</th><th>Status in this edition</th><th>Next action</th></tr></thead><tbody><tr><td><strong>Six screens for every family</strong></td><td>Structured for all eight families; some role facts are qualitative.</td><td>Domain reviewer should verify family scope and pathways.</td></tr>
+<tr><td><strong>Three or more roles with India and abroad data</strong></td><td>Eight role families mapped; overseas pay is detailed only for the US benchmark.</td><td>Add country / role-specific Job Bank and official labour data.</td></tr>
+<tr><td><strong>Salary as ranges with year</strong></td><td>India sample and US median provided; not enough evidence for robust India role-level ranges.</td><td>Run 30–50-posting samples per role and experience band.</td></tr>
+<tr><td><strong>Three interviews recorded with consent</strong></td><td>Open; interview script supplied.</td><td>Record and review at least three interviews.</td></tr>
+<tr><td><strong>Course cards with subject eligibility</strong></td><td>B.Tech and PG route cards drafted; exact institute rules not exhaustively checked.</td><td>Verify current admission brochures and fees.</td></tr>
+<tr><td><strong>Startup examples verified</strong></td><td>Opportunity themes and official registration sources listed; no named startup case studies verified.</td><td>Research company examples, founders, funding and failures.</td></tr>
+<tr><td><strong>Syllabus map with free lectures linked</strong></td><td>Five layers and sources supplied; three-institute comparison not run.</td><td>Complete comparison and attach specific course links.</td></tr>
+<tr><td><strong>Every fact has URL, tier and date</strong></td><td>Key figures and official frameworks sourced; general role descriptions are labelled as orientation.</td><td>Complete row-level source log and human link audit.</td></tr>
+<tr><td><strong>Domain reviewer signed off</strong></td><td>Open.</td><td>Obtain faculty / industry review.</td></tr>
+<tr><td><strong>Next review date set</strong></td><td>Refresh cadence below; individual owner not assigned.</td><td>Assign a data owner and calendar dates.</td></tr>
+<tr><td><strong>Job-ad mining (30–50 postings per role)</strong></td><td>Open; methodology provided.</td><td>Run quarterly and retain dated samples.</td></tr></tbody></table></div>
+
+      <h3>7.7 Refresh cadence</h3>
+      <div class="table-wrap"><table><thead><tr><th>Data</th><th>Refresh</th><th>Why</th></tr></thead><tbody><tr><td><strong>Recruitment notices / exam dates</strong></td><td>Weekly during active recruitment season</td><td>Deadlines and eligibility can change.</td></tr>
+<tr><td><strong>Admissions, fees and eligibility</strong></td><td>Yearly before admissions</td><td>Institutions revise criteria and fee schedules.</td></tr>
+<tr><td><strong>Degree syllabus</strong></td><td>Yearly</td><td>Curricula and elective structures change.</td></tr>
+<tr><td><strong>Salary ranges and hiring skills</strong></td><td>Every 3–6 months</td><td>Market conditions and job-ad requirements move.</td></tr>
+<tr><td><strong>Employer / startup lists</strong></td><td>Quarterly</td><td>Firms expand, merge, close or change focus.</td></tr>
+<tr><td><strong>Practitioner interviews</strong></td><td>Every 2–3 years</td><td>Roles, tools and work practices evolve.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-a" class="section-block">
+      <div class="kicker">APPENDIX A</div>
+      <h2 class="section-heading">References and source log</h2>
+      <p>Access date for the web sources below: 14 December 2026. Tier reflects source authority for the specific claim. Search-result snippets and salary portals should be re-opened before publication; links and rules may change. Every link below is active and clickable.</p>
+      <div class="table-wrap"><table><thead><tr><th>Code / tier</th><th>Source and use</th><th>Link</th></tr></thead><tbody><tr><td><a id="ref-E1" class="ref-link mono" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer">[E1]</a> · Tier 1</td><td>US Bureau of Labor Statistics, Occupational Outlook Handbook: Chemical Engineers. US employment, May 2025 median pay, 2025–35 outlook and annual openings.</td><td><a class="ext-link mono break-url" href="https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm" target="_blank" rel="noopener noreferrer">https://www.bls.gov/ooh/architecture-and-engineering/chemical-engineers.htm</a></td></tr>
+<tr><td><a id="ref-E2" class="ref-link mono" href="https://www.niti.gov.in/node/2394" target="_blank" rel="noopener noreferrer">[E2]</a> · Tier 1</td><td>NITI Aayog, Chemical Industry: Powering India&#39;s Participation in Global Value Chains. Sector size, structure and outlook.</td><td><a class="ext-link mono break-url" href="https://www.niti.gov.in/node/2394" target="_blank" rel="noopener noreferrer">https://www.niti.gov.in/node/2394</a></td></tr>
+<tr><td><a id="ref-E3" class="ref-link mono" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980" target="_blank" rel="noopener noreferrer">[E3]</a> · Tier 1</td><td>Press Information Bureau / Department of Chemicals &amp; Petrochemicals, Economic Survey 2025–26 highlights. Manufacturing GVA contribution and selected production trend.</td><td><a class="ext-link mono break-url" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980" target="_blank" rel="noopener noreferrer">https://www.pib.gov.in/PressReleasePage.aspx?PRID=2220980</a></td></tr>
+<tr><td><a id="ref-E4" class="ref-link mono" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer">[E4]</a> · Tier 3</td><td>Indeed India, Chemical Engineer salary page. Small salary sample and job-posting employer estimates.</td><td><a class="ext-link mono break-url" href="https://in.indeed.com/career/chemical-engineer/salaries" target="_blank" rel="noopener noreferrer">https://in.indeed.com/career/chemical-engineer/salaries</a></td></tr>
+<tr><td><a id="ref-E5" class="ref-link mono" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer">[E5]</a> · Tier 1</td><td>AICTE, Model Curriculum for Undergraduate Degree in Chemical Engineering. Four-year / 160-credit curriculum structure and core course list.</td><td><a class="ext-link mono break-url" href="https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf" target="_blank" rel="noopener noreferrer">https://www.aicte.gov.in/sites/default/files/ug-vol2.pdf</a></td></tr>
+<tr><td><a id="ref-E6" class="ref-link mono" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer">[E6]</a> · Tier 1</td><td>GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.</td><td><a class="ext-link mono break-url" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer">https://gate2027.iitm.ac.in/exam_papers_and_syllabus</a></td></tr>
+<tr><td><a id="ref-E7" class="ref-link mono" href="https://www.che.iitb.ac.in/old/ug-admission" target="_blank" rel="noopener noreferrer">[E7]</a> · Tier 1</td><td>IIT Bombay Chemical Engineering department, undergraduate admission information. Historical admission pathway context; current JEE / JoSAA brochure must govern.</td><td><a class="ext-link mono break-url" href="https://www.che.iitb.ac.in/old/ug-admission" target="_blank" rel="noopener noreferrer">https://www.che.iitb.ac.in/old/ug-admission</a></td></tr>
+<tr><td><a id="ref-E8" class="ref-link mono" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer">[E8]</a> · Tier 2</td><td>IIT Hyderabad Chemical Engineering placement brochure. Examples of recruiter names and role titles; not a live vacancy list.</td><td><a class="ext-link mono break-url" href="https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf" target="_blank" rel="noopener noreferrer">https://ocs.iith.ac.in/Placement%20Brochures/Chemical%20Engineering.pdf</a></td></tr>
+<tr><td><a id="ref-E9" class="ref-link mono" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer">[E9]</a> · Tier 1</td><td>Press Information Bureau, MoEFCC. 2026 update on uniform consent guidelines under Air and Water Acts and CTE / CTO process.</td><td><a class="ext-link mono break-url" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer">https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415</a></td></tr>
+<tr><td><a id="ref-E10" class="ref-link mono" href="https://noc.esdc.gc.ca/Structure/NOCProfile?Code=21320&amp;GocTemplateCulture=en-CA&amp;Version=2026.0" target="_blank" rel="noopener noreferrer">[E10]</a> · Tier 1</td><td>Canada, National Occupational Classification 2026, unit group 21320 Chemical Engineers. Occupational titles and scope.</td><td><a class="ext-link mono break-url" href="https://noc.esdc.gc.ca/Structure/NOCProfile?Code=21320&amp;GocTemplateCulture=en-CA&amp;Version=2026.0" target="_blank" rel="noopener noreferrer">https://noc.esdc.gc.ca/Structure/NOCProfile?Code=21320&amp;GocTemplateCulture=en-CA&amp;Version=2026.0</a></td></tr>
+<tr><td><a id="ref-E11" class="ref-link mono" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/243131-chemical-engineer" target="_blank" rel="noopener noreferrer">[E11]</a> · Tier 1</td><td>Jobs and Skills Australia, Chemical Engineer occupation profile. Employment count and main employing industry.</td><td><a class="ext-link mono break-url" href="https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/243131-chemical-engineer" target="_blank" rel="noopener noreferrer">https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/243131-chemical-engineer</a></td></tr>
+<tr><td><a id="ref-E12" class="ref-link mono" href="https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars" target="_blank" rel="noopener noreferrer">[E12]</a> · Tier 1</td><td>Ministry of Chemicals and Fertilizers answer to Rajya Sabha, 10 March 2026. Official sector output table and context.</td><td><a class="ext-link mono break-url" href="https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars" target="_blank" rel="noopener noreferrer">https://sansad.in/getFile/annex/270/AU1948_wyBCTu.pdf?source=pqars</a></td></tr></tbody></table></div>
+      <h3>Additional official starting points</h3>
+      <div class="table-wrap"><table><thead><tr><th>Topic</th><th>Website</th></tr></thead><tbody><tr><td><strong>National entrance examinations</strong></td><td><a class="ext-link" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer">nta.ac.in</a></td></tr>
+<tr><td><strong>Counselling / seat allocation</strong></td><td><a class="ext-link" href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer">josaa.nic.in</a></td></tr>
+<tr><td><strong>Engineering programme framework</strong></td><td><a class="ext-link" href="https://www.aicte.gov.in/" target="_blank" rel="noopener noreferrer">aicte.gov.in</a></td></tr>
+<tr><td><strong>Institution rankings</strong></td><td><a class="ext-link" href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer">nirfindia.org</a></td></tr>
+<tr><td><strong>Online engineering courses</strong></td><td><a class="ext-link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">nptel.ac.in</a> · <a class="ext-link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">swayam.gov.in</a> · <a class="ext-link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">ocw.mit.edu</a></td></tr>
+<tr><td><strong>Environment and pollution control</strong></td><td><a class="ext-link" href="https://cpcb.nic.in/" target="_blank" rel="noopener noreferrer">cpcb.nic.in</a> · <a class="ext-link" href="https://moef.gov.in/" target="_blank" rel="noopener noreferrer">moef.gov.in</a> · <a class="ext-link" href="https://parivesh.nic.in/" target="_blank" rel="noopener noreferrer">parivesh.nic.in</a></td></tr>
+<tr><td><strong>Startup and MSME support</strong></td><td><a class="ext-link" href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer">startupindia.gov.in</a> · <a class="ext-link" href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer">udyamregistration.gov.in</a> · <a class="ext-link" href="https://msme.gov.in/" target="_blank" rel="noopener noreferrer">msme.gov.in</a></td></tr>
+<tr><td><strong>Public-sector vacancies</strong></td><td><a class="ext-link" href="https://www.ncs.gov.in/" target="_blank" rel="noopener noreferrer">ncs.gov.in</a> · <a class="ext-link" href="https://employmentnews.gov.in/" target="_blank" rel="noopener noreferrer">employmentnews.gov.in</a> <span class="muted">(Official careers pages of each PSU / department; Employment News)</span></td></tr></tbody></table></div>
+    </section>
+
+    <section id="appendix-b" class="section-block">
+      <div class="kicker">APPENDIX B</div>
+      <h2 class="section-heading">Glossary</h2>
+      <div class="table-wrap"><table><thead><tr><th>Term</th><th>Plain-language meaning</th></tr></thead><tbody><tr><td><strong>Batch process</strong></td><td>A process carried out in separate charges or lots rather than continuously.</td></tr>
+<tr><td><strong>Bioprocess</strong></td><td>A process that uses cells, enzymes or biological systems to make or transform a product.</td></tr>
+<tr><td><strong>CTE / CTO</strong></td><td>Consent to Establish / Consent to Operate, issued by the relevant pollution control authority where applicable. <a class="ref-link" href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219415" target="_blank" rel="noopener noreferrer" title="E9 (Tier 1): Press Information Bureau, MoEFCC. 2026 update on uniform consent guidelines under Air and Water Acts and CTE / CTO process.">[E9]</a></td></tr>
+<tr><td><strong>EPC</strong></td><td>Engineering, Procurement and Construction: a project-delivery model for industrial facilities.</td></tr>
+<tr><td><strong>GATE CH</strong></td><td>The Graduate Aptitude Test in Engineering paper code for Chemical Engineering. <a class="ref-link" href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus" target="_blank" rel="noopener noreferrer" title="E6 (Tier 1): GATE 2027, IIT Madras organising institute. Current test papers, CH code and revised syllabus links.">[E6]</a></td></tr>
+<tr><td><strong>Mass transfer</strong></td><td>Movement of a component from one place or phase to another.</td></tr>
+<tr><td><strong>P&amp;ID</strong></td><td>Piping and Instrumentation Diagram: a detailed drawing of process equipment, piping and instrumentation.</td></tr>
+<tr><td><strong>PFD</strong></td><td>Process Flow Diagram: a high-level map of process steps and major streams.</td></tr>
+<tr><td><strong>Process control</strong></td><td>Measurement and adjustment of process variables to keep operation within intended conditions.</td></tr>
+<tr><td><strong>Process safety</strong></td><td>Management of hazards associated with industrial processes and prevention of major incidents.</td></tr>
+<tr><td><strong>Scale-up</strong></td><td>Translating a process from lab or pilot scale to larger production scale.</td></tr>
+<tr><td><strong>Specialty chemicals</strong></td><td>Often application-specific products sold for performance or function rather than only bulk volume.</td></tr>
+<tr><td><strong>Transport phenomena</strong></td><td>The linked study of momentum, heat and mass transfer.</td></tr>
+<tr><td><strong>Validation</strong></td><td>Documented evidence that a process or system can consistently meet defined requirements.</td></tr></tbody></table></div>
+      <h3>Quick source-check questions</h3>
+      <ul><li>Is the source official, professional, market or community?</li><li>Does the figure refer to India, the US or another country — and which year?</li><li>Is the salary base pay, total compensation, CTC, median or self-reported average?</li><li>Does the exam / admission rule come from the current official notification?</li><li>Has a human domain reviewer checked the technical description and the link?</li></ul>
+      <div class="rule-box">
+        <div class="kicker">THE RULE TO REMEMBER</div>
+        <p style="font-family:Georgia,serif;font-size:1.25rem;margin:6px 0 8px;">Every fact on a career platform should trace to a source and a date.</p>
+        <p class="muted" style="margin:0;">End of guide · Chemical Engineering Careers · Research edition, December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var input = document.getElementById('guide-search');
+      if (!input) return;
+      var blocks = Array.prototype.slice.call(document.querySelectorAll('.section-block table tbody tr, .family-card'));
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        if (!q) {
+          blocks.forEach(function (el) { el.classList.remove('hidden-by-search'); });
+          return;
+        }
+        document.querySelectorAll('.family-card').forEach(function (card) {
+          var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+          card.classList.toggle('hidden-by-search', !match);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

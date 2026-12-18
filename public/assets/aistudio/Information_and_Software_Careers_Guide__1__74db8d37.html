@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Information &amp; Software Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part career data guide covering Information Science &amp; Engineering (ISE), Cloud Computing, SaaS Platforms, DevOps &amp; SRE, Web3 &amp; Blockchain, and Full-Stack Development.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --bg-surface-warm: #faf9f6;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --ink-muted: #71717a;
+      --border-hairline: #e4e4e7;
+      --border-strong: #d4d4d8;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-soft: #fff7ed;
+      --accent-border: #fed7aa;
+      --cover-bg: #18181b;
+      --cover-accent: #fb923c;
+      --part-1: #9a3412;
+      --part-2: #18181b;
+      --part-3: #5b21b6;
+      --part-4: #7c2d12;
+      --part-5: #14532d;
+      --part-6: #854d0e;
+      --part-7: #3f3f46;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      margin: 0;
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-primary); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.2; color: var(--ink-primary); }
+    p { margin: 0 0 0.85rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      padding: 0.1em 0.38em;
+      border-radius: 4px;
+    }
+
+    /* Sticky Top Utility Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--accent-primary);
+      display: inline-block;
+    }
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 240px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 310px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 0.48rem 2.2rem 0.48rem 2.15rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-warm);
+      color: var(--ink-primary);
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .search-wrap input:focus {
+      border-color: var(--accent-primary);
+      background: #fff;
+    }
+    .search-icon {
+      position: absolute;
+      left: 0.68rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+    .search-clear {
+      position: absolute;
+      right: 0.4rem;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      font-size: 0.85rem;
+      padding: 0.15rem 0.35rem;
+      display: none;
+    }
+    .search-clear.show { display: inline-flex; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--ink-primary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-surface-alt); text-decoration: none; }
+    .btn-primary {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #7c2d12; border-color: #7c2d12; }
+
+    .search-status {
+      display: none;
+      background: var(--accent-soft);
+      border-bottom: 1px solid var(--accent-border);
+      font-size: 0.82rem;
+      color: var(--accent-secondary);
+      padding: 0.45rem 1.25rem;
+      text-align: center;
+    }
+    .search-status.show { display: block; }
+
+    /* Container & Layout */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+    section.block-section {
+      padding: 3.25rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .searchable-hidden { display: none !important; }
+
+    /* Cover Hero */
+    .cover {
+      background: var(--cover-bg);
+      color: #f4f4f5;
+      padding: 3.5rem 0 3.25rem;
+      border-bottom: 4px solid var(--cover-accent);
+    }
+    .cover-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .cover-bars {
+      display: flex;
+      gap: 0.45rem;
+      margin-bottom: 1.5rem;
+    }
+    .cover-bars span {
+      height: 5px;
+      width: 34px;
+      border-radius: 99px;
+      display: inline-block;
+    }
+    .cover-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cover-accent);
+      margin-bottom: 0.85rem;
+    }
+    .cover h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .cover-lead {
+      font-size: 1.03rem;
+      color: #d4d4d8;
+      max-width: 56ch;
+      margin-bottom: 1.5rem;
+    }
+    .cover-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: #a1a1aa;
+    }
+    .cover-meta strong { color: #f4f4f5; font-weight: 600; }
+    .cover-diagram {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+    }
+    .cover-diagram figcaption {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: #a1a1aa;
+      margin-top: 0.65rem;
+      text-align: center;
+    }
+
+    /* Quick Jump Pills Strip */
+    .part-strip {
+      background: var(--bg-surface-warm);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .part-strip-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+    .part-chip {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-hairline);
+      background: #fff;
+      padding: 0.28rem 0.6rem;
+      border-radius: 4px;
+      transition: all 0.15s ease;
+    }
+    .part-chip:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+      text-decoration: none;
+    }
+
+    /* Part Banner */
+    .part-banner {
+      color: #fff;
+      padding: 2.35rem 0;
+    }
+    .part-banner-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.5rem;
+      align-items: baseline;
+    }
+    .part-num {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 5vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1;
+      opacity: 0.9;
+    }
+    .part-banner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      color: #fff;
+      margin-bottom: 0.4rem;
+    }
+    .part-banner p {
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      color: rgba(255,255,255,0.86);
+      margin: 0;
+      max-width: 72ch;
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      margin-bottom: 0.4rem;
+    }
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+    }
+    .sub-title {
+      font-family: var(--font-sans);
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 1.6rem 0 0.65rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .lead {
+      font-size: 0.98rem;
+      color: var(--ink-secondary);
+      max-width: 72ch;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Grids & Cards */
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.85rem; }
+    .card {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+    }
+    .card-white {
+      background: #fff;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.2rem;
+    }
+    .card h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      margin-bottom: 0.38rem;
+    }
+    .card p, .card-white p { font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 0.4rem; }
+    .card p:last-child, .card-white p:last-child { margin-bottom: 0; }
+
+    /* Callouts */
+    .callout {
+      border-left: 3.5px solid var(--accent-primary);
+      background: var(--accent-soft);
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: #431407;
+    }
+    .callout strong { color: #7c2d12; }
+    .callout-neutral {
+      border-left: 3.5px solid var(--ink-primary);
+      background: var(--bg-surface-alt);
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+    .callout-green {
+      border-left: 3.5px solid #14532d;
+      background: #f0fdf4;
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: #14532d;
+    }
+    .callout-purple {
+      border-left: 3.5px solid #5b21b6;
+      background: #f5f3ff;
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: #3b0764;
+    }
+
+    /* Badges */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 0.16rem 0.48rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+    .badge-core { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .badge-niche { background: #f0fdfa; border-color: #99f6e4; color: #0f766e; }
+    .badge-t1 { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .badge-t2 { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .badge-t3 { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .badge-t4 { background: #f4f4f5; border-color: #d4d4d8; color: #3f3f46; }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+    thead th {
+      background: var(--bg-surface-alt);
+      color: var(--ink-primary);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.72rem 0.9rem;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: 0.68rem 0.9rem;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+      color: var(--ink-secondary);
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody td strong { color: var(--ink-primary); }
+    .num { font-family: var(--font-mono); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 1.2rem 0;
+    }
+    .kpi {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--accent-primary);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1rem;
+    }
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.2;
+    }
+    .kpi-note {
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      margin-top: 0.3rem;
+    }
+
+    /* Citation Hover Tooltips */
+    .cite {
+      position: relative;
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7em;
+      font-weight: 600;
+      color: var(--accent-primary);
+      vertical-align: super;
+      padding: 0 2px;
+      text-decoration: none;
+    }
+    .cite:hover { text-decoration: underline; }
+    .cite::after {
+      content: attr(data-tip);
+      position: absolute;
+      bottom: 130%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 260px;
+      background: #18181b;
+      color: #f4f4f5;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 400;
+      line-height: 1.4;
+      padding: 0.5rem 0.65rem;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.12s ease;
+      z-index: 60;
+      text-align: left;
+      white-space: normal;
+    }
+    .cite:hover::after, .cite:focus::after { opacity: 1; visibility: visible; }
+
+    /* Discipline Article Cards (Part 03) */
+    .disc-article {
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 2.25rem;
+    }
+    .disc-head {
+      background: var(--bg-surface-alt);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 1.25rem 1.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .disc-num {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #5b21b6;
+      margin-bottom: 0.2rem;
+    }
+    .disc-head h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin-bottom: 0.25rem;
+    }
+    .disc-sub { font-size: 0.85rem; color: var(--ink-secondary); }
+    .disc-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .disc-body { padding: 1.35rem 1.45rem; }
+    .screens-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.15rem;
+    }
+    .screen-box {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+    }
+    .screen-label {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5b21b6;
+      margin-bottom: 0.35rem;
+    }
+    .screen-box p { font-size: 0.83rem; color: var(--ink-secondary); margin: 0; line-height: 1.5; }
+    .lens-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .lens-item { font-size: 0.82rem; color: var(--ink-secondary); }
+    .lens-item strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    /* Stacked Allocation Bars (3.10) */
+    .alloc-row {
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 0.75rem;
+    }
+    .alloc-label { font-size: 0.83rem; font-weight: 600; color: var(--ink-primary); }
+    .alloc-bar {
+      display: flex;
+      height: 26px;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: #fff;
+    }
+    .alloc-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      margin-top: 0.6rem;
+    }
+    .legend i {
+      width: 11px;
+      height: 11px;
+      border-radius: 2px;
+      display: inline-block;
+      margin-right: 0.35rem;
+      vertical-align: -1px;
+    }
+
+    /* Flow Diagram */
+    .flow-wrap {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+    }
+
+    /* Checklist */
+    .checklist { list-style: none; padding-left: 0; }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      padding: 0.48rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .chk {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-primary);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Footer */
+    footer {
+      background: #18181b;
+      color: #d4d4d8;
+      padding: 2.5rem 0;
+      font-size: 0.82rem;
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .cover-grid, .grid-3, .screens-grid { grid-template-columns: 1fr; }
+      .grid-2, .grid-4, .kpi-grid, .lens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .alloc-row { grid-template-columns: 1fr; gap: 0.35rem; }
+    }
+    @media (max-width: 600px) {
+      .grid-2, .grid-4, .kpi-grid, .lens-grid { grid-template-columns: 1fr; }
+      .part-banner-inner { grid-template-columns: 1fr; gap: 0.4rem; }
+      .topbar-actions { width: 100%; justify-content: flex-start; }
+      .search-wrap { max-width: none; }
+    }
+    @media print {
+      .topbar, .part-strip, .search-status { display: none !important; }
+      body { font-size: 11pt; }
+      .cover, .part-banner, .badge, .alloc-seg { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .disc-article, .card, .table-wrap { break-inside: avoid; }
+      a { color: #111827; text-decoration: none; }
+    }
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+
+  <!-- STICKY UTILITY BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>Information &amp; Software</span>
+        <span class="brand-sub">· Sub-Category 02 · Dec 2026</span>
+      </div>
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+          <input id="guide-search" type="search" placeholder="Filter roles, tools, exams, laws…" aria-label="Search guide">
+          <button id="search-clear" class="search-clear" type="button" title="Clear search">✕</button>
+        </div>
+        <button class="btn" type="button" onclick="window.print()">Save PDF</button>
+        <button class="btn btn-primary" type="button" id="download-html-btn">Download HTML</button>
+      </div>
+    </div>
+    <div id="search-status" class="search-status"></div>
+  </header>
+
+  <!-- COVER -->
+  <section class="cover" id="top">
+    <div class="container">
+      <div class="cover-grid">
+        <div>
+          <div class="cover-bars" aria-hidden="true">
+            <span style="background:#fb923c"></span>
+            <span style="background:#60a5fa"></span>
+            <span style="background:#a78bfa"></span>
+            <span style="background:#f97316"></span>
+            <span style="background:#4ade80"></span>
+            <span style="background:#facc15"></span>
+          </div>
+          <div class="cover-kicker">SUB-CATEGORY 02 · 6 DISCIPLINES · CAREER DATA GUIDE</div>
+          <h1>Information &amp; Software Careers</h1>
+          <p class="cover-lead">
+            A structured seven-part research guide to the six Information &amp; Software disciplines:
+            <strong>ISE</strong>, <strong>Cloud Computing</strong>, <strong>SaaS Platforms</strong>,
+            <strong>DevOps &amp; SRE</strong>, <strong>Web3 &amp; Blockchain</strong>, and
+            <strong>Full-Stack Development</strong> — covering roles, pay ranges, hiring routes,
+            degrees, startups, tax/legal reality, and syllabus.
+          </p>
+          <div class="cover-meta">
+            <div><strong>Template:</strong> Career Data Research Playbook (7 Parts)</div>
+            <div><strong>Access Date:</strong> 16 December 2026</div>
+            <div><strong>Work Setting:</strong> Urban Office / Remote</div>
+            <div><strong>Citations:</strong> [E1–E20] Tiered Source Log</div>
+          </div>
+        </div>
+        <figure class="cover-diagram">
+          <svg viewBox="0 0 420 265" width="100%" role="img" aria-label="Architecture map connecting the 6 Information and Software disciplines">
+            <defs>
+              <linearGradient id="g-accent" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fb923c" stop-opacity="0.28"></stop>
+                <stop offset="100%" stop-color="#9a3412" stop-opacity="0.08"></stop>
+              </linearGradient>
+            </defs>
+            <!-- Grid frame -->
+            <rect x="6" y="6" width="408" height="253" rx="10" fill="none" stroke="rgba(255,255,255,0.14)" stroke-dasharray="4 4"></rect>
+            <!-- Layer labels -->
+            <text x="20" y="28" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">APPLICATION &amp; PRODUCT LAYER</text>
+            <text x="20" y="114" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">DELIVERY, RELIABILITY &amp; PROTOCOL LAYER</text>
+            <text x="20" y="200" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">CORE ENGINEERING &amp; INFRASTRUCTURE FOUNDATION</text>
+            <!-- Top Row -->
+            <rect x="20" y="38" width="180" height="50" rx="7" fill="url(#g-accent)" stroke="#fb923c" stroke-width="1.3"></rect>
+            <text x="32" y="59" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.6 Full-Stack Dev</text>
+            <text x="32" y="75" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">UI · APIs · DBs · Auth</text>
+
+            <rect x="220" y="38" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#5eead4" stroke-width="1.2"></rect>
+            <text x="232" y="59" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.3 SaaS Platforms</text>
+            <text x="232" y="75" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">Multi-tenant · Billing · SLA</text>
+
+            <!-- Connectors -->
+            <path d="M110 88 V124 M310 88 V124 M200 63 H220" stroke="#71717a" stroke-width="1.2"></path>
+
+            <!-- Middle Row -->
+            <rect x="20" y="124" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#a78bfa" stroke-width="1.2"></rect>
+            <text x="32" y="145" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.4 DevOps &amp; SRE</text>
+            <text x="32" y="161" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">CI/CD · K8s · Observability</text>
+
+            <rect x="220" y="124" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#facc15" stroke-width="1.2"></rect>
+            <text x="232" y="145" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.5 Web3 &amp; Blockchain</text>
+            <text x="232" y="161" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">Contracts · Consensus · Audit</text>
+
+            <!-- Connectors -->
+            <path d="M110 174 V208 M310 174 V208 M200 149 H220" stroke="#71717a" stroke-width="1.2"></path>
+
+            <!-- Bottom Row -->
+            <rect x="20" y="208" width="180" height="42" rx="7" fill="rgba(96,165,250,0.16)" stroke="#60a5fa" stroke-width="1.3"></rect>
+            <text x="32" y="227" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.2" font-weight="700">3.1 ISE (Core)</text>
+            <text x="32" y="241" fill="#bfdbfe" font-family="JetBrains Mono, monospace" font-size="8">DSA · OS · DBMS · Networks</text>
+
+            <rect x="220" y="208" width="180" height="42" rx="7" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.2"></rect>
+            <text x="232" y="227" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.2" font-weight="700">3.2 Cloud Computing</text>
+            <text x="232" y="241" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="8">AWS · Azure · GCP · IaC</text>
+          </svg>
+          <figcaption>System stack showing how the six Sub-Category 02 disciplines reinforce each other in production.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY SECTION JUMP STRIP -->
+  <nav class="part-strip" aria-label="Guide sections">
+    <div class="part-strip-inner">
+      <a class="part-chip" href="#about">About</a>
+      <a class="part-chip" href="#contents">Contents</a>
+      <a class="part-chip" href="#part-01">01 Big Picture</a>
+      <a class="part-chip" href="#part-02">02 Jobs</a>
+      <a class="part-chip" href="#part-03">03 6 Disciplines</a>
+      <a class="part-chip" href="#part-04">04 Degrees</a>
+      <a class="part-chip" href="#part-05">05 Startups &amp; Law</a>
+      <a class="part-chip" href="#part-06">06 Syllabus</a>
+      <a class="part-chip" href="#part-07">07 Quality Plan</a>
+      <a class="part-chip" href="#appendix-a">Appendix A Sources</a>
+      <a class="part-chip" href="#appendix-b">Appendix B Glossary</a>
+    </div>
+  </nav>
+
+  <!-- ABOUT & SOURCE LADDER -->
+  <section class="block-section" id="about">
+    <div class="container">
+      <div class="eyebrow">Front Matter · How To Read This Guide</div>
+      <h2 class="sec-title">About this guide &amp; evidence rules</h2>
+      <p class="lead">
+        This file follows the <strong>Career Data Research Playbook</strong> rule verbatim:
+        <em>“Every fact on your site should trace to a source and a date.”</em> Hover or click any
+        numbered marker (for example <a class="cite" href="#ref-E1" data-tip="BLS Occupational Outlook Handbook — Software Developers, QA Analysts &amp; Testers (Tier 1, accessed 16 Dec 2026)">[E1]</a>)
+        to see the underlying source. Where a Playbook category does not map cleanly to a modern software niche
+        (such as a unified public-sector exam for <em>Web3 &amp; Blockchain</em> or a single aggregate salary label for <em>SaaS Platforms</em>),
+        the gap is stated explicitly rather than guessed.
+      </p>
+
+      <div class="grid-4">
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t1">Tier 1 · Official</span></div>
+          <h4>Regulators &amp; Exam Bodies</h4>
+          <p>BLS, GATE organising institute, AICTE, UGC, MeitY, FIU-IND, Income Tax Act, official docs (Kubernetes, Ethereum).</p>
+          <p><strong>Wins every conflict.</strong></p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t2">Tier 2 · Professional</span></div>
+          <h4>Associations &amp; Standards</h4>
+          <p>NASSCOM, CNCF, OWASP, NIST, Make it in Germany, UK National Careers Service, Singapore MOM COMPASS.</p>
+          <p>Used for role definitions, visas &amp; market structure.</p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t3">Tier 3 · Market Portals</span></div>
+          <h4>Job Boards &amp; Pay Bands</h4>
+          <p>Indeed India, Naukri, LinkedIn Jobs, Glassdoor, AmbitionBox, levels.fyi, Wellfound, Upwork.</p>
+          <p><strong>Always shown as ranges</strong> with city, currency &amp; date.</p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t4">Tier 4 · Community</span></div>
+          <h4>Creator &amp; Peer Colour</h4>
+          <p>YouTube explainers, Reddit, engineering blogs, GitHub discussions, Topmate mentor calls.</p>
+          <p>Colour &amp; lived reality only — <strong>never</strong> for rules or pay.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Hidden Playbook Fields Recorded Across All 6 Disciplines:</strong>
+        (1) <em>Class 11–12 subjects required:</em> Physics, Chemistry &amp; Mathematics (PCM) for AICTE-approved B.E./B.Tech ISE/CSE/IT routes; non-engineering pathways (BCA/B.Sc. CS, self-taught) vary by university and are noted separately.
+        (2) <em>Source URL &amp; Tier:</em> tracked in Appendix A <code>[E1–E20]</code>.
+        (3) <em>Date accessed:</em> <strong>16 December 2026</strong>. Next review due: 3–6 months for salaries/skills; weekly in exam/counselling season.
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENTS & 6 DISCIPLINES INDEX -->
+  <section class="block-section" id="contents" style="background: var(--bg-surface-warm);">
+    <div class="container">
+      <div class="eyebrow">Navigation · Structure</div>
+      <h2 class="sec-title">Contents &amp; six-discipline index</h2>
+      <div class="grid-2" style="margin-top:1.1rem">
+        <div class="card-white">
+          <h4 style="margin-bottom:0.65rem">Seven-part playbook structure</h4>
+          <ul style="list-style:none; padding-left:0; margin:0; font-size:0.87rem;">
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-01"><strong>01 · The big picture</strong></a> — Stack, demand, India &amp; US snapshots, regulation</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-02"><strong>02 · Jobs in India and abroad</strong></a> — Roles, dated pay bands, visas, public sector</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-03"><strong>03 · What people actually do</strong></a> — 6 disciplines (3.1–3.6), interviews, matrix, time split</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-04"><strong>04 · Degrees, courses &amp; certifications</strong></a> — B.E./B.Tech, M.Tech/MS, certs &amp; cautions</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-05"><strong>05 · Self-employment, startups &amp; business</strong></a> — Portfolios, SaaS, VDA tax/FIU-IND law</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-06"><strong>06 · Syllabus: what to learn, from where</strong></a> — 5 layers, GATE CS, 3-syllabus audit</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-07"><strong>07 · Quality, legal &amp; 4-week plan</strong></a> — DPDP, effort estimate, done checklist</li>
+            <li style="padding:0.35rem 0;"><a href="#appendix-a"><strong>Appendices A &amp; B</strong></a> — Source log [E1–E20], glossary, quick checks</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h4 style="margin-bottom:0.65rem">Part 03 · Sub-Category 02 (6 Disciplines)</h4>
+          <div class="table-wrap" style="margin:0; border:none;">
+            <table>
+              <thead>
+                <tr><th>#</th><th>Discipline</th><th>Tag</th><th>Setting</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="num">3.1</td><td><a href="#disc-ise"><strong>Information Science &amp; Engineering (ISE)</strong></a></td><td><span class="badge badge-core">Core</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.2</td><td><a href="#disc-cloud"><strong>Cloud Computing</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.3</td><td><a href="#disc-saas"><strong>SaaS Platforms</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.4</td><td><a href="#disc-devops"><strong>DevOps &amp; SRE</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.5</td><td><a href="#disc-web3"><strong>Web3 &amp; Blockchain</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.6</td><td><a href="#disc-fullstack"><strong>Full-Stack Development</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 01 ==================== -->
+  <div class="part-banner" id="part-01" style="background: var(--part-1);">
+    <div class="part-banner-inner">
+      <div class="part-num">01</div>
+      <div>
+        <h2>The big picture</h2>
+        <p>What Information &amp; Software connects, how the six disciplines sit together, demand measurement, benchmarks, and India’s regulatory landscape.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">How modern software connects end to end</h3>
+      <p class="lead">
+        Most students treat these six names as unrelated job titles. In reality, they are layers of a single production system —
+        an idea engineered by <strong>ISE</strong> graduates, built into a product by <strong>Full-Stack</strong> and <strong>SaaS</strong> teams,
+        deployed on <strong>Cloud</strong> infrastructure, kept alive by <strong>DevOps &amp; SRE</strong>, and (for decentralised ledgers or digital assets)
+        verified by <strong>Web3 &amp; Blockchain</strong> protocols.
+      </p>
+
+      <div class="flow-wrap">
+        <svg viewBox="0 0 940 112" width="100%" role="img" aria-label="Flow from user request through full-stack, SaaS, DevOps, cloud, and optional Web3 settlement">
+          <g font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">
+            <rect x="10" y="18" width="132" height="72" rx="8" fill="#fff" stroke="#9a3412" stroke-width="1.5"></rect>
+            <text x="76" y="47" text-anchor="middle" font-weight="700" fill="#111827">User / Browser</text>
+            <text x="76" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#52525b">Full-Stack UI</text>
+
+            <path d="M142 54 H166" stroke="#9a3412" stroke-width="2" marker-end="url(#arr)"></path>
+
+            <rect x="170" y="18" width="142" height="72" rx="8" fill="#fff7ed" stroke="#9a3412" stroke-width="1.5"></rect>
+            <text x="241" y="47" text-anchor="middle" font-weight="700" fill="#111827">API &amp; SaaS Logic</text>
+            <text x="241" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#7c2d12">Auth · Tenants · Billing</text>
+
+            <path d="M312 54 H336" stroke="#9a3412" stroke-width="2"></path>
+
+            <rect x="340" y="18" width="142" height="72" rx="8" fill="#fff" stroke="#5b21b6" stroke-width="1.5"></rect>
+            <text x="411" y="47" text-anchor="middle" font-weight="700" fill="#111827">Core Data / ISE</text>
+            <text x="411" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#5b21b6">Algorithms · DBMS</text>
+
+            <path d="M482 54 H506" stroke="#9a3412" stroke-width="2"></path>
+
+            <rect x="510" y="18" width="140" height="72" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"></rect>
+            <text x="580" y="47" text-anchor="middle" font-weight="700" fill="#111827">CI/CD &amp; SRE</text>
+            <text x="580" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#0f766e">Containers · Alerts</text>
+
+            <path d="M650 54 H674" stroke="#9a3412" stroke-width="2"></path>
+
+            <rect x="678" y="18" width="122" height="72" rx="8" fill="#eff6ff" stroke="#1e40af" stroke-width="1.5"></rect>
+            <text x="739" y="47" text-anchor="middle" font-weight="700" fill="#111827">Cloud IaaS</text>
+            <text x="739" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#1e40af">AWS / Azure / GCP</text>
+
+            <path d="M800 54 H822" stroke="#71717a" stroke-width="1.5" stroke-dasharray="4 3"></path>
+
+            <rect x="826" y="18" width="104" height="72" rx="8" fill="#fefce8" stroke="#854d0e" stroke-width="1.4" stroke-dasharray="4 3"></rect>
+            <text x="878" y="47" text-anchor="middle" font-weight="700" fill="#111827">Web3 Layer</text>
+            <text x="878" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#854d0e">Optional Chain</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">US BLS Median Pay (SWE)</div>
+          <div class="kpi-val">$135,980 / yr</div>
+          <div class="kpi-note">~$65.38/hr · QA Testers $104,300 <a class="cite" href="#ref-E1" data-tip="U.S. Bureau of Labor Statistics (bls.gov/ooh) — Software Developers, QA Analysts &amp; Testers, accessed 16 Dec 2026">[E1]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">US Projected Growth</div>
+          <div class="kpi-val">10% (2025–35)</div>
+          <div class="kpi-note">Much faster than 3% all-occupations average <a class="cite" href="#ref-E1" data-tip="BLS Occupational Outlook Handbook projected growth rate 2025–2035">[E1]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">India Cloud Avg Base</div>
+          <div class="kpi-val">~₹10.67L / yr</div>
+          <div class="kpi-note">Indeed India sample · Bengaluru ₹11.03L <a class="cite" href="#ref-E2" data-tip="Indeed India Cloud Engineer salary page (Tier 3), accessed 16 Dec 2026">[E2]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">India Web3 VDA Tax</div>
+          <div class="kpi-val">30% + 1% TDS</div>
+          <div class="kpi-note">Sec 115BBH flat tax · Sec 194S TDS <a class="cite" href="#ref-E5" data-tip="Income Tax Act 1961 Section 115BBH &amp; 194S rules for Virtual Digital Assets (Tier 1)">[E5]</a></div>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Industry segments &amp; business models</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Segment</th><th>How money is made</th><th>Where the 6 disciplines sit</th><th>Example employer archetypes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Global Product &amp; SaaS</strong></td><td>Recurring subscriptions (B2B/B2C), usage-based API billing</td><td>All 6 (especially SaaS, Full-Stack, Cloud, DevOps)</td><td>Cloud hyperscalers, enterprise SaaS, developer tools, Indian B2B SaaS leaders</td></tr>
+            <tr><td><strong>IT Services &amp; Consulting</strong></td><td>Time-and-materials, managed cloud/SRE contracts</td><td>ISE, Cloud, DevOps, Full-Stack</td><td>Tier-1 Indian IT exporters, global systems integrators, GCCs</td></tr>
+            <tr><td><strong>Global Capability Centres (GCCs)</strong></td><td>Captive R&amp;D arms of foreign banks, retailers, telecoms</td><td>ISE, Cloud, SRE, Full-Stack</td><td>Bengaluru, Hyderabad, Pune, Chennai, Gurugram R&amp;D centres</td></tr>
+            <tr><td><strong>Fintech &amp; Digital Public Infra</strong></td><td>Transaction fees, lending spreads, compliance tech</td><td>ISE, Full-Stack, Cloud, SRE</td><td>Banks, payment gateways, UPI ecosystem firms, regtech</td></tr>
+            <tr><td><strong>Web3 Protocols &amp; Infra</strong></td><td>Protocol fees, staking/validator revenue, security audits</td><td>Web3, Cryptography/ISE, DevOps</td><td>L1/L2 foundations, audit firms, custody/exchange platforms <a class="cite" href="#ref-E6" data-tip="FIU-IND AML/CFT registration guidance for VDA service providers under PMLA 2002">[E6]</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">India government, tax &amp; regulatory map</h3>
+      <p class="lead" style="margin-bottom:0.75rem">Because this sector touches user data, critical networks, and digital assets, rules come from several agencies rather than one ministry.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Agency / Law</th><th>Tier</th><th>What it governs for software careers &amp; startups</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>MeitY</strong> <a class="cite" href="#ref-E8" data-tip="Ministry of Electronics and Information Technology (meity.gov.in)">[E8]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>India’s IT policy, Digital India, STPI software export parks, electronics/semiconductor missions, and cyber rules.</td></tr>
+            <tr><td><strong>DPDP Act, 2023</strong> <a class="cite" href="#ref-E9" data-tip="Digital Personal Data Protection Act, 2023 — consent, children's data, penalty framework">[E9]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Personal data consent, parental consent for minors, breach reporting, and penalties up to ₹250 Cr for major lapses.</td></tr>
+            <tr><td><strong>CERT-In</strong> <a class="cite" href="#ref-E10" data-tip="Indian Computer Emergency Response Team (cert-in.org.in)">[E10]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>National cyber incident reporting (mandatory short reporting windows for qualifying incidents), cloud/VPN log rules.</td></tr>
+            <tr><td><strong>FIU-IND &amp; PMLA (2002)</strong> <a class="cite" href="#ref-E6" data-tip="Financial Intelligence Unit - India registration rules for VDA Service Providers">[E6]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Mandatory Reporting Entity registration, KYC/CDD, and STR filings for Web3/crypto exchanges &amp; custodians serving India.</td></tr>
+            <tr><td><strong>Income Tax Sec 115BBH / 194S</strong> <a class="cite" href="#ref-E5" data-tip="Income Tax Act Sections 115BBH (30% flat VDA tax) and 194S (1% TDS)">[E5]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Flat 30% tax on Virtual Digital Asset transfer gains (no loss offset/deductions except acquisition cost) + 1% TDS above thresholds.</td></tr>
+            <tr><td><strong>AICTE / UGC / GATE CS</strong> <a class="cite" href="#ref-E7" data-tip="GATE Computer Science &amp; Information Technology official syllabus / organising institute">[E7]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Engineering degree recognition, model curricula, M.Tech admissions, and PSU recruitment exam syllabus.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Where the work is located</h3>
+      <div class="grid-3">
+        <div class="card"><h4>India Tier-1 Hubs</h4><p>Bengaluru (deepest product/SaaS/cloud hub), Hyderabad, Pune, Chennai, Gurugram &amp; Noida (NCR), Mumbai (fintech/enterprise).</p></div>
+        <div class="card"><h4>Global Remote &amp; Async</h4><p>Senior Full-Stack, SRE, Cloud, and Web3 protocol roles frequently hire remotely across time zones with overlap requirements.</p></div>
+        <div class="card"><h4>Abroad Tech Clusters</h4><p>US (Bay Area, Seattle, NYC, Austin), UK (London), Germany (Berlin, Munich), Canada (Toronto, Vancouver), Singapore, Australia (Sydney).</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 02 ==================== -->
+  <div class="part-banner" id="part-02" style="background: var(--part-2);">
+    <div class="part-banner-inner">
+      <div class="part-num">02</div>
+      <div>
+        <h2>Job opportunities in India and abroad</h2>
+        <p>Role levels, dated salary bands (never single viral numbers), visas, public-sector routes, and the 2-hour job-ad mining method.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">India role-by-role pay snapshot (dated base salary samples)</h3>
+      <p class="lead">
+        Playbook rule: always show a range with city, currency, and year. Figures below are base-salary benchmarks from Indeed India (Tier 3, accessed 16 Dec 2026) and omit equity/RSUs/bonuses, which vary sharply between IT services and product/GCC firms.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Role / Track</th><th>Sample Avg Base (INR/yr)</th><th>City Snapshots / Observed Span</th><th>Tier &amp; Caveat</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cloud Engineer</strong> <a class="cite" href="#ref-E2" data-tip="Indeed India Cloud Engineer salary benchmark, accessed 16 Dec 2026">[E2]</a></td>
+              <td class="num">~₹10.67L</td>
+              <td class="num">Bengaluru ~₹11.03L · Mumbai ~₹12.65L<br>Typical span: ₹3–5L entry → ₹15–30L+ senior</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Self-reported base only.</td>
+            </tr>
+            <tr>
+              <td><strong>DevOps Engineer</strong> <a class="cite" href="#ref-E3" data-tip="Indeed India DevOps &amp; Senior DevOps salary benchmark, accessed 16 Dec 2026">[E3]</a></td>
+              <td class="num">~₹7.61L (mid)<br>~₹13.81L (senior)</td>
+              <td class="num">Bengaluru ~₹8.46L · Delhi ~₹5.52L · Gurugram ~₹5.44L</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Wide spread across services vs SaaS/GCC.</td>
+            </tr>
+            <tr>
+              <td><strong>Full-Stack Developer</strong> <a class="cite" href="#ref-E4" data-tip="Indeed India Full-Stack Developer salary benchmark, accessed 16 Dec 2026">[E4]</a></td>
+              <td class="num">₹3.18L – ₹8.00L+</td>
+              <td class="num">Bengaluru ~₹9.83L · Mumbai ~₹8.70L · Delhi ~₹7.75L<br>Mid-level commonly ₹7–9L+ base</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Large fresher pool pulls aggregate lower.</td>
+            </tr>
+            <tr>
+              <td><strong>ISE Graduate (SDE / SWE)</strong></td>
+              <td class="num">No single title</td>
+              <td><em>ISE is a degree name, not a job title.</em> Graduates enter SDE, Backend, Data, QA, or Systems roles.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Track target title via Naukri / levels.fyi.</td>
+            </tr>
+            <tr>
+              <td><strong>SaaS Platforms Engineer</strong></td>
+              <td class="num">No single title</td>
+              <td>Roles appear as <em>Backend, Platform, Integrations, or Product Engineer</em> inside B2B SaaS firms.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Use 30–50 live job ads to benchmark.</td>
+            </tr>
+            <tr>
+              <td><strong>Web3 &amp; Blockchain Dev</strong></td>
+              <td class="num">No unified India index</td>
+              <td>Often global-remote contractor/token-linked compensation; volatile with crypto market cycles.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Check Wellfound &amp; factor 30% VDA tax if paid in tokens.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Abroad: outlook, pay benchmarks &amp; work-visa baselines</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Country</th><th>Official Source</th><th>Pay / Salary Threshold / Outlook Note</th><th>Rule Reminder</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>United States</strong></td><td>BLS OOH / O*NET <a class="cite" href="#ref-E1" data-tip="BLS Software Developers, QA Analysts &amp; Testers (bls.gov/ooh)">[E1]</a></td><td>SWE median <strong>$135,980/yr</strong>; QA median <strong>$104,300/yr</strong>; <strong>10%</strong> growth (2025–35). H-1B/L-1/O-1 employer-sponsored visas.</td><td>Confirm US cost of living &amp; current USCIS rules.</td></tr>
+            <tr><td><strong>Germany</strong></td><td>Make it in Germany <a class="cite" href="#ref-E11" data-tip="Official German government portal for skilled IT workers and EU Blue Card">[E11]</a></td><td>EU Blue Card shortage-occupation / IT-specialist route (lower salary threshold around <strong>€45,934.20/yr</strong> gross benchmark).</td><td>Verify annual threshold updates before applying.</td></tr>
+            <tr><td><strong>United Kingdom</strong></td><td>NCS / GOV.UK <a class="cite" href="#ref-E12" data-tip="UK National Careers Service &amp; GOV.UK Skilled Worker visa rules">[E12]</a></td><td>Skilled Worker route requires licensed sponsor &amp; occupation-specific going-rate salary threshold.</td><td>Check current Home Office salary thresholds.</td></tr>
+            <tr><td><strong>Singapore</strong></td><td>MOM EP / COMPASS <a class="cite" href="#ref-E13" data-tip="Singapore Ministry of Manpower Employment Pass COMPASS framework">[E13]</a></td><td>Employment Pass uses qualifying salary floor + COMPASS points framework (higher tech salary tiers apply).</td><td>Re-check MOM qualifying salary table yearly.</td></tr>
+            <tr><td><strong>Canada &amp; Australia</strong></td><td>Job Bank / Jobs &amp; Skills AU <a class="cite" href="#ref-E14" data-tip="Job Bank Canada &amp; Jobs and Skills Australia official occupation portals">[E14]</a></td><td>Points-based skilled migration streams (Express Entry / SkillSelect) plus employer-sponsored permits.</td><td>Check state/province IT nomination lists.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Public-sector &amp; government engineering routes in India</h3>
+      <p class="lead" style="margin-bottom:0.75rem">Copy post name, age limit, pay level, and exam dates <strong>only</strong> from the recruiter’s official notification PDF — never from coaching blogs.</p>
+      <div class="grid-3">
+        <div class="card"><h4>NIC &amp; C-DAC (MeitY)</h4><p>National Informatics Centre (Scientist-B / Scientific Officer) &amp; C-DAC recruit CS/ISE/IT grads for e-governance, supercomputing, and cloud infrastructure.</p></div>
+        <div class="card"><h4>ISRO &amp; DRDO</h4><p>Scientist/Engineer ‘SC’ (CS) drives for flight software, telemetry, simulation, and cyber-defence. Watch official <code>isro.gov.in</code> &amp; <code>drdo.gov.in</code> notices.</p></div>
+        <div class="card"><h4>PSUs via GATE CS</h4><p>Select Maharatna/Navratna PSUs and research bodies shortlist CS/IT candidates using GATE CS scores <a class="cite" href="#ref-E7" data-tip="GATE CS organising institute official brochure &amp; exam pattern">[E7]</a>. Lists change each cycle.</p></div>
+      </div>
+
+      <h3 class="sub-title">The 2-hour job-ad mining method (per role)</h3>
+      <div class="card-white">
+        <ol style="margin:0; font-size:0.88rem; color:var(--ink-secondary);">
+          <li>Open two or three portals (Naukri, LinkedIn Jobs, Wellfound, or country job banks) and collect <strong>30 to 50 live postings</strong> for one exact title.</li>
+          <li>Log in a sheet: <code>title | employer | city | experience | skills | tools | salary (if shown)</code>.</li>
+          <li>Count how often each skill appears. The <strong>top 10</strong> become your verified “skills in demand” list.</li>
+          <li>Record the median experience asked for entry-level roles. Re-run every quarter.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 03 ==================== -->
+  <div class="part-banner" id="part-03" style="background: var(--part-3);">
+    <div class="part-banner-inner">
+      <div class="part-num">03</div>
+      <div>
+        <h2>What people actually do</h2>
+        <p>The six Sub-Category 02 disciplines — each structured with the Playbook’s 6 screens and 4 work lenses, plus interviews, strength matching, and weekly time allocation.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+
+      <!-- 3.1 ISE -->
+      <article class="disc-article" id="disc-ise">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.1 · SUB-CATEGORY 02</div>
+            <h3>Information Science &amp; Engineering (ISE)</h3>
+            <div class="disc-sub">Core engineering foundation covering software systems, databases, networks, information retrieval, and applied computing.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-core">Core Discipline</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Software engineering, database systems, computer networks, information security, distributed systems, web/mobile systems, and data management.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Graduate Engineer Trainee / SDE-1 / QA Engineer → Mid: SDE-2 / Systems Engineer → Senior: Staff Engineer, Solutions Architect, Engineering Manager.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Broadest hiring funnel among the six. Demand ties to overall IT/product hiring; strong DSA + core CS fundamentals unlock GCC, product, and startup roles.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>India: Bengaluru (largest ISE degree cluster), Hyderabad, Pune, Chennai, NCR. Abroad: US, Germany, UK, Canada, Singapore, Australia.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>Eligible alongside CSE/IT for many NIC, C-DAC, ISRO, DRDO, and GATE CS–linked roles (always verify exact branch equivalence in the official PDF).</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>B.E./B.Tech ISE (4 yrs, PCM in Class 12), GATE CS syllabus <a class="cite" href="#ref-E7" data-tip="GATE CS official 10-section syllabus">[E7]</a>, NPTEL CS lectures, MIT OCW 6.006 / 6.824, Harvard CS50 <a class="cite" href="#ref-E15" data-tip="Free open CS learning sources: NPTEL, MIT OCW, CS50, roadmap.sh">[E15]</a>.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Writing and reviewing production code, designing schemas/APIs, debugging latency or data bugs, writing automated tests, documenting designs.</div>
+            <div class="lens-item"><strong>Tools</strong>Git, Linux CLI, IDEs (VS Code/IntelliJ), SQL/NoSQL databases, Docker, Jira/Linear, Postman, automated test runners.</div>
+            <div class="lens-item"><strong>Skills</strong>Data structures &amp; algorithms, OS &amp; networking basics, SQL modelling, clean code, debugging, clear written engineering specs.</div>
+            <div class="lens-item"><strong>Context</strong>Indoor urban office or hybrid/remote; team sprints &amp; code reviews; mostly predictable weekday hours with occasional release deadlines.</div>
+          </div>
+          <div class="callout-neutral" style="margin-bottom:0"><strong>Pay &amp; verification note:</strong> Because “ISE” is a degree branch rather than a single job title, benchmark pay using your target title (e.g., <em>SDE-1</em>, <em>Backend Developer</em>, or <em>QA Analyst</em>) on Naukri, levels.fyi, and BLS <a class="cite" href="#ref-E1" data-tip="BLS Software Developers &amp; QA Analysts median pay">[E1]</a>.</div>
+        </div>
+      </article>
+
+      <!-- 3.2 Cloud Computing -->
+      <article class="disc-article" id="disc-cloud">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.2 · SUB-CATEGORY 02</div>
+            <h3>Cloud Computing</h3>
+            <div class="disc-sub">Designing, securing, and scaling compute, storage, networking, and managed data platforms on public/hybrid clouds.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Cloud infrastructure architecture, IAM &amp; cloud security, serverless &amp; microservices, FinOps (cost control), multi-cloud &amp; hybrid networking.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Cloud Support / Jr. Cloud Engineer → Mid: Cloud Engineer / SysOps → Senior: Cloud Architect, Principal Infra Engineer, FinOps Lead.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Steady enterprise migration and AI-compute demand. India Cloud Engineer sample base averages ~<strong>₹10.67L/yr</strong> (Bengaluru ~₹11.03L; Mumbai ~₹12.65L) <a class="cite" href="#ref-E2" data-tip="Indeed India Cloud Engineer salary benchmark, Dec 2026">[E2]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Hyperscalers (AWS, Microsoft, Google), IT consultancies, GCCs, fintech, and SaaS companies across Bengaluru, Hyderabad, Mumbai, Pune, and remote.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>MeitY <em>MeghRaj</em> (GI Cloud) ecosystem, NIC cloud operations, C-DAC national cloud projects, and defence/PSU private cloud teams.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Linux &amp; networking first, then one major cloud (AWS/Azure/GCP) + Terraform. Official docs, AWS Skill Builder, Google Cloud Skills Boost, roadmap.sh.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Provisioning VPCs/subnets/clusters via IaC, configuring IAM least-privilege policies, tuning autoscaling, running failover drills, cutting idle spend.</div>
+            <div class="lens-item"><strong>Tools</strong>AWS/Azure/GCP consoles &amp; CLI, Terraform/OpenTofu, IAM, Docker, Kubernetes, Prometheus/CloudWatch, Python/Bash.</div>
+            <div class="lens-item"><strong>Skills</strong>TCP/IP &amp; DNS networking, Linux internals, security-by-default thinking, distributed architecture, cost awareness (FinOps).</div>
+            <div class="lens-item"><strong>Context</strong>Office/hybrid or remote; periodic on-call rotation for production incidents; high responsibility for uptime and cloud billing errors.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.3 SaaS Platforms -->
+      <article class="disc-article" id="disc-saas">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.3 · SUB-CATEGORY 02</div>
+            <h3>SaaS Platforms</h3>
+            <div class="disc-sub">Engineering multi-tenant subscription software built for reliability, self-serve onboarding, billing, APIs, and enterprise governance.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Multi-tenant architecture, identity/SSO (SAML, OIDC, RBAC), subscription billing &amp; metering, public APIs/webhooks, integrations &amp; audit logs.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Product / Backend Engineer → Mid: SaaS Platform Engineer / Solutions Engineer → Senior: Staff Architect, Head of Platform, SaaS Founder.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Strong B2B product cluster in Bengaluru &amp; Chennai (global export SaaS). No single unified salary title exists — benchmark via Backend/Platform Engineer ads.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>B2B SaaS firms (CRM, HR tech, fintech, devtools, vertical SaaS), global remote teams, and enterprise software vendors.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>No SaaS-specific government post. Closest equivalents: Digital Public Infrastructure (DPI) platforms, NIC e-governance portals, and SaaS procurement roles.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Master databases (Postgres RLS/isolation), OAuth/OIDC, REST/webhooks, Stripe/Razorpay billing models, SOC 2 / DPDP basics, and system design.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Isolating tenant data, building role-based permissions, shipping API integrations, metering usage for billing, meeting enterprise SLAs &amp; compliance audits.</div>
+            <div class="lens-item"><strong>Tools</strong>PostgreSQL, Redis, TypeScript/Node/Go/Python/Java, Auth0/Keycloak, Stripe/Razorpay, OpenTelemetry, Kafka/SQS, GitHub Actions.</div>
+            <div class="lens-item"><strong>Skills</strong>Multi-tenant data modelling, API design, backward compatibility, customer empathy, security/compliance literacy (DPDP, SOC 2).</div>
+            <div class="lens-item"><strong>Context</strong>Product-led urban office or remote; close collaboration with Product, Sales Engineering, and Support; customer-impact urgency during outages.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.4 DevOps & SRE -->
+      <article class="disc-article" id="disc-devops">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.4 · SUB-CATEGORY 02</div>
+            <h3>DevOps &amp; SRE</h3>
+            <div class="disc-sub">Automating software delivery (CI/CD), infrastructure, observability, and production reliability using engineering discipline.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>CI/CD &amp; release engineering, container orchestration (Kubernetes), Site Reliability Engineering (SLOs/error budgets), observability, Platform Engineering (IDP), DevSecOps.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Jr. DevOps / Build &amp; Release Engineer → Mid: DevOps Engineer / SRE → Senior: Staff SRE, Platform Engineering Lead, Principal Reliability Architect.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Indeed India base sample: DevOps avg ~<strong>₹7.61L/yr</strong>; Senior DevOps avg ~<strong>₹13.81L/yr</strong> (Bengaluru ~₹8.46L, Delhi ~₹5.52L) <a class="cite" href="#ref-E3" data-tip="Indeed India DevOps &amp; Senior DevOps Engineer benchmark, Dec 2026">[E3]</a>. High-scale SRE pays higher.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Product companies, fintech/payments, e-commerce, streaming platforms, cloud consultancies, and GCCs — strong remote flexibility for experienced SREs.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>No standalone “SRE” cadre. Closely related: CERT-In cyber operations, NIC/C-DAC infrastructure &amp; data-centre automation roles.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Google’s free SRE Book, CNCF Kubernetes docs, Terraform docs, roadmap.sh/devops, Linux networking &amp; scripting labs <a class="cite" href="#ref-E15" data-tip="Open technical learning sources: Google SRE Book, CNCF/K8s docs, roadmap.sh">[E15]</a>.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Writing CI/CD pipelines, managing Kubernetes upgrades, defining SLIs/SLOs, investigating alerts, running blameless post-mortems, eliminating manual toil.</div>
+            <div class="lens-item"><strong>Tools</strong>Docker, Kubernetes, Helm, Terraform, GitHub Actions/GitLab CI/Jenkins, Prometheus, Grafana, OpenTelemetry, Linux, Go/Python/Bash.</div>
+            <div class="lens-item"><strong>Skills</strong>Systems troubleshooting, automation mindset, networking &amp; TLS, incident calm under pressure, clear post-mortem writing.</div>
+            <div class="lens-item"><strong>Context</strong>Hybrid/remote; scheduled <strong>on-call rotations</strong> (nights/weekends during incidents) offset by high autonomy and direct production impact.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.5 Web3 & Blockchain -->
+      <article class="disc-article" id="disc-web3">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.5 · SUB-CATEGORY 02</div>
+            <h3>Web3 &amp; Blockchain</h3>
+            <div class="disc-sub">Building and auditing decentralised ledgers, smart contracts, cryptographic protocols, wallets, and verifiable digital-asset systems.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Smart contract engineering (EVM/Solidity, Rust/Solana), Layer-1/Layer-2 protocol engineering, zero-knowledge (ZK) cryptography, smart-contract security auditing, dApp indexing.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Web3 Full-Stack / Jr. Solidity Dev → Mid: Smart Contract / Protocol Engineer → Senior: Security Auditor, Cryptography Engineer, Protocol Architect.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p><strong>Cyclical &amp; smaller</strong> than cloud/SaaS. No unified Indeed India salary index exists; many Indian engineers work remotely for global protocols or audit firms.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Global remote-first foundations, Bengaluru/NCR developer ecosystems, security-audit firms, and regulated exchanges/custody providers.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p><strong>Adapted (no direct crypto hiring route):</strong> India regulates Virtual Digital Assets under <strong>Sec 115BBH (30% tax)</strong>, <strong>Sec 194S (1% TDS)</strong> <a class="cite" href="#ref-E5" data-tip="Income Tax Act 1961 Sec 115BBH &amp; 194S for Virtual Digital Assets">[E5]</a>, and mandatory <strong>FIU-IND</strong> registration <a class="cite" href="#ref-E6" data-tip="FIU-IND PMLA Reporting Entity rules for VDA service providers">[E6]</a>. Public-sector work uses permissioned blockchain (NIC / C-DAC).</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Official Ethereum &amp; Solidity docs <a class="cite" href="#ref-E16" data-tip="Ethereum.org developer docs &amp; Solidity documentation">[E16]</a>, Foundry testing toolkit, OpenZeppelin security patterns, applied cryptography, Rust/Go fundamentals.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Writing &amp; gas-optimising smart contracts, writing fuzz/invariant tests, auditing for re-entrancy/logic flaws, running validator nodes, building wallet integrations.</div>
+            <div class="lens-item"><strong>Tools</strong>Solidity, Rust, Foundry/Hardhat, Ethers.js/Viem, OpenZeppelin, Slither, The Graph, Docker, Linux.</div>
+            <div class="lens-item"><strong>Skills</strong>Adversarial security mindset (bugs are irreversible), cryptography basics, economics/incentive design, rigorous testing, backend/UI fluency.</div>
+            <div class="lens-item"><strong>Context</strong>Strongly remote &amp; async across global time zones; high stakes on audits/launches; income &amp; hiring fluctuate with global crypto market cycles.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.6 Full-Stack Development -->
+      <article class="disc-article" id="disc-fullstack">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.6 · SUB-CATEGORY 02</div>
+            <h3>Full-Stack Development</h3>
+            <div class="disc-sub">Shipping complete user-facing applications end to end — interface, APIs, business logic, database schema, authentication, and deployment.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Frontend/UI engineering, backend API engineering, database &amp; caching design, mobile-responsive web apps, authentication/security, performance optimisation.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Junior Full-Stack / Web Dev → Mid: Full-Stack Engineer → Senior: Lead Engineer, Product Architect, Technical Founder / Freelance Consultant.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>High demand paired with intense fresher competition. Indeed India sample spans <strong>₹3.18L–₹8.00L+/yr</strong> (Bengaluru ~₹9.83L, Mumbai ~₹8.70L, Delhi ~₹7.75L) <a class="cite" href="#ref-E4" data-tip="Indeed India Full-Stack Developer salary benchmark, Dec 2026">[E4]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Startups (prefer generalists who ship fast), SMBs, digital agencies, SaaS teams, e-commerce, and global freelance/remote contracts.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>Digital India / NIC web portals, state e-governance cells, MyGov, and university IT centres hire web/application developers through contract &amp; exam drives.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>freeCodeCamp, The Odin Project, MDN Web Docs, Harvard CS50W, roadmap.sh/full-stack <a class="cite" href="#ref-E15" data-tip="Open web learning resources: freeCodeCamp, CS50, roadmap.sh">[E15]</a> — then build 2–3 deployed apps with real auth &amp; DBs.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Building responsive UIs, designing REST/GraphQL APIs, writing SQL migrations, integrating auth/payments, fixing browser/mobile bugs, deploying releases.</div>
+            <div class="lens-item"><strong>Tools</strong>HTML/CSS/TypeScript, React/Next.js, Node/Python/Go/Java, PostgreSQL/MongoDB, Prisma/Drizzle, Git, Docker, Vercel/Cloud.</div>
+            <div class="lens-item"><strong>Skills</strong>Debugging across client/server layers, web security (OWASP Top 10), accessibility, state management, shipping iteratively under real user feedback.</div>
+            <div class="lens-item"><strong>Context</strong>Fast-moving startup or product teams; urban office, hybrid, or remote; very friendly to portfolios and self-employed/freelance contracts.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.7 Interviews & YouTube -->
+      <h3 class="sub-title" id="sec-interviews">3.7 Interviewing working professionals (Playbook 8-question script)</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>20–25 minute interview script (record with written consent)</h4>
+          <ol style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li>Walk me through a typical day and a typical week.</li>
+            <li>What was your path: degree, exams, first job, and any detours?</li>
+            <li>Which skills do you use daily, and which did college not teach you?</li>
+            <li>What is the hardest part of the job people do not see from outside?</li>
+            <li>What are the hours, on-call, travel, or relocation demands?</li>
+            <li>What does pay and growth look like at 1, 5, and 10 years (range)?</li>
+            <li>Who should avoid this career, and who will love it?</li>
+            <li>If someone couldn’t enter via the usual route, what else works?</li>
+          </ol>
+        </div>
+        <div class="card-white">
+          <h4>Recommended open channels (Tier 4 · colour &amp; learning)</h4>
+          <div class="table-wrap" style="margin:0; border:none;">
+            <table>
+              <thead><tr><th>Channel / Source</th><th>Best used for</th></tr></thead>
+              <tbody>
+                <tr><td><strong>NPTEL (official)</strong></td><td>IIT/IISc CS core lectures (DSA, OS, DBMS, Networks).</td></tr>
+                <tr><td><strong>MIT OpenCourseWare</strong></td><td>Full university courses (e.g., Distributed Systems).</td></tr>
+                <tr><td><strong>CS50 / freeCodeCamp</strong></td><td>Web, programming &amp; full-stack fundamentals.</td></tr>
+                <tr><td><strong>Gate Smashers / Neso</strong></td><td>Quick GATE CS revision (verify dates on official PDF).</td></tr>
+                <tr><td><strong>roadmap.sh</strong></td><td>Visual step-by-step skill trees for all 6 tracks.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.8 Strength Matching Matrix -->
+      <h3 class="sub-title">3.8 Matching the six disciplines to your strengths</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Discipline</th><th>Strongest Daily Affinity</th><th>On-Call / Incident Stress</th><th>Fresher Entry Ease</th><th>Portfolio vs Exam Weight</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>3.1 ISE (Core)</strong></td><td>Algorithms, data, systems fundamentals</td><td>Low–Moderate</td><td>High (broadest funnel)</td><td>Balanced (DSA + degree)</td></tr>
+            <tr><td><strong>3.2 Cloud Computing</strong></td><td>Networking, architecture, security, cost</td><td>Moderate–High</td><td>Medium (often via support/SWE)</td><td>Labs + cert + projects</td></tr>
+            <tr><td><strong>3.3 SaaS Platforms</strong></td><td>APIs, multi-tenancy, product &amp; business logic</td><td>Moderate</td><td>Medium</td><td>Strong system/API projects</td></tr>
+            <tr><td><strong>3.4 DevOps &amp; SRE</strong></td><td>Automation, Linux, debugging under pressure</td><td>High (rotations common)</td><td>Low–Medium (often post-SWE/sys)</td><td>Live pipelines + K8s labs</td></tr>
+            <tr><td><strong>3.5 Web3 &amp; Blockchain</strong></td><td>Security, cryptography, adversarial testing</td><td>Moderate–High (audits/hacks)</td><td>Low (niche &amp; cyclical)</td><td>Audited code + GitHub</td></tr>
+            <tr><td><strong>3.6 Full-Stack Dev</strong></td><td>Visible UI + API shipping, product iteration</td><td>Low–Moderate</td><td>High competition / high volume</td><td>Very high portfolio weight</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3.9 Six questions students ask -->
+      <h3 class="sub-title">3.9 Six questions students ask most</h3>
+      <div class="grid-3">
+        <div class="card"><h4>Is ISE different from CSE?</h4><p>In most Indian universities (e.g., VTU), core subjects overlap heavily (~80%+), with ISE leaning slightly more toward information systems, databases, and software management.</p></div>
+        <div class="card"><h4>Can I enter Cloud/SRE as a fresher?</h4><p>Yes, though fewer pure fresher seats exist than Full-Stack/SDE. Many start in software, Linux sysadmin, or cloud-support roles and pivot within 12–24 months.</p></div>
+        <div class="card"><h4>Do certificates replace projects?</h4><p>No. An AWS or CKA badge gets you past filters, but interviewers test whether you can debug a live failure or explain a deployed project from scratch.</p></div>
+        <div class="card"><h4>Is Web3 safe as a first career?</h4><p>Treat it as a specialisation <em>on top of</em> strong backend/security/full-stack skills. That way your career survives crypto downturns and regulatory shifts.</p></div>
+        <div class="card"><h4>Does AI eliminate Full-Stack roles?</h4><p>Routine boilerplate is faster to write, raising the bar toward debugging, system architecture, security, product judgment, and end-to-end ownership.</p></div>
+        <div class="card"><h4>Which degree is best for SaaS?</h4><p>Any solid CS/ISE/IT degree or strong self-taught portfolio works. SaaS firms care most about shipping reliable, well-tested multi-user software.</p></div>
+      </div>
+
+      <!-- 3.10 Typical Weekly Work-Time Allocation -->
+      <h3 class="sub-title">3.10 Typical weekly work-time allocation (indicative practitioner split)</h3>
+      <div class="card-white">
+        <div class="alloc-row">
+          <div class="alloc-label">3.1 ISE / Core SDE</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:48%; background:#9a3412">48% Code</div>
+            <div class="alloc-seg" style="width:20%; background:#5b21b6">20% Design</div>
+            <div class="alloc-seg" style="width:17%; background:#0f766e">17% Ops/QA</div>
+            <div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div>
+          </div>
+        </div>
+        <div class="alloc-row">
+          <div class="alloc-label">3.2 Cloud Computing</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:28%; background:#9a3412">28% IaC</div>
+            <div class="alloc-seg" style="width:27%; background:#5b21b6">27% Arch</div>
+            <div class="alloc-seg" style="width:30%; background:#0f766e">30% Sec/Ops</div>
+            <div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div>
+          </div>
+        </div>
+        <div class="alloc-row">
+          <div class="alloc-label">3.3 SaaS Platforms</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:42%; background:#9a3412">42% Build</div>
+            <div class="alloc-seg" style="width:23%; background:#5b21b6">23% Spec</div>
+            <div class="alloc-seg" style="width:15%; background:#0f766e">15% Ops</div>
+            <div class="alloc-seg" style="width:20%; background:#52525b">20% Cust/Mtgs</div>
+          </div>
+        </div>
+        <div class="alloc-row">
+          <div class="alloc-label">3.4 DevOps &amp; SRE</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:30%; background:#9a3412">30% Auto</div>
+            <div class="alloc-seg" style="width:15%; background:#5b21b6">15% Plan</div>
+            <div class="alloc-seg" style="width:42%; background:#0f766e">42% Rel/On-call</div>
+            <div class="alloc-seg" style="width:13%; background:#52525b">13% Mtgs</div>
+          </div>
+        </div>
+        <div class="alloc-row">
+          <div class="alloc-label">3.5 Web3 &amp; Blockchain</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:38%; background:#9a3412">38% Code</div>
+            <div class="alloc-seg" style="width:24%; background:#5b21b6">24% Audit/Spec</div>
+            <div class="alloc-seg" style="width:23%; background:#0f766e">23% Test/Sec</div>
+            <div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div>
+          </div>
+        </div>
+        <div class="alloc-row">
+          <div class="alloc-label">3.6 Full-Stack Dev</div>
+          <div class="alloc-bar">
+            <div class="alloc-seg" style="width:52%; background:#9a3412">52% Code</div>
+            <div class="alloc-seg" style="width:16%; background:#5b21b6">16% UI/API</div>
+            <div class="alloc-seg" style="width:14%; background:#0f766e">14% Deploy</div>
+            <div class="alloc-seg" style="width:18%; background:#52525b">18% Mtgs</div>
+          </div>
+        </div>
+        <div class="legend">
+          <span><i style="background:#9a3412"></i>Coding / Automation / IaC</span>
+          <span><i style="background:#5b21b6"></i>Architecture / Specs / Audits</span>
+          <span><i style="background:#0f766e"></i>Operations / Testing / Security / On-Call</span>
+          <span><i style="background:#52525b"></i>Meetings / Reviews / Customer Sync</span>
+        </div>
+        <p style="font-size:0.77rem; color:var(--ink-muted); margin:0.65rem 0 0;"><em>Indicative editorial split to illustrate day-to-day rhythm; refine with your own 3+ recorded practitioner interviews per discipline.</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 04 ==================== -->
+  <div class="part-banner" id="part-04" style="background: var(--part-4);">
+    <div class="part-banner-inner">
+      <div class="part-num">04</div>
+      <div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>Standardised course cards, Indian regulators and entrance routes, certifications with caveats, and international study pathways.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <div class="eyebrow" style="margin-bottom:0.2rem">UG Course Card · Engineering Route</div>
+          <h4>B.E. / B.Tech — ISE, CSE, or IT</h4>
+          <p><strong>Duration:</strong> 4 years full-time · <strong>Class 12:</strong> Physics, Chemistry, Maths (PCM).</p>
+          <p><strong>Entrance:</strong> JEE Main (NITs/IIITs/CFTIs via JoSAA), state CETs (e.g., KCET, MHT-CET, TNEA), institute tests.</p>
+          <p><strong>Regulators:</strong> AICTE, UGC. <strong>Next steps:</strong> SDE/Cloud/Full-Stack jobs, M.Tech via GATE CS, MS abroad, startups.</p>
+        </div>
+        <div class="card">
+          <div class="eyebrow" style="margin-bottom:0.2rem">UG Course Card · Alternative Route</div>
+          <h4>BCA / B.Sc. Computer Science / MCA</h4>
+          <p><strong>Duration:</strong> 3 yrs (4 yrs NEP honours) + optional 2-yr MCA · <strong>Class 12:</strong> Varies by university (Maths often preferred).</p>
+          <p><strong>Entrance:</strong> CUET-UG, state/university admissions, NIMCET / CUET-PG for MCA.</p>
+          <p><strong>Best fit:</strong> Full-Stack, SaaS, Cloud Support, QA; pairs well with a strong deployed GitHub portfolio.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">High-signal certifications (and honest caveats)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Discipline</th><th>Recognised Certification(s)</th><th>Honest Caveat</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Cloud Computing</strong></td><td>AWS Solutions Architect Associate · Azure AZ-104/305 · GCP Associate Cloud Engineer</td><td>Hands-on VPC/IAM/Terraform labs matter more than memorising exam dumps.</td></tr>
+            <tr><td><strong>DevOps &amp; SRE</strong></td><td>CKA (Certified Kubernetes Administrator) · HashiCorp Terraform Associate</td><td>Performance-based exams (CKA) carry stronger employer trust than MCQ badges.</td></tr>
+            <tr><td><strong>Web3 &amp; Blockchain</strong></td><td>OpenZeppelin / Cyfrin Updraft tracks, audit contest rankings (Code4rena/Sherlock)</td><td>Avoid expensive “Web3 bootcamps” promising guaranteed jobs; verify auditor track records.</td></tr>
+            <tr><td><strong>Full-Stack &amp; SaaS</strong></td><td>No dominant vendor certificate exists</td><td>A live, deployed multi-user app with auth, DB, and tests beats any PDF certificate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Official admissions &amp; international study sources</h3>
+      <div class="grid-3">
+        <div class="card-white"><h4>India Regulators &amp; Exams</h4><p>UGC (<code>ugc.gov.in</code>), AICTE (<code>aicte-india.org</code>), NIRF (<code>nirfindia.org</code>), NTA (<code>nta.ac.in</code>), JoSAA (<code>josaa.nic.in</code>), GATE CS <a class="cite" href="#ref-E7" data-tip="GATE CS organising institute official portal">[E7]</a>.</p></div>
+        <div class="card-white"><h4>Abroad Admissions</h4><p>EducationUSA, UCAS (UK), DAAD (Germany), EduCanada, Study Australia, QS &amp; THE subject rankings (always verify tuition on university pages).</p></div>
+        <div class="card-white"><h4>Scholarships &amp; Tests</h4><p>Fulbright-Nehru (USIEF), Chevening (UK), DAAD (Germany). Typical tests: IELTS/TOEFL; GRE where required. Verify post-study work rules directly on govt portals.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 05 ==================== -->
+  <div class="part-banner" id="part-05" style="background: var(--part-5);">
+    <div class="part-banner-inner">
+      <div class="part-num">05</div>
+      <div>
+        <h2>Self-employment, startups and business</h2>
+        <p>Three routes beyond salaried jobs, concrete portfolio blueprints, Indian registrations, and mandatory tax/legal compliance (including Web3 &amp; DPDP).</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="card">
+          <h4>Route A · Skills-First &amp; Freelance</h4>
+          <p>Build a GitHub/live portfolio, start with small scoped contracts (landing apps, CI/CD setup, cloud cost audits), and move to retainers via Upwork, GitHub, or direct referrals.</p>
+        </div>
+        <div class="card">
+          <h4>Route B · SaaS / Product Startup</h4>
+          <p>Solve a narrow B2B workflow problem with recurring subscriptions. Low initial hardware capex, high distribution difficulty — most indie SaaS products take 6–18 months to earn steady revenue.</p>
+        </div>
+        <div class="card">
+          <h4>Route C · Boutique Agency / Consultancy</h4>
+          <p>Deliver cloud migrations, DevOps automation, custom full-stack builds, or smart-contract security reviews as a 2–15 person studio.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Three concrete portfolio blueprints (proof over theory)</h3>
+      <div class="grid-3">
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 1 · Full-Stack + SaaS</div>
+          <h4>Multi-Tenant Booking or Billing App</h4>
+          <p>Auth with RBAC, PostgreSQL row-level isolation, webhook-verified payment test mode, automated tests, and live deployment with README architecture diagram.</p>
+        </div>
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 2 · Cloud + DevOps/SRE</div>
+          <h4>Production-Ready Infra Kit</h4>
+          <p>Terraform provisioning a VPC + Kubernetes/container service, GitHub Actions CI/CD with rollback, Prometheus/Grafana dashboards, and a written incident post-mortem.</p>
+        </div>
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 3 · Web3 Security</div>
+          <h4>Audited Escrow Smart Contract</h4>
+          <p>Solidity contract built in Foundry with 100% branch + fuzz/invariant tests, Slither static-analysis report, and a short threat-model document (testnet only — zero real user funds).</p>
+        </div>
+      </div>
+
+      <div class="callout-green">
+        <strong>India Registrations &amp; Support:</strong> Startup India (<code>startupindia.gov.in</code>), Udyam/MSME registration (<code>udyamregistration.gov.in</code>), STPI (Software Technology Parks of India) for software exporters, MeitY Startup Hub, and Tracxn/Inc42/YourStory for researching real Indian SaaS/cloud startups and failed pivots.
+      </div>
+
+      <div class="callout">
+        <strong>Legal, Tax &amp; Safety Reality (Always confirm with a CA or lawyer):</strong><br>
+        • <strong>DPDP Act, 2023</strong> <a class="cite" href="#ref-E9" data-tip="Digital Personal Data Protection Act, 2023 — consent, minors' data, breach penalties">[E9]</a>: Even small SaaS/full-stack apps collecting Indian users’ personal data need clear consent notices, deletion flows, and extra safeguards for minors.<br>
+        • <strong>CERT-In</strong> <a class="cite" href="#ref-E10" data-tip="CERT-In cyber incident reporting rules">[E10]</a>: Incident reporting and security logging obligations apply to Indian service providers and cloud operators.<br>
+        • <strong>Web3 / Crypto Tax &amp; AML</strong> <a class="cite" href="#ref-E5" data-tip="Income Tax Act Sec 115BBH (30% flat tax) &amp; 194S (1% TDS)">[E5]</a> <a class="cite" href="#ref-E6" data-tip="FIU-IND mandatory PMLA registration for VDA service providers">[E6]</a>: Under <strong>Section 115BBH</strong>, gains on Virtual Digital Assets face a <strong>flat 30% tax</strong> (+ surcharge &amp; cess) with no loss set-off; <strong>Section 194S</strong> levies <strong>1% TDS</strong> above statutory thresholds. Exchanges, wallets, and custodians serving India must register with <strong>FIU-IND</strong> under PMLA.
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 06 ==================== -->
+  <div class="part-banner" id="part-06" style="background: var(--part-6);">
+    <div class="part-banner-inner">
+      <div class="part-num">06</div>
+      <div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Five layered syllabus structure, official GATE CS 10-section outline, 3-curriculum audit, and free open learning sources.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">Five-layer syllabus map</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Layer</th><th>What it covers</th><th>Primary Free / Official Source</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. Foundation</strong></td><td>Class 11–12 PCM maths (sets, calculus, probability), basic programming &amp; logical thinking.</td><td>NCERT / CBSE / ISC, Khan Academy, CS50x</td></tr>
+            <tr><td><strong>2. Degree Core</strong></td><td>Year 1–4 UG common core: DSA, COA, OS, DBMS, Computer Networks, Software Engineering, Theory.</td><td>AICTE model curriculum, VTU/state univ syllabus, NPTEL</td></tr>
+            <tr><td><strong>3. Specialisation</strong></td><td>Electives &amp; depth tracks: Cloud/IaC, Multi-tenant SaaS, K8s/SRE, Solidity/ZK, Modern Full-Stack.</td><td>AWS/GCP/CNCF/Ethereum official docs, MIT OCW</td></tr>
+            <tr><td><strong>4. Exam Syllabus</strong></td><td><strong>GATE CS</strong> (kept separate from job skills — see 10 official sections below).</td><td>Official GATE brochure PDF only <a class="cite" href="#ref-E7" data-tip="GATE CS organising institute official brochure">[E7]</a></td></tr>
+            <tr><td><strong>5. Self-Learning</strong></td><td>Beginner-to-job-ready sequence with deployed projects and peer code review.</td><td>roadmap.sh, freeCodeCamp, The Odin Project, GitHub <a class="cite" href="#ref-E15" data-tip="Free self-learning roadmaps and open courses">[E15]</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Official GATE CS (Computer Science &amp; IT) — 10-section summary</h3>
+      <p class="lead" style="margin-bottom:0.75rem">3-hour Computer-Based Test · 65 questions / 100 marks (15 General Aptitude + ~13 Engineering Math + ~72 Core CS). Always verify current-year changes on the organising institute’s brochure PDF <a class="cite" href="#ref-E7" data-tip="GATE CS official exam pattern &amp; syllabus">[E7]</a>.</p>
+      <div class="grid-2">
+        <div class="card-white">
+          <ol style="margin:0; font-size:0.86rem; color:var(--ink-secondary);">
+            <li><strong>Engineering Mathematics</strong> (Discrete Math, Linear Algebra, Calculus, Probability &amp; Statistics)</li>
+            <li><strong>Digital Logic</strong> (Boolean algebra, combinational &amp; sequential circuits)</li>
+            <li><strong>Computer Organisation &amp; Architecture</strong> (Pipelining, cache, memory hierarchy)</li>
+            <li><strong>Programming &amp; Data Structures</strong> (C, recursion, arrays, stacks, queues, trees, graphs)</li>
+            <li><strong>Algorithms</strong> (Asymptotics, greedy, DP, divide-and-conquer, NP basics)</li>
+          </ol>
+        </div>
+        <div class="card-white">
+          <ol start="6" style="margin:0; font-size:0.86rem; color:var(--ink-secondary);">
+            <li><strong>Theory of Computation</strong> (Regular languages, CFGs, pushdown/Turing machines, undecidability)</li>
+            <li><strong>Compiler Design</strong> (Lexical/syntax analysis, parsing, intermediate code)</li>
+            <li><strong>Operating Systems</strong> (Processes, threads, sync, deadlocks, virtual memory, file systems)</li>
+            <li><strong>Databases</strong> (ER model, relational algebra, SQL, normal forms, transactions, indexing)</li>
+            <li><strong>Computer Networks</strong> (OSI/TCP-IP, routing, congestion control, DNS, HTTP, TLS basics)</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Three-curriculum audit (Playbook method: 3 syllabi → 1 common core)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Curriculum Source</th><th>Shared Common Core (in ≥2 of 3)</th><th>Distinctive Extras / Emphasis</th></tr></thead>
+          <tbody>
+            <tr><td><strong>VTU B.E. ISE</strong> (Karnataka)</td><td>DSA, OS, DBMS, Computer Networks, Software Engineering, Automata, Web Tech</td><td>Information-systems orientation, enterprise data &amp; project labs.</td></tr>
+            <tr><td><strong>AICTE Model CSE / IT</strong> <a class="cite" href="#ref-E17" data-tip="AICTE Model Curriculum for Engineering &amp; Technology">[E17]</a></td><td>Same core 7 subjects + Discrete Math, Algorithms, Microprocessors</td><td>Outcome-based electives allowing Cloud, AI, Security, or DevOps baskets.</td></tr>
+            <tr><td><strong>State Univ IT (e.g., Anna Univ)</strong></td><td>Same core 7 subjects + Cryptography/Network Security basics</td><td>Strong applied IT, web programming, and distributed-computing electives.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 07 ==================== -->
+  <div class="part-banner" id="part-07" style="background: var(--part-7);">
+    <div class="part-banner-inner">
+      <div class="part-num">07</div>
+      <div>
+        <h2>Quality, legal and the four-week plan</h2>
+        <p>Operational rules, estimated effort (~21 hours excluding interviews), source-log schema, refresh cadence, and final done checklist.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>Content &amp; legal protection rules</h4>
+          <ul style="font-size:0.86rem; color:var(--ink-secondary); margin:0;">
+            <li><strong>Copyright:</strong> Summarise in your own words and link to sources; embed YouTube via official embeds only.</li>
+            <li><strong>Interviews:</strong> Written consent for recording, editing, and publishing; allow pre-publish review.</li>
+            <li><strong>Minors’ data:</strong> Follow India’s DPDP Act, 2023 safeguards (parental consent, data minimisation).</li>
+            <li><strong>AI use:</strong> Fine for structuring/summarising; never as a source of facts — every figure must trace to a URL &amp; date.</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h4>Refresh cadence &amp; planning effort (~21 hrs / sector)</h4>
+          <ul style="font-size:0.86rem; color:var(--ink-secondary); margin:0;">
+            <li><strong>Weekly in season:</strong> Exam notifications &amp; counselling deadlines.</li>
+            <li><strong>Every 3–6 months:</strong> Salaries, hiring skills, startup/company lists.</li>
+            <li><strong>Yearly:</strong> Syllabus, eligibility, visa salary thresholds, fees.</li>
+            <li><strong>Every 2–3 years:</strong> Recorded practitioner interviews.</li>
+            <li><strong>Pilot estimate:</strong> ~2 hrs scope · 4 hrs jobs · 4 hrs role reality · 3 hrs degrees · 3 hrs startups · 3 hrs syllabus · 2 hrs review.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Playbook done checklist (Sub-Category 02 · Information &amp; Software)</h3>
+      <div class="card-white">
+        <ul class="checklist">
+          <li><span class="chk">[✓]</span> <span>Six Playbook screens completed across all 6 disciplines (3.1 ISE through 3.6 Full-Stack).</span></li>
+          <li><span class="chk">[✓]</span> <span>India &amp; abroad roles documented with dated salary ranges and explicit gap notes where no unified title exists.</span></li>
+          <li><span class="chk">[✓]</span> <span>Course cards include Class 11–12 subject eligibility, entrance exams, regulators, and certification cautions.</span></li>
+          <li><span class="chk">[✓]</span> <span>Self-employment, startup routes, portfolio blueprints, DPDP Act, CERT-In, Sec 115BBH/194S &amp; FIU-IND rules included.</span></li>
+          <li><span class="chk">[✓]</span> <span>Five-layer syllabus map, official GATE CS 10-section outline, and 3-curriculum audit included.</span></li>
+          <li><span class="chk">[ ]</span> <span><em>Next field step:</em> Record 3+ consented working-professional interviews per discipline and have a domain reviewer sign off.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPENDIX A -->
+  <section class="block-section" id="appendix-a" style="background: var(--bg-surface-warm);">
+    <div class="container">
+      <div class="eyebrow">Appendix A · Traceability</div>
+      <h2 class="sec-title">References &amp; source log [E1–E20]</h2>
+      <p class="lead">Access date for all entries below: <strong>16 December 2026</strong>. Copy into your team spreadsheet with columns: <code>sector | sub_field | field_name | value | source_url | source_tier | date_accessed | verified_by | next_review | subjects_required | notes</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Source &amp; Description</th><th>Tier</th><th>URL</th></tr></thead>
+          <tbody>
+            <tr id="ref-E1"><td class="num">[E1]</td><td><strong>US BLS OOH — Software Developers, QA Analysts &amp; Testers</strong> (median $135,980 SWE / $104,300 QA; 10% growth 2025–35)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm" target="_blank" rel="noopener">bls.gov/ooh</a></td></tr>
+            <tr id="ref-E2"><td class="num">[E2]</td><td><strong>Indeed India — Cloud Engineer Salaries</strong> (~₹10.67L avg base; city breakdown)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/cloud-engineer/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+            <tr id="ref-E3"><td class="num">[E3]</td><td><strong>Indeed India — DevOps &amp; Senior DevOps Salaries</strong> (~₹7.61L / ~₹13.81L avg base)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/devops-engineer/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+            <tr id="ref-E4"><td class="num">[E4]</td><td><strong>Indeed India — Full-Stack Developer Salaries</strong> (₹3.18L–₹8.00L+ aggregate; city snapshots)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/full-stack-developer/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+            <tr id="ref-E5"><td class="num">[E5]</td><td><strong>Income Tax Act, 1961 — Sections 115BBH &amp; 194S</strong> (30% flat VDA tax &amp; 1% TDS)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://incometaxindia.gov.in/" target="_blank" rel="noopener">incometaxindia.gov.in</a></td></tr>
+            <tr id="ref-E6"><td class="num">[E6]</td><td><strong>FIU-IND — VDA Service Providers (PMLA, 2002)</strong> (mandatory Reporting Entity registration &amp; KYC)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://fiuindia.gov.in/" target="_blank" rel="noopener">fiuindia.gov.in</a></td></tr>
+            <tr id="ref-E7"><td class="num">[E7]</td><td><strong>GATE CS (Computer Science &amp; IT)</strong> — Official 10-section syllabus &amp; exam pattern</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://gate2027.iitm.ac.in/" target="_blank" rel="noopener">gate2027.iitm.ac.in</a></td></tr>
+            <tr id="ref-E8"><td class="num">[E8]</td><td><strong>MeitY — Ministry of Electronics &amp; IT</strong> (IT policy, MeghRaj cloud, STPI)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.meity.gov.in/" target="_blank" rel="noopener">meity.gov.in</a></td></tr>
+            <tr id="ref-E9"><td class="num">[E9]</td><td><strong>Digital Personal Data Protection (DPDP) Act, 2023</strong> (consent, minors’ data, penalties)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.meity.gov.in/" target="_blank" rel="noopener">meity.gov.in (DPDP)</a></td></tr>
+            <tr id="ref-E10"><td class="num">[E10]</td><td><strong>CERT-In</strong> (cyber incident reporting &amp; security guidelines)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">cert-in.org.in</a></td></tr>
+            <tr id="ref-E11"><td class="num">[E11]</td><td><strong>Make it in Germany — EU Blue Card / IT Specialists</strong></td><td><span class="badge badge-t2">T2</span></td><td><a href="https://www.make-it-in-germany.com/" target="_blank" rel="noopener">make-it-in-germany.com</a></td></tr>
+            <tr id="ref-E12"><td class="num">[E12]</td><td><strong>UK National Careers Service / GOV.UK Skilled Worker</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener">nationalcareers.service.gov.uk</a></td></tr>
+            <tr id="ref-E13"><td class="num">[E13]</td><td><strong>Singapore MOM — Employment Pass &amp; COMPASS</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener">mom.gov.sg</a></td></tr>
+            <tr id="ref-E14"><td class="num">[E14]</td><td><strong>Job Bank Canada &amp; Jobs and Skills Australia</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener">jobbank.gc.ca</a></td></tr>
+            <tr id="ref-E15"><td class="num">[E15]</td><td><strong>Open Technical Learning Hub</strong> (NPTEL, MIT OCW, CS50, roadmap.sh, freeCodeCamp, SRE Book)</td><td><span class="badge badge-t2">T2</span></td><td><a href="https://roadmap.sh/" target="_blank" rel="noopener">roadmap.sh</a></td></tr>
+            <tr id="ref-E16"><td class="num">[E16]</td><td><strong>Ethereum &amp; Solidity Official Documentation</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://ethereum.org/en/developers/docs/" target="_blank" rel="noopener">ethereum.org</a></td></tr>
+            <tr id="ref-E17"><td class="num">[E17]</td><td><strong>AICTE Model Curriculum &amp; UGC</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.aicte-india.org/" target="_blank" rel="noopener">aicte-india.org</a></td></tr>
+            <tr id="ref-E18"><td class="num">[E18]</td><td><strong>Naukri / LinkedIn Jobs / levels.fyi / Wellfound</strong> (job-ad mining &amp; product pay bands)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://www.levels.fyi/" target="_blank" rel="noopener">levels.fyi</a></td></tr>
+            <tr id="ref-E19"><td class="num">[E19]</td><td><strong>Startup India &amp; Udyam Registration (MSME)</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener">startupindia.gov.in</a></td></tr>
+            <tr id="ref-E20"><td class="num">[E20]</td><td><strong>O*NET OnLine</strong> (occupation tasks, tools, and work context taxonomy)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.onetonline.org/" target="_blank" rel="noopener">onetonline.org</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPENDIX B -->
+  <section class="block-section" id="appendix-b">
+    <div class="container">
+      <div class="eyebrow">Appendix B · Quick Reference</div>
+      <h2 class="sec-title">Glossary &amp; quick source-check questions</h2>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card"><h4>CI/CD</h4><p>Automated pipeline that tests, builds, and deploys code safely from a developer commit to live users.</p></div>
+        <div class="card"><h4>FinOps</h4><p>Engineering + finance practice for keeping cloud compute and storage bills under control without hurting reliability.</p></div>
+        <div class="card"><h4>IaC (Infrastructure as Code)</h4><p>Defining servers, networks, and cloud permissions in version-controlled files (e.g., Terraform) instead of manual clicks.</p></div>
+        <div class="card"><h4>Multi-Tenancy</h4><p>One SaaS platform serving many customer organisations while strictly isolating each tenant’s data and access.</p></div>
+        <div class="card"><h4>SLI / SLO / SLA</h4><p>Service Level Indicator (metric), Objective (internal target), and Agreement (contractual promise to customers).</p></div>
+        <div class="card"><h4>VDA (Virtual Digital Asset)</h4><p>Legal term under India’s Income Tax Act covering crypto assets, tokens, and NFTs subject to Sec 115BBH &amp; 194S.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>Information &amp; Software Careers Guide</strong> · Sub-Category 02 (6 Disciplines) · Built to the Career Data Research Playbook (7 Parts).</div>
+      <div style="font-family:var(--font-mono); font-size:0.74rem; color:#a1a1aa;">Accessed &amp; verified: 16 December 2026 · Indicative ranges only</div>
+    </div>
+  </footer>
+
+  <script>
+    // Live client-side search filter across discipline cards, cards, table rows, and appendix refs
+    (function () {
+      const input = document.getElementById('guide-search');
+      const clearBtn = document.getElementById('search-clear');
+      const statusEl = document.getElementById('search-status');
+      const targets = Array.from(document.querySelectorAll('.disc-article, .card, .card-white, tbody tr, .kpi'));
+
+      function applyFilter() {
+        const q = (input.value || '').trim().toLowerCase();
+        clearBtn.classList.toggle('show', q.length > 0);
+        if (!q) {
+          targets.forEach((el) => el.classList.remove('searchable-hidden'));
+          statusEl.classList.remove('show');
+          return;
+        }
+        let matches = 0;
+        targets.forEach((el) => {
+          const hit = el.textContent.toLowerCase().includes(q);
+          el.classList.toggle('searchable-hidden', !hit);
+          if (hit) matches += 1;
+        });
+        statusEl.textContent = matches > 0
+          ? `Showing ${matches} matching item${matches === 1 ? '' : 's'} for “${input.value.trim()}”`
+          : `No matches found for “${input.value.trim()}” — clear the filter to restore the full guide.`;
+        statusEl.classList.add('show');
+      }
+
+      input.addEventListener('input', applyFilter);
+      clearBtn.addEventListener('click', () => {
+        input.value = '';
+        applyFilter();
+        input.focus();
+      });
+
+      // Self-contained Download HTML button
+      const dlBtn = document.getElementById('download-html-btn');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', () => {
+          const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'Information_and_Software_Careers_Guide.html';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

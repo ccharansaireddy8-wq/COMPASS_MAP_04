@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI &amp; Data Intelligence Careers — Complete Single-File Guide</title>
+  <meta name="description" content="A structured seven-part career data guide covering all 8 disciplines of AI & Data Intelligence: Artificial Intelligence, Data Science, Mathematics & Computing, Generative AI & LLMs, Computer Vision, MLOps, Big Data Engineering, and Natural Language Processing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #ffffff;
+      --bg-surface-alt: #f5f4f0;
+      --bg-surface-warm: #faf9f6;
+      --ink-primary: #111827;
+      --ink-secondary: #52525b;
+      --ink-muted: #71717a;
+      --border-hairline: #e4e4e7;
+      --border-strong: #d4d4d8;
+      --accent-primary: #9a3412;
+      --accent-secondary: #78350f;
+      --accent-soft: #fff7ed;
+      --accent-border: #fed7aa;
+      --cover-bg: #18181b;
+      --cover-accent: #fb923c;
+      --part-1: #9a3412;
+      --part-2: #18181b;
+      --part-3: #5b21b6;
+      --part-4: #7c2d12;
+      --part-5: #14532d;
+      --part-6: #854d0e;
+      --part-7: #3f3f46;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      margin: 0;
+      background: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-primary); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.2; color: var(--ink-primary); }
+    p { margin: 0 0 0.85rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.84em;
+      background: var(--bg-surface-alt);
+      border: 1px solid var(--border-hairline);
+      padding: 0.1em 0.38em;
+      border-radius: 4px;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--accent-primary);
+      display: inline-block;
+    }
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 240px;
+    }
+    .search-wrap {
+      position: relative;
+      flex: 1;
+      max-width: 310px;
+    }
+    .search-wrap input {
+      width: 100%;
+      padding: 0.48rem 2.2rem 0.48rem 2.15rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-warm);
+      color: var(--ink-primary);
+      outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .search-wrap input:focus { border-color: var(--accent-primary); background: #fff; }
+    .search-icon {
+      position: absolute;
+      left: 0.68rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      pointer-events: none;
+    }
+    .search-clear {
+      position: absolute;
+      right: 0.4rem;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      font-size: 0.85rem;
+      padding: 0.15rem 0.35rem;
+      display: none;
+    }
+    .search-clear.show { display: inline-flex; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--ink-primary);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-surface-alt); text-decoration: none; }
+    .btn-primary { background: var(--accent-primary); border-color: var(--accent-primary); color: #fff; }
+    .btn-primary:hover { background: #7c2d12; border-color: #7c2d12; }
+
+    .search-status {
+      display: none;
+      background: var(--accent-soft);
+      border-bottom: 1px solid var(--accent-border);
+      font-size: 0.82rem;
+      color: var(--accent-secondary);
+      padding: 0.45rem 1.25rem;
+      text-align: center;
+    }
+    .search-status.show { display: block; }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+    section.block-section { padding: 3.25rem 0; border-bottom: 1px solid var(--border-hairline); }
+    .searchable-hidden { display: none !important; }
+
+    .cover {
+      background: var(--cover-bg);
+      color: #f4f4f5;
+      padding: 3.5rem 0 3.25rem;
+      border-bottom: 4px solid var(--cover-accent);
+    }
+    .cover-grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 2.5rem; align-items: center; }
+    .cover-bars { display: flex; gap: 0.45rem; margin-bottom: 1.5rem; }
+    .cover-bars span { height: 5px; width: 34px; border-radius: 99px; display: inline-block; }
+    .cover-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cover-accent);
+      margin-bottom: 0.85rem;
+    }
+    .cover h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.2vw, 3.35rem);
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .cover-lead { font-size: 1.03rem; color: #d4d4d8; max-width: 56ch; margin-bottom: 1.5rem; }
+    .cover-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid rgba(255,255,255,0.14);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: #a1a1aa;
+    }
+    .cover-meta strong { color: #f4f4f5; font-weight: 600; }
+    .cover-diagram {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+    }
+    .cover-diagram figcaption {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: #a1a1aa;
+      margin-top: 0.65rem;
+      text-align: center;
+    }
+
+    .part-strip { background: var(--bg-surface-warm); border-bottom: 1px solid var(--border-hairline); }
+    .part-strip-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      align-items: center;
+    }
+    .part-chip {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-hairline);
+      background: #fff;
+      padding: 0.28rem 0.6rem;
+      border-radius: 4px;
+      transition: all 0.15s ease;
+    }
+    .part-chip:hover { border-color: var(--accent-primary); color: var(--accent-primary); text-decoration: none; }
+
+    .part-banner { color: #fff; padding: 2.35rem 0; }
+    .part-banner-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.5rem;
+      align-items: baseline;
+    }
+    .part-num { font-family: var(--font-serif); font-size: clamp(2.6rem, 5vw, 3.8rem); font-weight: 700; line-height: 1; opacity: 0.9; }
+    .part-banner h2 { font-family: var(--font-serif); font-size: clamp(1.65rem, 3vw, 2.3rem); color: #fff; margin-bottom: 0.4rem; }
+    .part-banner p { font-family: var(--font-mono); font-size: 0.79rem; color: rgba(255,255,255,0.86); margin: 0; max-width: 72ch; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      margin-bottom: 0.4rem;
+    }
+    .sec-title { font-family: var(--font-serif); font-size: 1.65rem; font-weight: 700; margin-bottom: 0.55rem; }
+    .sub-title {
+      font-family: var(--font-sans);
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin: 1.6rem 0 0.65rem;
+      padding-bottom: 0.3rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .lead { font-size: 0.98rem; color: var(--ink-secondary); max-width: 72ch; margin-bottom: 1.25rem; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.85rem; }
+    .card {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.25rem;
+    }
+    .card-white {
+      background: #fff;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.2rem;
+    }
+    .card h4 { font-size: 0.96rem; font-weight: 700; margin-bottom: 0.38rem; }
+    .card p, .card-white p { font-size: 0.88rem; color: var(--ink-secondary); margin-bottom: 0.4rem; }
+    .card p:last-child, .card-white p:last-child { margin-bottom: 0; }
+
+    .callout {
+      border-left: 3.5px solid var(--accent-primary);
+      background: var(--accent-soft);
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: #431407;
+    }
+    .callout strong { color: #7c2d12; }
+    .callout-neutral {
+      border-left: 3.5px solid var(--ink-primary);
+      background: var(--bg-surface-alt);
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+    .callout-green {
+      border-left: 3.5px solid #14532d;
+      background: #f0fdf4;
+      padding: 0.95rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 1.15rem 0;
+      font-size: 0.88rem;
+      color: #14532d;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 0.16rem 0.48rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: #fff;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+    .badge-core { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .badge-niche { background: #f0fdfa; border-color: #99f6e4; color: #0f766e; }
+    .badge-excl { background: #f4f4f5; border-color: #d4d4d8; color: #52525b; text-decoration: line-through; }
+    .badge-t1 { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+    .badge-t2 { background: #eff6ff; border-color: #bfdbfe; color: #1e40af; }
+    .badge-t3 { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+    .badge-t4 { background: #f4f4f5; border-color: #d4d4d8; color: #3f3f46; }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      background: #fff;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; }
+    thead th {
+      background: var(--bg-surface-alt);
+      color: var(--ink-primary);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.72rem 0.9rem;
+      border-bottom: 1px solid var(--border-strong);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: 0.68rem 0.9rem;
+      border-bottom: 1px solid var(--border-hairline);
+      vertical-align: top;
+      color: var(--ink-secondary);
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody td strong { color: var(--ink-primary); }
+    .num { font-family: var(--font-mono); font-size: 0.82rem; font-variant-numeric: tabular-nums; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.85rem; margin: 1.2rem 0; }
+    .kpi {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-top: 3px solid var(--accent-primary);
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1rem;
+    }
+    .kpi-label {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+    .kpi-val { font-family: var(--font-serif); font-size: 1.38rem; font-weight: 700; color: var(--ink-primary); line-height: 1.2; }
+    .kpi-note { font-size: 0.76rem; color: var(--ink-secondary); margin-top: 0.3rem; }
+
+    .cite {
+      position: relative;
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7em;
+      font-weight: 600;
+      color: var(--accent-primary);
+      vertical-align: super;
+      padding: 0 2px;
+      text-decoration: none;
+    }
+    .cite:hover { text-decoration: underline; }
+    .cite::after {
+      content: attr(data-tip);
+      position: absolute;
+      bottom: 130%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 260px;
+      background: #18181b;
+      color: #f4f4f5;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 400;
+      line-height: 1.4;
+      padding: 0.5rem 0.65rem;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.12s ease;
+      z-index: 60;
+      text-align: left;
+      white-space: normal;
+    }
+    .cite:hover::after, .cite:focus::after { opacity: 1; visibility: visible; }
+
+    .disc-article {
+      background: #fff;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 2.25rem;
+    }
+    .disc-head {
+      background: var(--bg-surface-alt);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 1.25rem 1.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .disc-num { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; color: #5b21b6; margin-bottom: 0.2rem; }
+    .disc-head h3 { font-family: var(--font-serif); font-size: 1.45rem; margin-bottom: 0.25rem; }
+    .disc-sub { font-size: 0.85rem; color: var(--ink-secondary); }
+    .disc-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .disc-body { padding: 1.35rem 1.45rem; }
+    .screens-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.85rem; margin-bottom: 1.15rem; }
+    .screen-box {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 0.95rem;
+    }
+    .screen-label {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #5b21b6;
+      margin-bottom: 0.35rem;
+    }
+    .screen-box p { font-size: 0.83rem; color: var(--ink-secondary); margin: 0; line-height: 1.5; }
+    .lens-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .lens-item { font-size: 0.82rem; color: var(--ink-secondary); }
+    .lens-item strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .alloc-row { display: grid; grid-template-columns: 195px 1fr; gap: 1rem; align-items: center; margin-bottom: 0.75rem; }
+    .alloc-label { font-size: 0.83rem; font-weight: 600; color: var(--ink-primary); }
+    .alloc-bar {
+      display: flex;
+      height: 26px;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: #fff;
+    }
+    .alloc-seg { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; }
+    .legend { display: flex; flex-wrap: wrap; gap: 0.9rem; font-size: 0.76rem; color: var(--ink-secondary); margin-top: 0.6rem; }
+    .legend i { width: 11px; height: 11px; border-radius: 2px; display: inline-block; margin-right: 0.35rem; vertical-align: -1px; }
+
+    .flow-wrap {
+      background: var(--bg-surface-warm);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.15rem;
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+    }
+
+    .checklist { list-style: none; padding-left: 0; }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      padding: 0.48rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .chk { font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-primary); flex-shrink: 0; margin-top: 1px; }
+
+    footer { background: #18181b; color: #d4d4d8; padding: 2.5rem 0; font-size: 0.82rem; }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .cover-grid, .grid-3, .screens-grid { grid-template-columns: 1fr; }
+      .grid-2, .grid-4, .kpi-grid, .lens-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .alloc-row { grid-template-columns: 1fr; gap: 0.35rem; }
+    }
+    @media (max-width: 600px) {
+      .grid-2, .grid-4, .kpi-grid, .lens-grid { grid-template-columns: 1fr; }
+      .part-banner-inner { grid-template-columns: 1fr; gap: 0.4rem; }
+      .topbar-actions { width: 100%; justify-content: flex-start; }
+      .search-wrap { max-width: none; }
+    }
+    @media print {
+      .topbar, .part-strip, .search-status { display: none !important; }
+      body { font-size: 11pt; }
+      .cover, .part-banner, .badge, .alloc-seg { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .disc-article, .card, .table-wrap { break-inside: avoid; }
+      a { color: #111827; text-decoration: none; }
+    }
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+<body>
+
+  <!-- STICKY UTILITY BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span>AI &amp; Data Intelligence</span>
+        <span class="brand-sub">· Sub-Category 01 · All 8 Disciplines</span>
+      </div>
+      <div class="topbar-actions">
+        <div class="search-wrap">
+          <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="guide-search" type="search" placeholder="Filter roles, tools, GATE DA, laws…" aria-label="Search guide" />
+          <button id="search-clear" class="search-clear" type="button" title="Clear search">✕</button>
+        </div>
+        <button class="btn" type="button" onclick="window.print()">Save PDF</button>
+        <button class="btn btn-primary" type="button" id="download-html-btn">Download HTML</button>
+      </div>
+    </div>
+    <div id="search-status" class="search-status"></div>
+  </header>
+
+  <!-- COVER -->
+  <section class="cover" id="top">
+    <div class="container">
+      <div class="cover-grid">
+        <div>
+          <div class="cover-bars" aria-hidden="true">
+            <span style="background:#fb923c"></span>
+            <span style="background:#60a5fa"></span>
+            <span style="background:#a78bfa"></span>
+            <span style="background:#34d399"></span>
+            <span style="background:#facc15"></span>
+            <span style="background:#f472b6"></span>
+          </div>
+          <div class="cover-kicker">SUB-CATEGORY 01 · ALL 8 DISCIPLINES · CAREER DATA GUIDE</div>
+          <h1>AI &amp; Data Intelligence Careers</h1>
+          <p class="cover-lead">
+            A structured seven-part research guide covering all eight disciplines in Sub-Category 01:
+            <strong>Artificial Intelligence</strong>, <strong>Data Science</strong>,
+            <strong>Mathematics and Computing</strong>, <strong>Generative AI &amp; LLMs</strong>,
+            <strong>Computer Vision</strong>, <strong>MLOps</strong>, <strong>Big Data Engineering</strong>,
+            and <strong>Natural Language Processing</strong>.
+          </p>
+          <div class="cover-meta">
+            <div><strong>Template:</strong> Career Data Research Playbook (7 Parts)</div>
+            <div><strong>Access Date:</strong> 16 December 2026</div>
+            <div><strong>Settings:</strong> Urban Office / Lab / Research / Remote</div>
+            <div><strong>Citations:</strong> [E1–E22] Tiered Source Log</div>
+          </div>
+        </div>
+        <figure class="cover-diagram">
+          <svg viewBox="0 0 420 265" width="100%" role="img" aria-label="AI and Data Intelligence stack linking the 6 covered disciplines">
+            <defs>
+              <linearGradient id="g-ai" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fb923c" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#9a3412" stop-opacity="0.08"/>
+              </linearGradient>
+            </defs>
+            <rect x="6" y="6" width="408" height="253" rx="10" fill="none" stroke="rgba(255,255,255,0.14)" stroke-dasharray="4 4"/>
+            <text x="20" y="28" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">MODALITY &amp; APPLIED INTELLIGENCE LAYER</text>
+            <text x="20" y="114" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">FOUNDATION MODELS &amp; CORE AI LAYER</text>
+            <text x="20" y="200" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">DATA PIPELINE &amp; PRODUCTION LIFECYCLE LAYER</text>
+
+            <rect x="20" y="38" width="180" height="50" rx="7" fill="url(#g-ai)" stroke="#fb923c" stroke-width="1.3"/>
+            <text x="32" y="59" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.5 Computer Vision</text>
+            <text x="32" y="75" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">Detection · 3D · Edge/Lab</text>
+
+            <rect x="220" y="38" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#f472b6" stroke-width="1.2"/>
+            <text x="232" y="59" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.8 NLP</text>
+            <text x="232" y="75" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">Search · Speech · Indic Text</text>
+
+            <path d="M110 88 V124 M310 88 V124 M200 63 H220" stroke="#71717a" stroke-width="1.2"/>
+
+            <rect x="20" y="124" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#60a5fa" stroke-width="1.3"/>
+            <text x="32" y="145" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.1 AI · 3.2 DS · 3.3 M&amp;C</text>
+            <text x="32" y="161" fill="#bfdbfe" font-family="JetBrains Mono, monospace" font-size="8.2">Stats · Proofs · Deep Learning</text>
+
+            <rect x="220" y="124" width="180" height="50" rx="7" fill="rgba(255,255,255,0.06)" stroke="#a78bfa" stroke-width="1.2"/>
+            <text x="232" y="145" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.5" font-weight="700">3.4 GenAI &amp; LLMs</text>
+            <text x="232" y="161" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="8.5">RAG · Evals · Fine-Tuning</text>
+
+            <path d="M110 174 V208 M310 174 V208 M200 149 H220" stroke="#71717a" stroke-width="1.2"/>
+
+            <rect x="20" y="208" width="180" height="42" rx="7" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="1.2"/>
+            <text x="32" y="227" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.2" font-weight="700">3.7 Big Data Eng.</text>
+            <text x="32" y="241" fill="#a7f3d0" font-family="JetBrains Mono, monospace" font-size="8">Spark · Kafka · Lakehouse</text>
+
+            <rect x="220" y="208" width="180" height="42" rx="7" fill="rgba(250,204,21,0.12)" stroke="#facc15" stroke-width="1.2"/>
+            <text x="232" y="227" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-size="11.2" font-weight="700">3.6 MLOps</text>
+            <text x="232" y="241" fill="#fef08a" font-family="JetBrains Mono, monospace" font-size="8">Serving · Drift · GPU CI/CD</text>
+          </svg>
+          <figcaption>End-to-end production stack connecting all eight AI &amp; Data Intelligence disciplines.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STICKY SECTION JUMP STRIP -->
+  <nav class="part-strip" aria-label="Guide sections">
+    <div class="part-strip-inner">
+      <a class="part-chip" href="#about">About</a>
+      <a class="part-chip" href="#contents">Contents</a>
+      <a class="part-chip" href="#part-01">01 Big Picture</a>
+      <a class="part-chip" href="#part-02">02 Jobs</a>
+      <a class="part-chip" href="#part-03">03 6 Disciplines</a>
+      <a class="part-chip" href="#part-04">04 Degrees</a>
+      <a class="part-chip" href="#part-05">05 Startups &amp; Law</a>
+      <a class="part-chip" href="#part-06">06 Syllabus</a>
+      <a class="part-chip" href="#part-07">07 Quality Plan</a>
+      <a class="part-chip" href="#appendix-a">Appendix A Sources</a>
+      <a class="part-chip" href="#appendix-b">Appendix B Glossary</a>
+    </div>
+  </nav>
+
+  <!-- ABOUT & SOURCE LADDER -->
+  <section class="block-section" id="about">
+    <div class="container">
+      <div class="eyebrow">Front Matter · Scope &amp; Evidence Rules</div>
+      <h2 class="sec-title">About this guide &amp; exclusions</h2>
+      <p class="lead">
+        This file covers <strong>all 8 disciplines</strong> in <strong>Sub-Category 01: AI &amp; Data Intelligence</strong>
+        strictly following the Career Data Research Playbook’s seven-part order and evidence rule:
+        <em>“Every fact on your site should trace to a source and a date.”</em>
+        Both <strong>Data Science</strong> and <strong>Mathematics and Computing</strong> are now fully included alongside the other six disciplines.
+      </p>
+
+      <div class="grid-4">
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t1">Tier 1 · Official</span></div>
+          <h4>Regulators &amp; Exam Bodies</h4>
+          <p>US BLS, GATE DA official syllabus (IIT/IISc), MeitY IndiaAI Mission, DPDP Act 2023, AICTE, UGC.</p>
+          <p><strong>Wins every conflict.</strong></p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t2">Tier 2 · Professional</span></div>
+          <h4>Standards &amp; Research Orgs</h4>
+          <p>NIST AI RMF, EU AI Act official portal, AI4Bharat, Hugging Face docs, IEEE/ACM, Make it in Germany.</p>
+          <p>Used for role taxonomies &amp; AI governance.</p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t3">Tier 3 · Market Portals</span></div>
+          <h4>Job Boards &amp; Pay Bands</h4>
+          <p>Indeed India, Naukri, LinkedIn Jobs, levels.fyi, Glassdoor, Wellfound, Kaggle.</p>
+          <p><strong>Always shown as ranges</strong> with city, currency &amp; date.</p>
+        </div>
+        <div class="card">
+          <div style="margin-bottom:0.4rem"><span class="badge badge-t4">Tier 4 · Community</span></div>
+          <h4>Creator &amp; Peer Colour</h4>
+          <p>YouTube lectures (3Blue1Brown, StatQuest, Karpathy, NPTEL), Reddit, arXiv commentary, Topmate.</p>
+          <p>Colour &amp; learning only — <strong>never</strong> for rules or pay.</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Hidden Playbook Fields Recorded Across All 6 Disciplines:</strong>
+        (1) <em>Class 11–12 subjects required:</em> Physics, Chemistry &amp; Mathematics (PCM) for B.E./B.Tech AI/ML/CSE/Data Eng. routes; Mathematics is strongly recommended for BCA/B.Sc. entry.
+        (2) <em>Source URL &amp; Tier:</em> tracked in Appendix A <code>[E1–E20]</code>.
+        (3) <em>Date accessed:</em> <strong>16 December 2026</strong>.
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENTS & INDEX -->
+  <section class="block-section" id="contents" style="background: var(--bg-surface-warm);">
+    <div class="container">
+      <div class="eyebrow">Navigation · Structure</div>
+      <h2 class="sec-title">Contents &amp; Sub-Category 01 discipline status</h2>
+      <div class="grid-2" style="margin-top:1.1rem">
+        <div class="card-white">
+          <h4 style="margin-bottom:0.65rem">Seven-part playbook structure</h4>
+          <ul style="list-style:none; padding-left:0; margin:0; font-size:0.87rem;">
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-01"><strong>01 · The big picture</strong></a> — Data-to-AI pipeline, benchmarks, AI regulation</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-02"><strong>02 · Jobs in India and abroad</strong></a> — Dated ML/AI/Data Eng pay, visas, govt</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-03"><strong>03 · What people actually do</strong></a> — All 8 disciplines (3.1–3.8), interviews, matrix</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-04"><strong>04 · Degrees, courses &amp; certifications</strong></a> — B.Tech AI/DS/M&amp;C, M.Tech/MS, certs &amp; cautions</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-05"><strong>05 · Self-employment, startups &amp; business</strong></a> — AI blueprints, DPDP, copyright &amp; AI safety</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-06"><strong>06 · Syllabus: what to learn, from where</strong></a> — 5 layers, GATE DA 7-section syllabus</li>
+            <li style="padding:0.35rem 0; border-bottom:1px solid var(--border-hairline)"><a href="#part-07"><strong>07 · Quality, legal &amp; 4-week plan</strong></a> — Consent, refresh cadence, checklist</li>
+            <li style="padding:0.35rem 0;"><a href="#appendix-a"><strong>Appendices A &amp; B</strong></a> — Source log [E1–E22], glossary</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h4 style="margin-bottom:0.65rem">Sub-Category 01 · All 8 Disciplines</h4>
+          <div class="table-wrap" style="margin:0; border:none;">
+            <table>
+              <thead><tr><th>#</th><th>Discipline</th><th>Tag</th><th>Setting</th></tr></thead>
+              <tbody>
+                <tr><td class="num">3.1</td><td><a href="#disc-ai"><strong>Artificial Intelligence</strong></a></td><td><span class="badge badge-core">Core</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.2</td><td><a href="#disc-ds"><strong>Data Science</strong></a></td><td><span class="badge badge-core">Core</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.3</td><td><a href="#disc-mnc"><strong>Mathematics and Computing</strong></a></td><td><span class="badge badge-core">Core</span></td><td>Urban / Research</td></tr>
+                <tr><td class="num">3.4</td><td><a href="#disc-genai"><strong>Generative AI &amp; LLMs</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.5</td><td><a href="#disc-cv"><strong>Computer Vision</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Lab</td></tr>
+                <tr><td class="num">3.6</td><td><a href="#disc-mlops"><strong>MLOps</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.7</td><td><a href="#disc-bigdata"><strong>Big Data Engineering</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+                <tr><td class="num">3.8</td><td><a href="#disc-nlp"><strong>Natural Language Processing</strong></a></td><td><span class="badge badge-niche">Niche</span></td><td>Urban / Remote</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 01 ==================== -->
+  <div class="part-banner" id="part-01" style="background: var(--part-1);">
+    <div class="part-banner-inner">
+      <div class="part-num">01</div>
+      <div>
+        <h2>The big picture</h2>
+        <p>How raw data turns into reliable AI systems in production, verified India &amp; US benchmarks, and India’s AI &amp; data governance map.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">From raw bytes to deployed AI</h3>
+      <p class="lead">
+        Most real AI value comes from plumbing, evaluation, and monitoring — not just model training.
+        <strong>Big Data Engineering</strong> feeds clean pipelines into <strong>AI / NLP / Computer Vision / GenAI</strong> models,
+        while <strong>MLOps</strong> ships, serves, evaluates, and monitors them under latency, cost, and safety budgets.
+      </p>
+
+      <div class="flow-wrap">
+        <svg viewBox="0 0 940 110" width="100%" role="img" aria-label="AI production pipeline from data ingestion to MLOps monitoring">
+          <g font-family="Plus Jakarta Sans, sans-serif" font-size="11.5">
+            <rect x="10" y="18" width="160" height="72" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+            <text x="90" y="47" text-anchor="middle" font-weight="700" fill="#111827">3.7 Big Data Eng.</text>
+            <text x="90" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#0f766e">Ingest · ETL · Lakehouse</text>
+
+            <path d="M170 54 H196" stroke="#9a3412" stroke-width="2"/>
+
+            <rect x="200" y="18" width="165" height="72" rx="8" fill="#eff6ff" stroke="#1e40af" stroke-width="1.5"/>
+            <text x="282" y="42" text-anchor="middle" font-weight="700" fill="#111827">Core Foundations</text>
+            <text x="282" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#1e40af">3.1 AI · 3.2 Data Science</text>
+            <text x="282" y="75" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#1e40af">3.3 Math &amp; Computing</text>
+
+            <path d="M365 54 H391" stroke="#9a3412" stroke-width="2"/>
+
+            <rect x="395" y="18" width="180" height="72" rx="8" fill="#fff7ed" stroke="#9a3412" stroke-width="1.5"/>
+            <text x="485" y="42" text-anchor="middle" font-weight="700" fill="#111827">Modality Specialisations</text>
+            <text x="485" y="60" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#7c2d12">3.4 GenAI/LLMs · 3.5 CV</text>
+            <text x="485" y="75" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#7c2d12">3.8 NLP &amp; Speech</text>
+
+            <path d="M575 54 H601" stroke="#9a3412" stroke-width="2"/>
+
+            <rect x="605" y="18" width="160" height="72" rx="8" fill="#fefce8" stroke="#854d0e" stroke-width="1.5"/>
+            <text x="685" y="47" text-anchor="middle" font-weight="700" fill="#111827">3.6 MLOps</text>
+            <text x="685" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#854d0e">Serve · Eval · Drift</text>
+
+            <path d="M765 54 H791" stroke="#9a3412" stroke-width="2"/>
+
+            <rect x="795" y="18" width="135" height="72" rx="8" fill="#fff" stroke="#52525b" stroke-width="1.5"/>
+            <text x="862" y="47" text-anchor="middle" font-weight="700" fill="#111827">Product &amp; Users</text>
+            <text x="862" y="67" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#52525b">Feedback Loop</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">US BLS Median Pay (AI/CS Res.)</div>
+          <div class="kpi-val">$140,300 / yr</div>
+          <div class="kpi-note">May 2025 · Computer &amp; Info Research Scientists <a class="cite" href="#ref-E1" data-tip="U.S. BLS Occupational Outlook Handbook — Computer and Information Research Scientists (bls.gov), accessed 16 Dec 2026">[E1]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">US Projected Growth</div>
+          <div class="kpi-val">22% (2025–35)</div>
+          <div class="kpi-note">~8,400 new jobs · ~2,900 openings/yr <a class="cite" href="#ref-E1" data-tip="BLS projected employment growth 2025–2035 (much faster than average)">[E1]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">India ML Engineer Avg Base</div>
+          <div class="kpi-val">~₹11.78L / yr</div>
+          <div class="kpi-note">Indeed India · Bengaluru ₹11.28L · Mumbai ₹13.77L <a class="cite" href="#ref-E2" data-tip="Indeed India Machine Learning Engineer salary benchmark (Tier 3), accessed 16 Dec 2026">[E2]</a></div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">India Data Engineer Avg Base</div>
+          <div class="kpi-val">₹9.37L – ₹10.71L</div>
+          <div class="kpi-note">Hyderabad ~₹9.37L · Bengaluru ~₹10.71L <a class="cite" href="#ref-E3" data-tip="Indeed India Data Engineer salary benchmarks for Bengaluru & Hyderabad, accessed 16 Dec 2026">[E3]</a></div>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Government, policy &amp; AI governance map</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Agency / Framework</th><th>Tier</th><th>What it governs for AI &amp; data careers/startups</th></tr></thead>
+          <tbody>
+            <tr><td><strong>MeitY · IndiaAI Mission</strong> <a class="cite" href="#ref-E6" data-tip="Ministry of Electronics and IT — IndiaAI Mission (indiaai.gov.in)">[E6]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>National GPU compute access, AI datasets platform (AIKosh), foundation-model initiatives, and fellowships.</td></tr>
+            <tr><td><strong>DPDP Act, 2023</strong> <a class="cite" href="#ref-E7" data-tip="Digital Personal Data Protection Act, 2023 — consent, minors' data, penalties">[E7]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Consent and purpose limitation for training/inference datasets containing Indian users’ personal data.</td></tr>
+            <tr><td><strong>CERT-In</strong> <a class="cite" href="#ref-E8" data-tip="Indian Computer Emergency Response Team (cert-in.org.in)">[E8]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Cyber incident reporting &amp; security baseline for AI infrastructure, model endpoints, and data lakes.</td></tr>
+            <tr><td><strong>NIST AI RMF / EU AI Act</strong> <a class="cite" href="#ref-E9" data-tip="NIST AI Risk Management Framework & EU AI Act official risk tiers">[E9]</a></td><td><span class="badge badge-t2">Tier 2</span></td><td>Global risk-tiering, evaluation, bias testing, and transparency rules relevant to Indian AI teams exporting to US/EU.</td></tr>
+            <tr><td><strong>AICTE / UGC / GATE DA</strong> <a class="cite" href="#ref-E4" data-tip="GATE Data Science & Artificial Intelligence (DA) official syllabus">[E4]</a></td><td><span class="badge badge-t1">Tier 1</span></td><td>Recognised B.Tech/M.Tech AI/DS programmes and the official GATE DA exam paper for M.Tech/PhD &amp; research.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">1.3 Industry segments &amp; business models</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Segment</th><th>How value &amp; revenue are created</th><th>Primary disciplines hired</th><th>What makes entry distinct</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Frontier &amp; Product AI Labs</strong></td><td>API token billing, enterprise model licenses, cloud compute partnerships</td><td>3.1 AI, 3.4 GenAI/LLMs, 3.6 MLOps, 3.8 NLP, 3.3 M&amp;C</td><td>Smallest intake; prioritizes math rigor, open-source contributions, or published research.</td></tr>
+            <tr><td><strong>Consumer &amp; B2B SaaS Tech</strong></td><td>Subscriptions, ad-auction lift, conversion/retention gains, workflow automation</td><td>3.2 Data Science, 3.4 GenAI, 3.6 MLOps, 3.7 Big Data</td><td>Measures success on real product metrics (CTR, churn, latency, unit cost per query).</td></tr>
+            <tr><td><strong>BFSI, Risk &amp; Quant Finance</strong></td><td>Credit underwriting spread, fraud-loss reduction, algorithmic trading edge</td><td>3.3 M&amp;C, 3.2 Data Science, 3.1 AI, 3.7 Big Data</td><td>Strong emphasis on probability, statistics, C++/Python speed, and regulatory auditability.</td></tr>
+            <tr><td><strong>GCCs (Global Capability Centres)</strong></td><td>Captive R&amp;D arms of foreign banks, retailers, pharma, and industrial giants</td><td>3.7 Big Data, 3.2 Data Science, 3.1 AI, 3.6 MLOps</td><td>Largest mid-to-senior hiring pool in India across Bengaluru, Hyderabad, Pune, Chennai, NCR.</td></tr>
+            <tr><td><strong>Hardware, MedTech &amp; Industrial</strong></td><td>Autonomous vehicles, factory QA, diagnostic imaging, satellite GIS, robotics</td><td>3.5 Computer Vision, 3.1 AI, 3.3 M&amp;C</td><td>Unique lab/edge work: C++, ONNX/TensorRT, sensor calibration, lighting &amp; safety testing.</td></tr>
+            <tr><td><strong>IT Services &amp; Analytics Consulting</strong></td><td>Client project billing, managed cloud/data migrations, AI PoC delivery</td><td>3.7 Big Data, 3.2 Data Science, 3.4 GenAI</td><td>High fresher intake; good launchpad if you actively build production portfolio depth.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">1.5 How demand is measured (avoiding hype headlines)</h3>
+      <div class="grid-3">
+        <div class="card"><h4>1. Official labour surveys</h4><p>US BLS projections <a class="cite" href="#ref-E1" data-tip="BLS Computer & Info Research Scientists">[E1]</a> <a class="cite" href="#ref-E21" data-tip="BLS Data Scientists">[E21]</a> and India PLFS/MoSPI macro baselines track <em>multi-year</em> structural employment, not viral launch weeks.</p></div>
+        <div class="card"><h4>2. Live job-ad counts</h4><p>Count exact titles (e.g., <em>Data Engineer</em> vs <em>LLM Engineer</em>) on Naukri, LinkedIn &amp; Wellfound <a class="cite" href="#ref-E18" data-tip="Job-ad mining portals">[E18]</a> every quarter; ignore vague “AI future” estimates.</p></div>
+        <div class="card"><h4>3. Entry-bar signals</h4><p>Watch the <em>minimum years of experience</em> and required stack in ads. Rising MLOps/GenAI ads with “3+ yrs required” signal tight fresher funnels.</p></div>
+      </div>
+
+      <h3 class="sub-title">1.7 Where the work is located</h3>
+      <div class="grid-3">
+        <div class="card-white"><h4>India Tier-1 Hubs</h4><p><strong>Bengaluru</strong> (deepest AI, product, GCC &amp; SaaS market), <strong>Hyderabad</strong> (Big Data, cloud &amp; pharma GCCs), <strong>Mumbai</strong> (BFSI, risk, quant finance), <strong>Gurugram/Noida</strong> (consumer tech &amp; consulting), <strong>Pune/Chennai</strong> (auto/industrial CV &amp; B2B SaaS).</p></div>
+        <div class="card-white"><h4>Lab &amp; On-Site Constraints</h4><p>Computer Vision robotics, manufacturing defect detection, medical imaging, and defence/space AI (ISRO/DRDO) often require <strong>physical lab or floor access</strong> and are less remote-friendly than Data Science or Big Data.</p></div>
+        <div class="card-white"><h4>Global Clusters &amp; Remote</h4><p>US (Bay Area, Seattle, NYC, Boston), UK (London), Germany (Munich, Berlin), Canada (Toronto, Montreal), Singapore. Remote hiring favours senior MLOps, Big Data, and Applied GenAI engineers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 02 ==================== -->
+  <div class="part-banner" id="part-02" style="background: var(--part-2);">
+    <div class="part-banner-inner">
+      <div class="part-num">02</div>
+      <div>
+        <h2>Job opportunities in India and abroad</h2>
+        <p>Dated India base salary samples, US BLS research benchmark, visas, public-sector AI labs, and job-ad mining.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">India role-by-role pay snapshot (dated base salary samples)</h3>
+      <p class="lead">Always show a range with city, currency, and year. Figures below are Indeed India base averages (Tier 3, accessed 16 Dec 2026) and exclude RSUs/bonuses, which are substantial at global product firms &amp; AI labs.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Role / Track</th><th>Sample Avg Base (INR/yr)</th><th>City Snapshots / Observed Note</th><th>Tier &amp; Caveat</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Machine Learning Engineer</strong> <a class="cite" href="#ref-E2" data-tip="Indeed India ML Engineer & AI/ML Engineer salaries, Dec 2026">[E2]</a></td>
+              <td class="num">~₹11.78L (All India)</td>
+              <td class="num">Bengaluru ~₹11.28L · Mumbai ~₹13.77L</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Base only; services vs product gap is wide.</td>
+            </tr>
+            <tr>
+              <td><strong>AI / ML Engineer</strong> <a class="cite" href="#ref-E2" data-tip="Indeed India AI/ML Engineer city averages, Dec 2026">[E2]</a></td>
+              <td class="num">₹9.58L – ₹12.42L</td>
+              <td class="num">Bengaluru ~₹12.42L · Mumbai ~₹9.58L</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Self-reported base averages.</td>
+            </tr>
+            <tr>
+              <td><strong>Data Scientist</strong> <a class="cite" href="#ref-E22" data-tip="Indeed India Data Scientist & Senior Data Scientist salary averages, Dec 2026">[E22]</a></td>
+              <td class="num">~₹12.69L (All India)<br/>₹5.5L–₹8L entry</td>
+              <td class="num">Bengaluru ~₹12.63L (Sr ~₹15.63L)<br/>Mumbai ~₹13.75L (Sr ~₹17.28L)</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Base only; US BLS median <strong>$120,230/yr</strong> <a class="cite" href="#ref-E21" data-tip="BLS OOH Data Scientists: $120,230 median, 35% growth 2025–35">[E21]</a>.</td>
+            </tr>
+            <tr>
+              <td><strong>Mathematics &amp; Computing (Quant/Applied)</strong></td>
+              <td class="num">No unified title</td>
+              <td><em>M&amp;C is a degree branch.</em> Graduates enter Quant Analyst, SDE, Data Science, Risk Modelling, or Cryptography roles.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Benchmark exact target title via levels.fyi / Naukri.</td>
+            </tr>
+            <tr>
+              <td><strong>Data Engineer (Big Data)</strong> <a class="cite" href="#ref-E3" data-tip="Indeed India Data Engineer benchmarks for Bengaluru & Hyderabad, Dec 2026">[E3]</a></td>
+              <td class="num">~₹9.37L – ₹10.71L</td>
+              <td class="num">Bengaluru ~₹10.71L · Hyderabad ~₹9.37L</td>
+              <td><span class="badge badge-t3">T3 · Dec 2026</span> Strong demand in GCCs, fintech &amp; SaaS.</td>
+            </tr>
+            <tr>
+              <td><strong>GenAI / LLM Engineer</strong></td>
+              <td class="num">No unified index</td>
+              <td>Title is too new for a stable aggregate; typically hired as <em>Applied AI / ML / Backend AI Engineer</em>.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Mine 30–50 live job ads on Wellfound/LinkedIn.</td>
+            </tr>
+            <tr>
+              <td><strong>Computer Vision &amp; NLP</strong></td>
+              <td class="num">No unified index</td>
+              <td>Smaller hiring volume than Data Eng/SWE; concentrated in robotics, medical imaging, search, speech &amp; R&amp;D labs.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Often asks M.Tech/MS or published projects.</td>
+            </tr>
+            <tr>
+              <td><strong>MLOps Engineer</strong></td>
+              <td class="num">No unified index</td>
+              <td>Often benchmarked against Senior DevOps/Cloud (~₹10–14L+ base sample) plus ML pipeline skills.</td>
+              <td><span class="badge badge-t4">Gap Noted</span> Rare for pure freshers; common pivot from DevOps/ML.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Abroad &amp; public-sector AI routes</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>Abroad hubs &amp; visa baselines</h4>
+          <p><strong>US:</strong> BLS Computer &amp; Information Research Scientists median <strong>$140,300/yr</strong>; <strong>22%</strong> growth (2025–35) <a class="cite" href="#ref-E1" data-tip="BLS OOH Computer and Information Research Scientists">[E1]</a>. Check USCIS H-1B/O-1 rules.</p>
+          <p><strong>EU / UK / SG / CA:</strong> Germany EU Blue Card <a class="cite" href="#ref-E10" data-tip="Make it in Germany official EU Blue Card portal">[E10]</a>, UK Skilled Worker <a class="cite" href="#ref-E11" data-tip="UK National Careers Service / GOV.UK">[E11]</a>, Singapore MOM EP COMPASS <a class="cite" href="#ref-E12" data-tip="Singapore MOM Employment Pass COMPASS">[E12]</a>, Canada Job Bank &amp; Australia SkillSelect <a class="cite" href="#ref-E13" data-tip="Job Bank Canada & Jobs and Skills Australia">[E13]</a>.</p>
+        </div>
+        <div class="card-white">
+          <h4>India public-sector &amp; research AI routes</h4>
+          <p><strong>DRDO (CAIR) &amp; ISRO:</strong> Defence AI, robotics, satellite-imagery computer vision, and remote sensing.</p>
+          <p><strong>C-DAC, NIC &amp; Bhashini / AI4Bharat:</strong> National supercomputing, Indic NLP/speech translation, and DPI AI systems.</p>
+          <p><strong>Academic Research:</strong> IISc, IITs, IIIT-H (CVIT/LTIRC) via <strong>GATE DA</strong> / <strong>GATE CS</strong> <a class="cite" href="#ref-E4" data-tip="GATE DA official syllabus & brochure">[E4]</a>.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">2.1 The role landscape (Entry → Mid → Senior across all 8 disciplines)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Discipline</th><th>Entry Level (0–2 yrs)</th><th>Mid Level (2–6 yrs)</th><th>Senior / Principal (6+ yrs)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>3.1 AI</strong></td><td>Jr. ML Engineer / Applied AI Eng.</td><td>ML Engineer / Research Engineer</td><td>Staff ML Eng. / Research Scientist</td></tr>
+            <tr><td><strong>3.2 Data Science</strong></td><td>Data Analyst / Jr. Data Scientist</td><td>Data Scientist / Decision Scientist</td><td>Lead/Staff Data Scientist / Head of Analytics</td></tr>
+            <tr><td><strong>3.3 Math &amp; Computing</strong></td><td>Quant Analyst / SDE / Risk Analyst</td><td>Quant Researcher / Applied Scientist</td><td>Portfolio Strategist / Principal Scientist</td></tr>
+            <tr><td><strong>3.4 GenAI &amp; LLMs</strong></td><td>Applied AI / LLM App Developer</td><td>GenAI / Evaluation Engineer</td><td>Staff LLM Eng. / Post-Training Specialist</td></tr>
+            <tr><td><strong>3.5 Computer Vision</strong></td><td>Jr. CV / Image Processing Engineer</td><td>CV / Perception Engineer</td><td>Staff Perception Architect / Robotics Lead</td></tr>
+            <tr><td><strong>3.6 MLOps</strong></td><td>Cloud/DevOps/Data Eng. pivoting in</td><td>MLOps / ML Platform Engineer</td><td>Staff ML Infra Eng. / AI Platform Lead</td></tr>
+            <tr><td><strong>3.7 Big Data Eng.</strong></td><td>Jr. Data / Analytics Engineer</td><td>Data Engineer (Batch/Streaming)</td><td>Staff Data Eng. / Data Platform Architect</td></tr>
+            <tr><td><strong>3.8 NLP</strong></td><td>Jr. NLP / Search Engineer</td><td>NLP / Speech / IR Engineer</td><td>Staff Search/NLP Scientist</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">2.2 Six Playbook questions for every role &amp; 2.7 Two-hour job-ad mining</h3>
+      <div class="grid-2">
+        <div class="card">
+          <h4>Six questions to fill per role</h4>
+          <ol style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li><strong>Who hires?</strong> Product, GCC, consulting, research lab, or PSU?</li>
+            <li><strong>Where?</strong> Exact Indian cities and abroad countries.</li>
+            <li><strong>How do they hire?</strong> Campus drive, off-campus, exam, or referral?</li>
+            <li><strong>What does it pay?</strong> Entry/mid/senior <em>range</em> with currency &amp; year.</li>
+            <li><strong>Demand trend?</strong> Rising/stable/cyclical per job-ad counts &amp; BLS.</li>
+            <li><strong>Top 10 skills?</strong> Counted directly from 30–50 live postings.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h4>2.7 Two-hour job-ad mining method</h4>
+          <ol style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li>Open Naukri, LinkedIn Jobs &amp; Wellfound <a class="cite" href="#ref-E18" data-tip="Job-ad mining portals">[E18]</a> and pull <strong>30–50 live ads</strong> for one exact title.</li>
+            <li>Record: <code>title | employer | city | exp | skills | tools | pay</code>.</li>
+            <li>Tally every skill frequency — the <strong>top 10</strong> become your syllabus priority.</li>
+            <li>Log median entry experience asked. Re-run every quarter.</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3 class="sub-title">2.8 Technical hiring loops by discipline (typical private-sector stages)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Discipline</th><th>Round 1 (Screen)</th><th>Round 2 (Core Tech)</th><th>Round 3 (Depth / System)</th><th>Round 4 (Domain / Bar)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>3.1 AI &amp; 3.4 GenAI</strong></td><td>Python + ML basics</td><td>DSA/coding + probability</td><td>ML/RAG/Eval system design</td><td>Error analysis, safety, cost</td></tr>
+            <tr><td><strong>3.2 Data Science</strong></td><td>SQL + Pandas/Stats</td><td>A/B test &amp; product case</td><td>Take-home or live modelling</td><td>Stakeholder communication</td></tr>
+            <tr><td><strong>3.3 Math &amp; Computing</strong></td><td>Math/prob puzzle screen</td><td>Algorithms + C++/Python</td><td>Stochastics / optimization</td><td>Research/trading intuition</td></tr>
+            <tr><td><strong>3.5 Computer Vision</strong></td><td>Python/C++ + CV theory</td><td>Geometry, detection, CNN/ViT</td><td>Dataset &amp; edge-latency design</td><td>Real-world lighting/failure debug</td></tr>
+            <tr><td><strong>3.6 MLOps</strong></td><td>Linux, Docker, Python</td><td>K8s/Terraform/CI-CD lab</td><td>Serving, drift &amp; GPU scaling</td><td>Incident post-mortem &amp; SRE calm</td></tr>
+            <tr><td><strong>3.7 Big Data Eng.</strong></td><td>Advanced SQL + Python</td><td>PySpark/ETL &amp; schema design</td><td>Batch vs streaming architecture</td><td>Data quality, SLAs &amp; cloud cost</td></tr>
+            <tr><td><strong>3.8 NLP</strong></td><td>Python + IR/NLP basics</td><td>Tokenisation, embeddings, BM25</td><td>Ranking/translation/ASR design</td><td>Human eval &amp; low-resource trade-offs</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 03 ==================== -->
+  <div class="part-banner" id="part-03" style="background: var(--part-3);">
+    <div class="part-banner-inner">
+      <div class="part-num">03</div>
+      <div>
+        <h2>What people actually do</h2>
+        <p>All eight Sub-Category 01 disciplines (3.1–3.8) — each with the Playbook’s 6 screens and 4 work lenses.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+
+      <!-- 3.1 Artificial Intelligence -->
+      <article class="disc-article" id="disc-ai">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.1 · SUB-CATEGORY 01</div>
+            <h3>Artificial Intelligence</h3>
+            <div class="disc-sub">Core discipline covering machine learning, deep learning, search, planning, reasoning, and decision-making systems.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-core">Core Discipline</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Classical ML, deep learning, reinforcement learning (RL), search &amp; planning, probabilistic reasoning, recommendation systems, AI safety &amp; alignment.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Jr. ML Engineer / Applied AI Dev → Mid: ML Engineer / Research Engineer → Senior: Staff ML Engineer, Research Scientist, Principal AI Architect.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Strongest core demand among AI research tracks. India ML Engineer avg base ~<strong>₹11.78L/yr</strong> (Bengaluru ~₹11.28L; Mumbai ~₹13.77L) <a class="cite" href="#ref-E2" data-tip="Indeed India ML Engineer salary benchmark, Dec 2026">[E2]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Big Tech R&amp;D, GCCs, fintech (fraud/risk), e-commerce (ranking), healthcare AI, and IndiaAI-backed labs in Bengaluru, Hyderabad, Mumbai, NCR, and abroad.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>GATE DA <a class="cite" href="#ref-E4" data-tip="GATE DA official 7-section syllabus">[E4]</a> for M.Tech/PhD at IISc/IITs; DRDO CAIR, ISRO, C-DAC, and IndiaAI Mission fellowships.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Linear algebra, probability, calculus, Python/PyTorch, GATE DA syllabus, fast.ai, Andrew Ng / Stanford CS229, NPTEL Deep Learning <a class="cite" href="#ref-E14" data-tip="Open AI/ML courses: fast.ai, CS229, NPTEL, DeepLearning.AI">[E14]</a>.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Framing prediction problems, curating clean labels, training &amp; ablating models, running offline/online A/B tests, debugging bias or error slices.</div>
+            <div class="lens-item"><strong>Tools</strong>Python, PyTorch, JAX, scikit-learn, NumPy/Pandas, Weights &amp; Biases, SQL, Git, Linux GPUs.</div>
+            <div class="lens-item"><strong>Skills</strong>Probability &amp; linear algebra intuition, experimental rigor, software engineering, metric design, explaining trade-offs.</div>
+            <div class="lens-item"><strong>Context</strong>Urban office, GCC, or remote; mixes coding, math reading, and experiment waits. Research scientist roles often ask MS/PhD.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.2 Data Science -->
+      <article class="disc-article" id="disc-ds">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.2 · SUB-CATEGORY 01</div>
+            <h3>Data Science</h3>
+            <div class="disc-sub">Extracting predictive insight, causal answers, and measurable business decisions from structured and unstructured data.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-core">Core Discipline</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Statistical inference &amp; experimentation (A/B testing), predictive modelling, forecasting, causal inference, product/business analytics, decision science.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Data Analyst / Jr. Data Scientist → Mid: Data Scientist / Decision Scientist → Senior: Lead/Staff Data Scientist, Head of Analytics.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>India base avg ~<strong>₹12.69L/yr</strong> (Bengaluru ~₹12.63L; Mumbai ~₹13.75L; entry ~₹5.5–8L) <a class="cite" href="#ref-E22" data-tip="Indeed India Data Scientist salaries, Dec 2026">[E22]</a>. US BLS median <strong>$120,230/yr</strong>, <strong>35% growth</strong> (2025–35) <a class="cite" href="#ref-E21" data-tip="BLS OOH Data Scientists, accessed 16 Dec 2026">[E21]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>E-commerce, fintech, banking/insurance, healthcare, telecom, consulting, SaaS, and GCCs across Bengaluru, Mumbai, Hyderabad, NCR, and remote.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p><strong>ISS</strong> (Indian Statistical Service via UPSC), <strong>MoSPI / NSO</strong> statistical officers, RBI research/analytics tracks, and <strong>GATE DA</strong> <a class="cite" href="#ref-E4" data-tip="GATE DA official 7-section syllabus">[E4]</a> for M.Tech/MS.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>SQL, Python (Pandas/NumPy/scikit-learn), probability &amp; hypothesis testing, experimental design, GATE DA syllabus, StatQuest, Kaggle, NPTEL Data Science.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Cleaning messy data, writing analytical SQL, designing A/B tests, building churn/forecast models, presenting clear recommendations to stakeholders.</div>
+            <div class="lens-item"><strong>Tools</strong>SQL, Python, R, Pandas, scikit-learn, XGBoost, Jupyter, Tableau/Power BI, Git, cloud warehouses (BigQuery/Snowflake).</div>
+            <div class="lens-item"><strong>Skills</strong>Statistics &amp; causal thinking, SQL mastery, business acumen, data storytelling, spotting leakage or biased samples.</div>
+            <div class="lens-item"><strong>Context</strong>Urban office, hybrid, or remote; predictable weekday hours with executive-review sprints. High cross-functional collaboration.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.3 Mathematics and Computing -->
+      <article class="disc-article" id="disc-mnc">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.3 · SUB-CATEGORY 01</div>
+            <h3>Mathematics and Computing</h3>
+            <div class="disc-sub">Rigorous bridge between pure/applied mathematics, probability, optimization, theoretical computer science, and quantitative engineering.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-core">Core Discipline</span>
+            <span class="badge">Urban Office / Research</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Numerical analysis, stochastic processes, mathematical optimization, quantitative finance, cryptography &amp; coding theory, algorithms, statistical learning theory.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Quant Analyst / SDE / Research Analyst → Mid: Quant Researcher / Risk Modeller / Applied Scientist → Senior: Portfolio Strategist, Principal Scientist.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Strong demand at trading/quant firms, banks, AI research labs, and product tech. <em>No single salary title</em> — track exact role (Quant, SDE, or Data Scientist).</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Algorithmic trading/HFT desks, investment banks, risk/actuarial teams, AI labs, and R&amp;D centres (Mumbai, Bengaluru, Gurugram, Hyderabad, global hubs).</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p><strong>ISI</strong> (Indian Statistical Institute), <strong>DRDO</strong> scientific labs, <strong>ISRO</strong> orbit/trajectory modelling, RBI Grade B (DSIM), and GATE MA / CS / DA.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>B.Tech/Int. M.Sc. Mathematics &amp; Computing (PCM in Class 12), MIT OCW 18.06/18.05, proof-based discrete math, C++/Python, stochastic calculus basics.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Deriving &amp; proving mathematical models, running Monte Carlo/convex-optimization simulations, backtesting pricing/risk strategies, implementing fast C++/Python code.</div>
+            <div class="lens-item"><strong>Tools</strong>Python, C++, MATLAB/Julia, R, SciPy/CVXPY, SQL, Git, LaTeX, Linux HPC clusters.</div>
+            <div class="lens-item"><strong>Skills</strong>Real &amp; linear analysis, probability theory, algorithmic complexity, mathematical writing, numerical stability awareness.</div>
+            <div class="lens-item"><strong>Context</strong><strong>Urban Office or Research Lab</strong> — high intellectual intensity; finance/quant desks run tighter market-hour deadlines, academic labs run publication cycles.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.4 Generative AI & LLMs -->
+      <article class="disc-article" id="disc-genai">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.4 · SUB-CATEGORY 01</div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <div class="disc-sub">Building, grounding, evaluating, fine-tuning, and securing large language, multimodal, and agentic AI applications.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>RAG (retrieval-augmented generation), LLM evaluation &amp; guardrails, fine-tuning (LoRA/SFT/RLHF), tool-using agents, multimodal &amp; diffusion systems, inference optimisation.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Applied AI / LLM App Engineer → Mid: GenAI Engineer / Eval Engineer → Senior: Staff LLM Engineer, Post-Training Specialist, AI Product Architect.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Fastest-moving hiring niche, though job titles are unstandardised. Employers increasingly filter for <em>evaluation rigor, latency &amp; cost control</em> over demo prompts.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>AI startups, B2B SaaS product teams, foundation-model labs, enterprise AI practices, and global remote engineering teams.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>No standalone GenAI exam/cadre. Closely linked: <strong>IndiaAI Mission</strong> foundation-model &amp; dataset grants and <strong>Bhashini</strong> Indic LLM initiatives <a class="cite" href="#ref-E6" data-tip="MeitY IndiaAI Mission">[E6]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Andrej Karpathy’s zero-to-hero series, Hugging Face LLM Course <a class="cite" href="#ref-E15" data-tip="Hugging Face open LLM/NLP documentation & courses">[E15]</a>, Transformer paper, RAG + eval harnesses, vLLM / quantisation docs.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Designing retrieval/chunking pipelines, building golden eval datasets, reducing hallucinations &amp; token cost, defending against prompt injection, shipping APIs.</div>
+            <div class="lens-item"><strong>Tools</strong>Python/TypeScript, PyTorch, Hugging Face, vector DBs (pgvector/Qdrant), vLLM, eval suites, structured JSON schemas, OpenTelemetry.</div>
+            <div class="lens-item"><strong>Skills</strong>Systematic error analysis, API/backend engineering, security awareness, information retrieval, clear product scoping.</div>
+            <div class="lens-item"><strong>Context</strong>Fast-paced product/startup or remote teams; tools shift every 3–6 months, rewarding strong CS/ML fundamentals over framework hype.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.5 Computer Vision -->
+      <article class="disc-article" id="disc-cv">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.5 · SUB-CATEGORY 01</div>
+            <h3>Computer Vision</h3>
+            <div class="disc-sub">Enabling machines to interpret images, video, depth, and 3D scenes across healthcare, robotics, manufacturing, and mapping.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Lab</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Object detection &amp; segmentation, OCR &amp; document AI, medical imaging, autonomous driving / SLAM &amp; 3D vision, industrial defect inspection, edge/embedded CV.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Jr. CV Engineer / Image Processing Eng. → Mid: CV Engineer / Perception Eng. → Senior: Staff Perception Architect, Robotics Vision Lead.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Smaller but stickier niche than general SWE. High value in manufacturing QC, agritech, medtech, defence, autonomous vehicles, and retail analytics.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Hardware/robotics labs, semiconductor/automotive R&amp;D (Bengaluru, Pune, Chennai, Hyderabad), medtech, satellite/GIS startups, and university labs.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p><strong>ISRO</strong> (satellite imagery / remote sensing), <strong>DRDO</strong> (target detection &amp; UAV perception), and IISc/IIIT-H research labs.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Stanford CS231n, OpenCV docs, PyTorch Vision / Ultralytics, linear algebra &amp; geometry, C++ &amp; ONNX/TensorRT for edge deployment.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Labelling/cleaning image &amp; video sets, calibrating cameras, training detectors/segmenters, optimising FPS on edge GPUs/NPUs, field-testing lighting failures.</div>
+            <div class="lens-item"><strong>Tools</strong>Python, C++, PyTorch, OpenCV, ONNX Runtime, TensorRT, CUDA, ROS 2, CVAT/Label Studio, Docker.</div>
+            <div class="lens-item"><strong>Skills</strong>Linear algebra &amp; 3D geometry, signal/image processing, data augmentation, edge-latency profiling, C++/Python fluency.</div>
+            <div class="lens-item"><strong>Context</strong><strong>Urban Office or Lab</strong> — unique in this sub-category for hands-on cameras, lighting rigs, drones, or factory floor trials alongside GPU work.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.6 MLOps -->
+      <article class="disc-article" id="disc-mlops">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.6 · SUB-CATEGORY 01</div>
+            <h3>MLOps</h3>
+            <div class="disc-sub">Bridging ML science and production reliability: model versioning, GPU serving, automated retraining, evaluation, and drift monitoring.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>ML platform engineering, feature stores, distributed training orchestration, LLM/model serving (LLMOps), evaluation CI/CD, data/model drift monitoring, GPU FinOps.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: DevOps/Data Eng. pivoting into MLOps → Mid: MLOps / ML Platform Engineer → Senior: Staff ML Infra Engineer, Head of AI Platform.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Rising demand as companies move AI pilots to production. Few pure fresher seats exist — strong bridge role for Cloud/DevOps engineers learning ML lifecycles.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Product firms running live recommenders/fraud/LLMs, AI infra startups, banks/fintech, e-commerce, and GCCs in Bengaluru, Hyderabad, Pune, NCR.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>No standalone MLOps cadre. Closely related: C-DAC national GPU cluster engineering and NIC production AI platform teams.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Docker + Kubernetes + Terraform first, then MLflow/Weights &amp; Biases, Airflow/Kubeflow, Triton/vLLM serving, Prometheus/Grafana <a class="cite" href="#ref-E14" data-tip="Open MLOps & ML infrastructure learning resources">[E14]</a>.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Automating train-eval-deploy pipelines, tracking model/data lineage, tuning GPU autoscaling, alerting on accuracy/drift drops, managing rollback safety.</div>
+            <div class="lens-item"><strong>Tools</strong>Kubernetes, Docker, Terraform, MLflow, DVC, Airflow, Ray, Triton/vLLM, Prometheus/Grafana, AWS/GCP/Azure, Python.</div>
+            <div class="lens-item"><strong>Skills</strong>Cloud/DevOps fluency, ML failure modes (leakage/skew/drift), distributed systems, reproducibility, latency/cost optimization.</div>
+            <div class="lens-item"><strong>Context</strong>Hybrid/remote; shared <strong>on-call rotations</strong> when live models degrade or GPU inference spikes fail.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.7 Big Data Engineering -->
+      <article class="disc-article" id="disc-bigdata">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.7 · SUB-CATEGORY 01</div>
+            <h3>Big Data Engineering</h3>
+            <div class="disc-sub">Designing scalable batch and real-time streaming pipelines, data warehouses, lakehouses, and governance layers that power analytics and AI.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Batch ETL/ELT pipelines, real-time streaming (Kafka/Flink), lakehouse architectures (Delta/Iceberg), data warehousing, data quality &amp; lineage, governance.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Jr. Data Engineer / Analytics Engineer → Mid: Data Engineer → Senior: Staff Data Engineer, Data Platform Architect, Head of Data.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p><strong>Highest entry volume</strong> among the 6 covered tracks. Indeed India base avg: Bengaluru ~<strong>₹10.71L/yr</strong>; Hyderabad ~<strong>₹9.37L/yr</strong> <a class="cite" href="#ref-E3" data-tip="Indeed India Data Engineer salary benchmarks, Dec 2026">[E3]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Banks, fintech, e-commerce, telecom, retail, SaaS, GCCs, and cloud consultancies across Bengaluru, Hyderabad, Pune, Mumbai, Chennai, and NCR.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p>NIC national data platforms, MoSPI/PLFS statistical pipelines, GSTN/UPI-scale DPI data systems, and PSU enterprise data warehouses.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Deep SQL + Python first, then Linux, Apache Spark/PySpark, Kafka, dbt, Airflow, cloud warehouses (BigQuery/Snowflake/Databricks), DataTalksClub DE Zoomcamp.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Writing idempotent ETL jobs, modelling star/lakehouse schemas, fixing broken upstream schemas, tuning Spark memory/shuffle cost, enforcing SLAs.</div>
+            <div class="lens-item"><strong>Tools</strong>SQL, Python/Scala, PySpark, Apache Kafka, Airflow, dbt, Iceberg/Delta Lake, Snowflake/BigQuery/Databricks, Docker, Terraform.</div>
+            <div class="lens-item"><strong>Skills</strong>Relational &amp; dimensional modelling, distributed computing fundamentals, SQL performance tuning, data quality testing, DPDP compliance awareness.</div>
+            <div class="lens-item"><strong>Context</strong>Urban office/hybrid or remote; moderate on-call for nightly pipeline SLAs and dashboard/ML feature freshness.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.8 Natural Language Processing -->
+      <article class="disc-article" id="disc-nlp">
+        <div class="disc-head">
+          <div>
+            <div class="disc-num">DISCIPLINE 3.8 · SUB-CATEGORY 01</div>
+            <h3>Natural Language Processing</h3>
+            <div class="disc-sub">Teaching software to parse, search, translate, summarise, and converse in human language — including India’s 22 scheduled languages.</div>
+          </div>
+          <div class="disc-badges">
+            <span class="badge badge-niche">Niche / Hidden-Fit</span>
+            <span class="badge">Urban Office / Remote</span>
+          </div>
+        </div>
+        <div class="disc-body">
+          <div class="screens-grid">
+            <div class="screen-box"><div class="screen-label">1. Sub-fields</div><p>Information retrieval &amp; semantic search, machine translation, Indic/multilingual NLP, speech-to-text (ASR) &amp; TTS, entity extraction, document understanding.</p></div>
+            <div class="screen-box"><div class="screen-label">2. Career paths</div><p>Entry: Jr. NLP / Search Engineer → Mid: NLP Engineer / Applied Scientist → Senior: Staff Search/NLP Scientist, Speech &amp; Language Lead.</p></div>
+            <div class="screen-box"><div class="screen-label">3. Market today</div><p>Strongly merged with GenAI/LLM roles in product hiring, yet distinct depth in <em>low-resource Indian languages, speech, and classical search (BM25 + dense)</em> stays scarce.</p></div>
+            <div class="screen-box"><div class="screen-label">4. Where to work</div><p>Search/e-commerce, voice-AI startups, edtech, legal/fintech document AI, AI4Bharat-style labs, and global research centres.</p></div>
+            <div class="screen-box"><div class="screen-label">5. Government route</div><p><strong>Bhashini</strong> (National Language Translation Mission), C-DAC GIST/language tech groups, and IIIT-H / IIT Madras AI4Bharat research programmes <a class="cite" href="#ref-E16" data-tip="AI4Bharat & Bhashini Indic NLP open ecosystems">[E16]</a>.</p></div>
+            <div class="screen-box"><div class="screen-label">6. Learn it</div><p>Stanford CS224N, Jurafsky &amp; Martin (free online textbook), Hugging Face NLP Course <a class="cite" href="#ref-E15" data-tip="Hugging Face NLP Course & documentation">[E15]</a>, Elasticsearch/hybrid retrieval, Indic NLP toolkits.</p></div>
+          </div>
+          <div class="lens-grid">
+            <div class="lens-item"><strong>Tasks</strong>Tokenisation &amp; corpus cleaning, building hybrid search rankers, fine-tuning translation/NER/ASR models, evaluating BLEU/ROUGE/human rubrics.</div>
+            <div class="lens-item"><strong>Tools</strong>Python, PyTorch, Hugging Face Transformers, spaCy, Whisper/ASR kits, Elasticsearch/OpenSearch, vector indexes, SQL.</div>
+            <div class="lens-item"><strong>Skills</strong>Linguistics intuition, probability/embeddings, IR metrics (nDCG/MRR), low-resource data curation, multilingual error analysis.</div>
+            <div class="lens-item"><strong>Context</strong>Urban office/research lab or remote; blends software engineering, corpus curation, and qualitative reading of model outputs.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3.7 Interviews -->
+      <h3 class="sub-title">3.7 Interviewing working professionals (Playbook 8-question script)</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>20–25 minute script (record with written consent)</h4>
+          <ol style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li>Walk me through a typical day and a typical week.</li>
+            <li>What was your path: degree, exams, first job, and detours?</li>
+            <li>Which skills do you use daily, and which did college not teach?</li>
+            <li>What is the hardest part people do not see from outside?</li>
+            <li>What are the hours, on-call, GPU/lab, or relocation demands?</li>
+            <li>What does pay and growth look like at 1, 5, and 10 years?</li>
+            <li>Who should avoid this career, and who will love it?</li>
+            <li>If someone couldn’t enter via the usual route, what else works?</li>
+          </ol>
+        </div>
+        <div class="card-white">
+          <h4>Recommended open channels (Tier 4 · colour &amp; intuition)</h4>
+          <div class="table-wrap" style="margin:0; border:none;">
+            <table>
+              <thead><tr><th>Channel / Source</th><th>Best used for</th></tr></thead>
+              <tbody>
+                <tr><td><strong>3Blue1Brown / StatQuest</strong></td><td>Math, linear algebra, transformers &amp; ML intuition.</td></tr>
+                <tr><td><strong>Andrej Karpathy</strong></td><td>Building neural nets &amp; LLMs from scratch.</td></tr>
+                <tr><td><strong>NPTEL (official)</strong></td><td>IIT/IISc AI, ML, Deep Learning &amp; DBMS lectures.</td></tr>
+                <tr><td><strong>Stanford Online</strong></td><td>CS229 (ML), CS231n (CV), CS224N (NLP).</td></tr>
+                <tr><td><strong>DataTalksClub</strong></td><td>Free Data Engineering &amp; MLOps zoomcamps.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.8 Matrix -->
+      <h3 class="sub-title">3.10 Matching all eight disciplines to your strengths</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Discipline</th><th>Strongest Daily Affinity</th><th>Math / Theory Depth</th><th>Fresher Entry Ease</th><th>Hardware / Lab Tie</th></tr></thead>
+          <tbody>
+            <tr><td><strong>3.1 Artificial Intelligence</strong></td><td>Algorithms, experiments, math-driven models</td><td>High</td><td>Medium (high bar)</td><td>Low (cloud GPUs)</td></tr>
+            <tr><td><strong>3.2 Data Science</strong></td><td>Statistics, A/B tests, business decisions</td><td>Medium–High</td><td>High (analyst→DS path)</td><td>Low (office/remote)</td></tr>
+            <tr><td><strong>3.3 Mathematics &amp; Computing</strong></td><td>Proofs, optimization, quant finance, CS theory</td><td><strong>Very High</strong></td><td>Medium (high bar)</td><td>Low (HPC/research)</td></tr>
+            <tr><td><strong>3.4 GenAI &amp; LLMs</strong></td><td>Rapid prototyping, evals, retrieval, APIs</td><td>Medium</td><td>Medium (portfolio helps)</td><td>Low (APIs/GPUs)</td></tr>
+            <tr><td><strong>3.5 Computer Vision</strong></td><td>Geometry, images/video, robotics, edge</td><td>High</td><td>Low–Medium</td><td><strong>High (cameras/labs)</strong></td></tr>
+            <tr><td><strong>3.6 MLOps</strong></td><td>Cloud, Kubernetes, automation, reliability</td><td>Low–Medium</td><td>Low (pivot from SWE/Ops)</td><td>Low (cloud/GPU infra)</td></tr>
+            <tr><td><strong>3.7 Big Data Engineering</strong></td><td>SQL, pipelines, distributed systems, scale</td><td>Low–Medium</td><td><strong>High (broadest funnel)</strong></td><td>Low (cloud clusters)</td></tr>
+            <tr><td><strong>3.8 NLP</strong></td><td>Language, search, translation, speech</td><td>Medium–High</td><td>Low–Medium</td><td>Low (cloud GPUs)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- 3.11 Work-time allocation -->
+      <h3 class="sub-title">3.11 Typical weekly work-time allocation (indicative practitioner split)</h3>
+      <div class="card-white">
+        <div class="alloc-row"><div class="alloc-label">3.1 Artificial Intelligence</div><div class="alloc-bar"><div class="alloc-seg" style="width:30%; background:#9a3412">30% Data/Prep</div><div class="alloc-seg" style="width:35%; background:#5b21b6">35% Model/Exp</div><div class="alloc-seg" style="width:20%; background:#0f766e">20% Eval/Eng</div><div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.2 Data Science</div><div class="alloc-bar"><div class="alloc-seg" style="width:34%; background:#9a3412">34% SQL/Clean</div><div class="alloc-seg" style="width:26%; background:#5b21b6">26% Model/Test</div><div class="alloc-seg" style="width:20%; background:#0f766e">20% QA/Check</div><div class="alloc-seg" style="width:20%; background:#52525b">20% Stakeholders</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.3 Math &amp; Computing</div><div class="alloc-bar"><div class="alloc-seg" style="width:25%; background:#9a3412">25% Code/Sim</div><div class="alloc-seg" style="width:43%; background:#5b21b6">43% Proofs/Model</div><div class="alloc-seg" style="width:18%; background:#0f766e">18% Validate</div><div class="alloc-seg" style="width:14%; background:#52525b">14% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.4 GenAI &amp; LLMs</div><div class="alloc-bar"><div class="alloc-seg" style="width:28%; background:#9a3412">28% App/RAG</div><div class="alloc-seg" style="width:27%; background:#5b21b6">27% Prompt/FT</div><div class="alloc-seg" style="width:30%; background:#0f766e">30% Evals/Sec</div><div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.5 Computer Vision</div><div class="alloc-bar"><div class="alloc-seg" style="width:32%; background:#9a3412">32% Data/Lab</div><div class="alloc-seg" style="width:30%; background:#5b21b6">30% Model</div><div class="alloc-seg" style="width:25%; background:#0f766e">25% Edge/Opt</div><div class="alloc-seg" style="width:13%; background:#52525b">13% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.6 MLOps</div><div class="alloc-bar"><div class="alloc-seg" style="width:35%; background:#9a3412">35% Pipelines</div><div class="alloc-seg" style="width:15%; background:#5b21b6">15% Arch</div><div class="alloc-seg" style="width:38%; background:#0f766e">38% Serve/Ops</div><div class="alloc-seg" style="width:12%; background:#52525b">12% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.7 Big Data Eng.</div><div class="alloc-bar"><div class="alloc-seg" style="width:45%; background:#9a3412">45% ETL/SQL</div><div class="alloc-seg" style="width:18%; background:#5b21b6">18% Schema</div><div class="alloc-seg" style="width:22%; background:#0f766e">22% DQ/Ops</div><div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div></div></div>
+        <div class="alloc-row"><div class="alloc-label">3.8 NLP</div><div class="alloc-bar"><div class="alloc-seg" style="width:32%; background:#9a3412">32% Corpus</div><div class="alloc-seg" style="width:30%; background:#5b21b6">30% Model/IR</div><div class="alloc-seg" style="width:23%; background:#0f766e">23% Eval/Err</div><div class="alloc-seg" style="width:15%; background:#52525b">15% Mtgs</div></div></div>
+        <div class="legend">
+          <span><i style="background:#9a3412"></i>Data / ETL / App / Lab Build</span>
+          <span><i style="background:#5b21b6"></i>Modelling / Fine-Tuning / Architecture</span>
+          <span><i style="background:#0f766e"></i>Evaluation / Reliability / Serving / Ops</span>
+          <span><i style="background:#52525b"></i>Meetings / Reviews / Papers</span>
+        </div>
+      </div>
+
+      <h3 class="sub-title">3.12 Six questions students ask most</h3>
+      <div class="grid-3">
+        <div class="card"><h4>AI vs Data Science vs M&amp;C?</h4><p><strong>Data Science</strong> focuses on decisions, statistics, and A/B tests. <strong>AI</strong> builds learning/perception systems. <strong>M&amp;C</strong> goes deepest into proofs, optimization, and quantitative modelling.</p></div>
+        <div class="card"><h4>Is Big Data easier to enter first?</h4><p>Yes — companies need clean SQL/Spark/Kafka pipelines <em>before</em> they can run AI. Many ML/MLOps engineers start as Data Engineers and transition later.</p></div>
+        <div class="card"><h4>Do I need a PhD for AI?</h4><p>No for Applied AI, GenAI, MLOps, Data Science, and Big Data. Only frontier research scientist roles and deep theoretical CV/NLP labs routinely require an MS/PhD.</p></div>
+        <div class="card"><h4>Why is MLOps rare for freshers?</h4><p>Production GPU/K8s outages are expensive, so teams prefer 1–3 years of prior SWE, Cloud, DevOps, or Data Engineering experience.</p></div>
+        <div class="card"><h4>How do I stand out in GenAI?</h4><p>Skip wrapper demos. Show a <strong>golden evaluation dataset</strong>, latency/token-cost benchmarks, failure analysis, and prompt-injection guardrails.</p></div>
+        <div class="card"><h4>Is Computer Vision remote-friendly?</h4><p>Less than other tracks when work touches cameras, drones, robots, or factory floors. Pure document-OCR/medical-imaging roles offer more hybrid options.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 04 ==================== -->
+  <div class="part-banner" id="part-04" style="background: var(--part-4);">
+    <div class="part-banner-inner">
+      <div class="part-num">04</div>
+      <div>
+        <h2>Degrees, courses and certifications</h2>
+        <p>Standardised course cards, GATE DA / CS routes, certification reality checks, and international study portals.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <div class="eyebrow" style="margin-bottom:0.2rem">UG Course Card · Engineering</div>
+          <h4>B.E. / B.Tech — AI, AI &amp; ML, CSE, or Data Engineering</h4>
+          <p><strong>Duration:</strong> 4 yrs full-time · <strong>Class 12:</strong> Physics, Chemistry, Maths (PCM).</p>
+          <p><strong>Entrance:</strong> JEE Main (JoSAA), state CETs, institute tests. <strong>Regulators:</strong> AICTE, UGC.</p>
+          <p><strong>Next steps:</strong> Data Eng / ML / GenAI roles, M.Tech via <strong>GATE DA / CS</strong> <a class="cite" href="#ref-E4" data-tip="GATE DA official syllabus & brochure">[E4]</a>, MS/PhD abroad, startups.</p>
+        </div>
+        <div class="card">
+          <div class="eyebrow" style="margin-bottom:0.2rem">PG Course Card · Research &amp; Specialisation</div>
+          <h4>M.Tech / M.S. (Research) — AI, ML, CV, NLP</h4>
+          <p><strong>Duration:</strong> 2 yrs full-time · <strong>Entrance:</strong> GATE DA / GATE CS, institute interviews (IISc, IITs, IIIT-H).</p>
+          <p><strong>Best fit:</strong> Research Scientist, Computer Vision perception, speech/NLP R&amp;D, and high-trust AI engineering roles.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Certifications &amp; honest caveats</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Discipline</th><th>Recognised Options</th><th>Honest Caveat</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Big Data Engineering</strong></td><td>Databricks Data Engineer Associate · GCP Professional Data Engineer · AWS Data Engineer</td><td>Real SQL + PySpark + Kafka project pipelines outweigh MCQ certificates.</td></tr>
+            <tr><td><strong>MLOps</strong></td><td>CKA (Kubernetes) · AWS ML Specialty · GCP ML Engineer</td><td>Combine cloud certs with a live CI/CD + model-serving + drift repo.</td></tr>
+            <tr><td><strong>AI / GenAI / CV / NLP</strong></td><td>DeepLearning.AI, Hugging Face, NPTEL verified certificates</td><td>Skip high-fee “guaranteed AI job” bootcamps; reproducible evals &amp; GitHub matter far more.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">4.1 Main education routes &amp; 4.3b Flagship Indian institutions</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>Four distinct entry pathways</h4>
+          <ul style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li><strong>Engineering (B.E./B.Tech, 4 yrs):</strong> AI, AI&amp;ML, DS, CSE, or M&amp;C — widest campus placement funnel.</li>
+            <li><strong>Pure Science / Stats (B.Sc./B.Stat/B.Math/BS, 3–4 yrs):</strong> Strongest base for Data Science, quant finance &amp; research.</li>
+            <li><strong>PG Specialisation (M.Tech/M.Stat/M.S., 2 yrs):</strong> Via GATE DA/CS/MA or institute tests for R&amp;D, CV, NLP &amp; AI labs.</li>
+            <li><strong>Open/Online Degree + Portfolio:</strong> Flexible route paired with deployed projects (verify UGC/AICTE recognition).</li>
+          </ul>
+        </div>
+        <div class="card-white">
+          <h4>Flagship Indian programmes (verify current-year PDF)</h4>
+          <ul style="font-size:0.85rem; color:var(--ink-secondary); margin:0;">
+            <li><strong>IITs (Delhi, Bombay, Madras, Kanpur, Kharagpur, Guwahati, Hyderabad):</strong> B.Tech M&amp;C / AI / DS / CSE (via JEE Adv. + JoSAA) &amp; M.Tech via GATE DA/CS.</li>
+            <li><strong>IISc Bengaluru:</strong> B.Tech Math &amp; Computing; M.Tech AI / CDS (research powerhouse).</li>
+            <li><strong>ISI Kolkata / Bengaluru / Delhi:</strong> B.Stat, B.Math, M.Stat, M.Tech CS (premier statistics &amp; quant route).</li>
+            <li><strong>IIIT Hyderabad:</strong> Strong CV (CVIT), NLP/Speech (LTIRC) &amp; AI research centres.</li>
+            <li><strong>IIT Madras BS in Data Science &amp; Applications:</strong> Online multi-exit degree (Foundation → Diploma → BSc → BS).</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">4.5 International study routes &amp; 4.6 Admission verification rule</h3>
+      <div class="callout-neutral">
+        <strong>Abroad masters &amp; PhD checklists:</strong> US (MS CS/DS/AI — EducationUSA, check GRE/TOEFL + OPT rules), UK (1-yr MSc — UCAS/Chevening), Germany (low-tuition English-taught M.Sc. — DAAD), Canada (EduCanada), Australia (Study Australia). <strong>Always</strong> pull tuition, deadlines, and post-study work rules directly from the university’s official admissions page — never third-party aggregators.
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 05 ==================== -->
+  <div class="part-banner" id="part-05" style="background: var(--part-5);">
+    <div class="part-banner-inner">
+      <div class="part-num">05</div>
+      <div>
+        <h2>Self-employment, startups and business</h2>
+        <p>Routes beyond salaried jobs, three concrete portfolio blueprints, Indian registrations, and DPDP / copyright / AI safety law.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="grid-3">
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 1 · GenAI + NLP</div>
+          <h4>Evaluated Multilingual RAG App</h4>
+          <p>Hybrid BM25 + vector search over public PDFs, citations, automated 50-question golden eval suite measuring faithfulness &amp; latency, and cost-per-query tracking.</p>
+        </div>
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 2 · Big Data + MLOps</div>
+          <h4>End-to-End Streaming Lakehouse</h4>
+          <p>Kafka/synthetic event generator → PySpark/dbt transforms → Iceberg/Postgres warehouse → model serving endpoint with Grafana latency &amp; drift alerts.</p>
+        </div>
+        <div class="card-white">
+          <div class="eyebrow">Blueprint 3 · Computer Vision</div>
+          <h4>Edge-Optimised Detector &amp; Benchmark</h4>
+          <p>Train a small detector on an open dataset, export to ONNX/TensorRT, publish FPS/accuracy/failure-slice tables and a short lighting/bias limitation note.</p>
+        </div>
+      </div>
+
+      <div class="callout-green">
+        <strong>India Support &amp; Ecosystem:</strong> IndiaAI Mission (<code>indiaai.gov.in</code>), Startup India (<code>startupindia.gov.in</code>), Udyam/MSME registration, MeitY Startup Hub, plus Tracxn/Inc42/YourStory for researching real Indian AI/data startups and pivots.
+      </div>
+      <div class="callout">
+        <strong>Legal, Data &amp; Safety Reality (Verify with a lawyer/CA):</strong><br/>
+        • <strong>DPDP Act, 2023</strong> <a class="cite" href="#ref-E7" data-tip="DPDP Act 2023 personal data consent & minors rules">[E7]</a>: Never scrape or train on personal/children’s data without lawful basis and verifiable consent.<br/>
+        • <strong>Copyright &amp; Licensing:</strong> Check dataset and open-weight model licences (MIT/Apache 2.0 vs NC/research-only) before commercial use.<br/>
+        • <strong>Export Governance:</strong> If selling to EU/US enterprises, align evaluation logs and risk disclosures with the <strong>EU AI Act</strong> &amp; <strong>NIST AI RMF</strong> <a class="cite" href="#ref-E9" data-tip="EU AI Act & NIST AI RMF governance frameworks">[E9]</a>.
+      </div>
+
+      <h3 class="sub-title">5.1 Three routes, one structure &amp; 5.2 Skills-first portfolio ladder</h3>
+      <div class="grid-2">
+        <div class="card">
+          <h4>Three non-job earning routes</h4>
+          <p><strong>A. Freelance / Consulting:</strong> Scoped SQL/ETL cleanups, BI dashboards, RAG evaluations, MLOps audits, or CV prototyping contracts.</p>
+          <p><strong>B. AI / Data Product Startup:</strong> B2B vertical SaaS solving one painful workflow (compliance docs, manufacturing QA, Indic voice support).</p>
+          <p><strong>C. Boutique Agency / Lab:</strong> Small 2–12 person engineering studio delivering production pipelines or applied AI integrations.</p>
+        </div>
+        <div class="card">
+          <h4>5.2 Three-level skills-first portfolio ladder</h4>
+          <p><strong>Level 1 (Reproduce):</strong> Clean SQL/Python EDA, reproducible notebook, clear README &amp; public dataset attribution.</p>
+          <p><strong>Level 2 (Deploy):</strong> Containerised API/app with automated tests, error slices, and latency/cost tracking.</p>
+          <p><strong>Level 3 (Prove Value):</strong> Live users, benchmark comparison against a simple baseline, written limitations, and monitoring alerts.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">5.3 Startup themes to investigate &amp; 5.6 Honest decision tree</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>High-substance AI &amp; data themes in India</h4>
+          <p>• Indic voice &amp; vernacular workflow automation (health, agri, support, lending).<br/>
+             • Data quality, lineage, FinOps &amp; DPDP-compliance tooling.<br/>
+             • Industrial visual QC &amp; medical/document-AI verification.<br/>
+             • LLM evaluation, red-teaming &amp; domain-specific retrieval.</p>
+        </div>
+        <div class="card-white">
+          <h4>5.6 Quick route decision tree</h4>
+          <p><strong>Need steady income in 0–6 months?</strong> → Target salaried Data Eng / Analyst / Applied SWE roles first.<br/>
+             <strong>Have 6–12 months savings + strong network?</strong> → Freelance consulting around a narrow skill (e.g., Spark/dbt migrations or RAG evals).<br/>
+             <strong>Deep domain pain + willing to handle sales?</strong> → Build an MVP, validate 5 paying users before scaling GPU/cloud spend.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 06 ==================== -->
+  <div class="part-banner" id="part-06" style="background: var(--part-6);">
+    <div class="part-banner-inner">
+      <div class="part-num">06</div>
+      <div>
+        <h2>Syllabus: what to learn, and from where</h2>
+        <p>Five-layer syllabus map and the official GATE DA (Data Science &amp; AI) 7-section syllabus.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <h3 class="sec-title">Official GATE DA (Data Science &amp; Artificial Intelligence) — 7 technical sections</h3>
+      <p class="lead" style="margin-bottom:0.75rem">100 marks total: <strong>General Aptitude (15 marks)</strong> + <strong>Core Technical Sections (85 marks)</strong> <a class="cite" href="#ref-E4" data-tip="Official GATE DA syllabus structure (IIT/IISc)">[E4]</a>. Verify any yearly edits on the organising institute’s brochure PDF.</p>
+      <div class="grid-2">
+        <div class="card-white">
+          <ol style="margin:0; font-size:0.86rem; color:var(--ink-secondary);">
+            <li><strong>Probability &amp; Statistics</strong> (Bayes’ theorem, distributions, CLT, confidence intervals, z/t/chi-square tests)</li>
+            <li><strong>Linear Algebra</strong> (Vector spaces, eigenvalues/vectors, projections, LU &amp; SVD decompositions)</li>
+            <li><strong>Calculus &amp; Optimization</strong> (Limits, differentiability, Taylor series, single-variable maxima/minima)</li>
+            <li><strong>Programming, DSA (Python)</strong> (Stacks, queues, trees, hash tables, sorting, BFS/DFS, shortest paths)</li>
+          </ol>
+        </div>
+        <div class="card-white">
+          <ol start="5" style="margin:0; font-size:0.86rem; color:var(--ink-secondary);">
+            <li><strong>Database Management &amp; Warehousing</strong> (ER/relational model, SQL, normal forms, indexing, star/multi-dim schemas)</li>
+            <li><strong>Machine Learning</strong> (Regression, classification, trees/ensembles, SVM, clustering, PCA, metrics, bias–variance)</li>
+            <li><strong>Artificial Intelligence</strong> (Informed/uninformed/adversarial search, propositional/predicate logic, inference under uncertainty)</li>
+          </ol>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Five-layer learning roadmap (free/open sources)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Layer</th><th>Focus</th><th>Primary Free Sources</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1. Foundation</strong></td><td>Linear algebra, probability, calculus, Python, SQL</td><td>Khan Academy, 3Blue1Brown, CS50P</td></tr>
+            <tr><td><strong>2. Degree Core</strong></td><td>DSA, DBMS, OS, Networks, ML &amp; AI foundations</td><td>NPTEL, AICTE model curriculum, Stanford CS229</td></tr>
+            <tr><td><strong>3. Specialisation</strong></td><td>GenAI/RAG, CV (CS231n), NLP (CS224N), Spark/Kafka, K8s</td><td>Hugging Face, OpenCV, DataTalksClub, CNCF</td></tr>
+            <tr><td><strong>4. Exam Syllabus</strong></td><td>GATE DA (and GATE CS for MLOps/Big Data systems)</td><td>Official organising institute PDF only <a class="cite" href="#ref-E4" data-tip="GATE DA official brochure PDF">[E4]</a></td></tr>
+            <tr><td><strong>5. Projects &amp; Eval</strong></td><td>Benchmarked, reproducible repos with clear error analysis</td><td>GitHub, Kaggle, roadmap.sh/ai-data-scientist</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">6.2 Degree-core map (Years 1–4) &amp; 6.3 Specialisation menu</h3>
+      <div class="grid-2">
+        <div class="card-white">
+          <h4>Typical 4-year common core</h4>
+          <p><strong>Year 1:</strong> Calculus, Linear Algebra, Programming (C/Python), Physics/Circuits, Discrete Math.</p>
+          <p><strong>Year 2:</strong> Data Structures &amp; Algorithms, Probability &amp; Statistics, DBMS/SQL, Computer Organisation, OS.</p>
+          <p><strong>Year 3:</strong> Machine Learning, Computer Networks, Optimization, Software Eng., Theory/Algorithms.</p>
+          <p><strong>Year 4:</strong> Deep Learning / Electives, Capstone deployed project, Industry Internship.</p>
+        </div>
+        <div class="card-white">
+          <h4>6.3 Specialisation menu by discipline</h4>
+          <p><strong>3.1 AI:</strong> RL, Probabilistic Graphical Models, AI Safety.<br/>
+             <strong>3.2 Data Science:</strong> Causal Inference, Time Series, Experimental Design.<br/>
+             <strong>3.3 M&amp;C:</strong> Stochastic Calculus, Convex Optimization, Cryptography.<br/>
+             <strong>3.4 GenAI:</strong> Transformers, LoRA/SFT, RAG Evals, Inference Eng.<br/>
+             <strong>3.5 CV:</strong> 3D Geometry, SLAM, Diffusion, Edge TensorRT.<br/>
+             <strong>3.6 MLOps / 3.7 Big Data / 3.8 NLP:</strong> K8s/Serving · Spark/Kafka/Iceberg · IR/ASR/Indic NLP.</p>
+        </div>
+      </div>
+
+      <h3 class="sub-title">6.5 Three-curriculum comparative audit (Playbook method)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Curriculum</th><th>Shared Common Core (≥2 of 3)</th><th>Distinctive Emphasis / Extras</th></tr></thead>
+          <tbody>
+            <tr><td><strong>IIT / IISc AI, DS &amp; M&amp;C</strong></td><td>Probability, Linear Algebra, Calculus, DSA, DBMS, ML, Optimization</td><td>Proof-heavy theory, research labs, stochastic processes &amp; deep electives.</td></tr>
+            <tr><td><strong>AICTE Model AI&amp;ML / DS</strong> <a class="cite" href="#ref-E5" data-tip="AICTE Model Curriculum">[E5]</a></td><td>DSA, DBMS, OS, Networks, Stats, ML, AI</td><td>Standardised semester baskets with industry-aligned minor/honours options.</td></tr>
+            <tr><td><strong>GATE DA Official Paper</strong> <a class="cite" href="#ref-E4" data-tip="GATE DA official 7-section syllabus">[E4]</a></td><td>Prob/Stats, LA, Calc/Opt, Python DSA, DBMS/Warehousing, ML, AI</td><td>Strictly excludes OS/Networks/Compiler — keep separate from job-skill maps.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PART 07 ==================== -->
+  <div class="part-banner" id="part-07" style="background: var(--part-7);">
+    <div class="part-banner-inner">
+      <div class="part-num">07</div>
+      <div>
+        <h2>Quality, legal and the four-week plan</h2>
+        <p>Operational rules, refresh cadence, and final checklist for all 8 disciplines.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block-section">
+    <div class="container">
+      <div class="card-white">
+        <ul class="checklist">
+          <li><span class="chk">[✓]</span> <span>All 8 Sub-Category 01 disciplines documented across all 6 Playbook screens (including Data Science &amp; Mathematics and Computing).</span></li>
+          <li><span class="chk">[✓]</span> <span>India &amp; US pay figures dated 16 December 2026 with explicit gap notes for emerging titles (GenAI, CV, NLP, MLOps).</span></li>
+          <li><span class="chk">[✓]</span> <span>Course cards include Class 11–12 PCM eligibility, GATE DA 7-section syllabus, and certification caveats.</span></li>
+          <li><span class="chk">[✓]</span> <span>DPDP Act 2023, CERT-In, IndiaAI Mission, NIST AI RMF, EU AI Act, and dataset licensing notes included.</span></li>
+          <li><span class="chk">[ ]</span> <span><em>Next field step:</em> Record 3+ consented working-professional interviews per discipline and complete domain-reviewer sign-off.</span></li>
+        </ul>
+      </div>
+
+      <h3 class="sub-title">7.1 Content rules, 7.2 Effort (~21 hrs) &amp; 7.7 Refresh cadence</h3>
+      <div class="grid-3">
+        <div class="card"><h4>7.1 Legal &amp; quality rules</h4><p>Summarise in your own words; link to official PDFs; written consent for interviews; follow DPDP Act 2023 rules for minors; never use AI as a factual source without a URL &amp; date.</p></div>
+        <div class="card"><h4>7.2 Effort &amp; 7.4 Team roles</h4><p>~<strong>21 hours</strong> per sector (2h scope, 4h jobs, 4h reality, 3h degrees, 3h startups, 3h syllabus, 2h review) excluding interviews. Roles: Researchers, Domain Reviewer, Editor, Data Entry Owner.</p></div>
+        <div class="card"><h4>7.7 Refresh cadence</h4><p><strong>Weekly (in season):</strong> Exam dates · <strong>3–6 mos:</strong> Pay &amp; skills · <strong>Quarterly:</strong> Startup/company lists · <strong>Yearly:</strong> Syllabus, visas, fees · <strong>2–3 yrs:</strong> Interviews.</p></div>
+      </div>
+
+      <h3 class="sub-title">7.3 Four-week rollout plan &amp; 7.5 Source-log schema</h3>
+      <div class="callout-neutral">
+        <strong>Week 1:</strong> Set up spreadsheet &amp; pilot 1 discipline end to end. &nbsp;|&nbsp;
+        <strong>Week 2:</strong> Draft 3 disciplines in parallel &amp; book interviews. &nbsp;|&nbsp;
+        <strong>Week 3:</strong> Record consented interviews &amp; complete reviewer checks. &nbsp;|&nbsp;
+        <strong>Week 4:</strong> Finalise all 8 disciplines, verify links, set next review dates.<br/>
+        <strong>Required source-log columns:</strong> <code>sector | sub_field | field_name | value | source_url | source_tier | date_accessed | verified_by | next_review | subjects_required | notes</code>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPENDIX A -->
+  <section class="block-section" id="appendix-a" style="background: var(--bg-surface-warm);">
+    <div class="container">
+      <div class="eyebrow">Appendix A · Traceability</div>
+      <h2 class="sec-title">References &amp; source log [E1–E22]</h2>
+      <p class="lead">Access date for all entries: <strong>16 December 2026</strong>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Source &amp; Description</th><th>Tier</th><th>URL</th></tr></thead>
+          <tbody>
+            <tr id="ref-E1"><td class="num">[E1]</td><td><strong>US BLS OOH — Computer &amp; Info Research Scientists</strong> ($140,300 median May 2025; 22% growth 2025–35)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.bls.gov/ooh/computer-and-information-technology/computer-and-information-research-scientists.htm" target="_blank" rel="noopener">bls.gov/ooh</a></td></tr>
+            <tr id="ref-E2"><td class="num">[E2]</td><td><strong>Indeed India — ML Engineer &amp; AI/ML Engineer Salaries</strong> (~₹11.78L avg; city snapshots)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/machine-learning-engineer/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+            <tr id="ref-E3"><td class="num">[E3]</td><td><strong>Indeed India — Data Engineer Salaries</strong> (Bengaluru ~₹10.71L; Hyderabad ~₹9.37L)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/data-engineer/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+            <tr id="ref-E4"><td class="num">[E4]</td><td><strong>GATE DA (Data Science &amp; AI) Official Syllabus</strong> (15 GA + 85 Core across 7 sections)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://gate2027.iitm.ac.in/" target="_blank" rel="noopener">gate2027.iitm.ac.in</a></td></tr>
+            <tr id="ref-E5"><td class="num">[E5]</td><td><strong>AICTE Model Curriculum &amp; UGC</strong> (engineering degree approvals)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.aicte-india.org/" target="_blank" rel="noopener">aicte-india.org</a></td></tr>
+            <tr id="ref-E6"><td class="num">[E6]</td><td><strong>MeitY — IndiaAI Mission</strong> (national compute, datasets, fellowships)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://indiaai.gov.in/" target="_blank" rel="noopener">indiaai.gov.in</a></td></tr>
+            <tr id="ref-E7"><td class="num">[E7]</td><td><strong>DPDP Act, 2023</strong> (personal data consent, minors’ safeguards)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.meity.gov.in/" target="_blank" rel="noopener">meity.gov.in</a></td></tr>
+            <tr id="ref-E8"><td class="num">[E8]</td><td><strong>CERT-In</strong> (cyber incident reporting)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">cert-in.org.in</a></td></tr>
+            <tr id="ref-E9"><td class="num">[E9]</td><td><strong>NIST AI RMF &amp; EU AI Act</strong> (global AI risk governance)</td><td><span class="badge badge-t2">T2</span></td><td><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">nist.gov</a></td></tr>
+            <tr id="ref-E10"><td class="num">[E10]</td><td><strong>Make it in Germany — EU Blue Card</strong></td><td><span class="badge badge-t2">T2</span></td><td><a href="https://www.make-it-in-germany.com/" target="_blank" rel="noopener">make-it-in-germany.com</a></td></tr>
+            <tr id="ref-E11"><td class="num">[E11]</td><td><strong>UK National Careers Service / GOV.UK</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://nationalcareers.service.gov.uk/" target="_blank" rel="noopener">nationalcareers.service.gov.uk</a></td></tr>
+            <tr id="ref-E12"><td class="num">[E12]</td><td><strong>Singapore MOM — Employment Pass &amp; COMPASS</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.mom.gov.sg/passes-and-permits/employment-pass" target="_blank" rel="noopener">mom.gov.sg</a></td></tr>
+            <tr id="ref-E13"><td class="num">[E13]</td><td><strong>Job Bank Canada &amp; Jobs and Skills Australia</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.jobbank.gc.ca/" target="_blank" rel="noopener">jobbank.gc.ca</a></td></tr>
+            <tr id="ref-E14"><td class="num">[E14]</td><td><strong>Open AI/ML Learning</strong> (NPTEL, fast.ai, Stanford CS229/CS231n/CS224N, DataTalksClub)</td><td><span class="badge badge-t2">T2</span></td><td><a href="https://nptel.ac.in/" target="_blank" rel="noopener">nptel.ac.in</a></td></tr>
+            <tr id="ref-E15"><td class="num">[E15]</td><td><strong>Hugging Face Open Courses &amp; Docs</strong> (NLP, LLMs, Transformers)</td><td><span class="badge badge-t2">T2</span></td><td><a href="https://huggingface.co/learn" target="_blank" rel="noopener">huggingface.co/learn</a></td></tr>
+            <tr id="ref-E16"><td class="num">[E16]</td><td><strong>Bhashini &amp; AI4Bharat</strong> (Indic language &amp; speech AI)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://bhashini.gov.in/" target="_blank" rel="noopener">bhashini.gov.in</a></td></tr>
+            <tr id="ref-E17"><td class="num">[E17]</td><td><strong>roadmap.sh</strong> (visual AI, MLOps &amp; Data Engineer roadmaps)</td><td><span class="badge badge-t2">T2</span></td><td><a href="https://roadmap.sh/" target="_blank" rel="noopener">roadmap.sh</a></td></tr>
+            <tr id="ref-E18"><td class="num">[E18]</td><td><strong>Naukri / LinkedIn / levels.fyi / Wellfound</strong> (job-ad mining)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://www.levels.fyi/" target="_blank" rel="noopener">levels.fyi</a></td></tr>
+            <tr id="ref-E19"><td class="num">[E19]</td><td><strong>Startup India &amp; Udyam Registration</strong></td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener">startupindia.gov.in</a></td></tr>
+            <tr id="ref-E20"><td class="num">[E20]</td><td><strong>O*NET OnLine</strong> (occupation tasks &amp; work context)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.onetonline.org/" target="_blank" rel="noopener">onetonline.org</a></td></tr>
+            <tr id="ref-E21"><td class="num">[E21]</td><td><strong>US BLS OOH — Data Scientists</strong> ($120,230 median/yr; 35% growth 2025–35; ~95,400 new jobs)</td><td><span class="badge badge-t1">T1</span></td><td><a href="https://www.bls.gov/ooh/math/data-scientists.htm" target="_blank" rel="noopener">bls.gov/ooh</a></td></tr>
+            <tr id="ref-E22"><td class="num">[E22]</td><td><strong>Indeed India — Data Scientist Salaries</strong> (~₹12.69L India; Bengaluru ~₹12.63L / Sr ~₹15.63L; Mumbai ~₹13.75L / Sr ~₹17.28L)</td><td><span class="badge badge-t3">T3</span></td><td><a href="https://in.indeed.com/career/data-scientist/salaries" target="_blank" rel="noopener">in.indeed.com</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPENDIX B -->
+  <section class="block-section" id="appendix-b">
+    <div class="container">
+      <div class="eyebrow">Appendix B · Quick Reference</div>
+      <h2 class="sec-title">Glossary</h2>
+      <div class="grid-3" style="margin-top:1rem">
+        <div class="card"><h4>RAG</h4><p>Retrieval-Augmented Generation: grounding an LLM’s answers in live documents retrieved from a search or vector index.</p></div>
+        <div class="card"><h4>Fine-Tuning (LoRA / SFT)</h4><p>Adapting a pretrained model on targeted examples so it improves on a specific task, tone, or domain format.</p></div>
+        <div class="card"><h4>Model Drift</h4><p>When live input data or user behaviour shifts after deployment, causing a trained model’s accuracy to decay.</p></div>
+        <div class="card"><h4>Lakehouse</h4><p>A unified data architecture combining low-cost object storage with SQL warehouse reliability (e.g., Iceberg/Delta).</p></div>
+        <div class="card"><h4>Edge Inference</h4><p>Running a compressed CV/ML model directly on a camera, robot, or phone chip instead of sending data to the cloud.</p></div>
+        <div class="card"><h4>Golden Eval Set</h4><p>A curated, versioned test set of real prompts/cases used to measure whether a model change actually improved quality.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div><strong>AI &amp; Data Intelligence Careers Guide</strong> · Sub-Category 01 (All 8 Disciplines) · Built to the Career Data Research Playbook.</div>
+      <div style="font-family:var(--font-mono); font-size:0.74rem; color:#a1a1aa;">Accessed &amp; verified: 16 December 2026 · Complete 8-discipline edition</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const input = document.getElementById('guide-search');
+      const clearBtn = document.getElementById('search-clear');
+      const statusEl = document.getElementById('search-status');
+      const targets = Array.from(document.querySelectorAll('.disc-article, .card, .card-white, tbody tr, .kpi'));
+
+      function applyFilter() {
+        const q = (input.value || '').trim().toLowerCase();
+        clearBtn.classList.toggle('show', q.length > 0);
+        if (!q) {
+          targets.forEach((el) => el.classList.remove('searchable-hidden'));
+          statusEl.classList.remove('show');
+          return;
+        }
+        let matches = 0;
+        targets.forEach((el) => {
+          const hit = el.textContent.toLowerCase().includes(q);
+          el.classList.toggle('searchable-hidden', !hit);
+          if (hit) matches += 1;
+        });
+        statusEl.textContent = matches > 0
+          ? `Showing ${matches} matching item${matches === 1 ? '' : 's'} for “${input.value.trim()}”`
+          : `No matches found for “${input.value.trim()}” — clear the filter to restore the full guide.`;
+        statusEl.classList.add('show');
+      }
+
+      input.addEventListener('input', applyFilter);
+      clearBtn.addEventListener('click', () => { input.value = ''; applyFilter(); input.focus(); });
+
+      const dlBtn = document.getElementById('download-html-btn');
+      if (dlBtn) {
+        dlBtn.addEventListener('click', () => {
+          const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'AI_and_Data_Intelligence_Careers_Guide.html';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
